@@ -1,0 +1,56 @@
+claim_id,component_key,teeth,source_evidence,evidence_kind,decision
+TC-001,DRW-001:a1,48,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_corroborated
+TC-002,DRW-002:b1,223,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_corroborated
+TC-003,DRW-002:b2,64,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_corroborated
+TC-004,DRW-002:b3,32,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_corroborated
+TC-005,DRW-004:c1,38,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-006,DRW-004:c2,48,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-007,DRW-004:d1,24,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-008,DRW-004:d2,127,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-009,DRW-004:e1,32,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-010,DRW-004:e2,32,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-011,DRW-004:e3,223,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-012,DRW-004:e4,188,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-013,DRW-004:e5,50,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-014,DRW-004:e6,50,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-015,DRW-004:k1,50,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-016,DRW-004:k2,50,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-017,DRW-004:l1,38,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-018,DRW-004:l2,53,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-019,DRW-004:m1,96,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-020,DRW-004:m2,15,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-021,DRW-004:m3,27,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-022,DRW-015:n1,52,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,unresolved_conflict
+TC-023,DRW-015:n2,15,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,unresolved_conflict
+TC-024,DRW-015:n3,63,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,unresolved_conflict
+TC-025,DRW-002:b0,20,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_corroborated
+TC-026,DRW-016:ma1,20,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-027,DRW-021:sun1,56,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-028,DRW-022:sp1,56,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-029,DRW-022:sp2,64,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-030,DRW-020:sat1,52,manual_sec75_gear_ratio_size_estimates_p77.pdf printed p77 table,manual_table,candidate_not_counted_in_cad
+TC-031,DRW-001:a1,48,Full operating manual printed p22 / PDF p26 section 3.9.1,manual_prose,candidate_corroborated
+TC-032,DRW-002:b1,223,Full operating manual printed p22 / PDF p26 section 3.9.1,manual_prose,candidate_corroborated
+TC-033,DRW-002:b0,20,DRW-002-S02 filename in parts list,drawing_bom,candidate_corroborated
+TC-034,DRW-002:b2,64,DRW-002-S02 filename in parts list,drawing_bom,candidate_corroborated
+TC-035,DRW-002:b3,32,DRW-002-S02 filename in parts list,drawing_bom,candidate_corroborated
+TC-036,DRW-004:c1,38,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-037,DRW-004:c2,48,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-038,DRW-004:d1,24,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-039,DRW-004:d2,127,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-040,DRW-004:e1,32,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-041,DRW-004:e2,32,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-042,DRW-004:e3,223,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-043,DRW-004:e4,188,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-044,DRW-004:e5,50,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-045,DRW-004:e6,50,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-046,DRW-004:k1,50,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-047,DRW-004:k2,50,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-048,DRW-004:l1,38,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-049,DRW-004:l2,53,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-050,DRW-004:m1,96,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-051,DRW-004:m2,15,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-052,DRW-004:m3,27,DRW-004-S02 filename in parts list,drawing_bom,candidate_not_counted_in_cad
+TC-053,DRW-015:n1,53,DRW-015-S02 filename in parts list,drawing_bom,unresolved_conflict
+TC-054,DRW-015:n2,57,DRW-015-S02 filename in parts list,drawing_bom,unresolved_conflict
+TC-055,DRW-015:n3,15,DRW-015-S02 filename in parts list,drawing_bom,unresolved_conflict

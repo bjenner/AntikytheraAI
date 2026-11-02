@@ -1,30 +1,26 @@
 # Vision
 
-## Long-term objectives (high level)
-- Build an animated, parametric OpenSCAD “digital twin” of the Antikythera mechanism.
-- Use the animation to learn and validate kinematics before printing.
-- Produce printable parts with documented tolerances and assembly steps.
-- Keep the project reproducible: scripts for renders/exports and clear references.
+Reconstruct the complete Antikythera mechanism represented by the source drawing set as an
+understandable, animated, parametric Onshape model. Use it to resolve assembly interpretation
+before investing in detailed manufacturing geometry.
 
-## Design objectives (part-first architecture)
-- Model each physical component as its own OpenSCAD part file (one primary part per file).
-- Treat part files as reusable building blocks used by multiple higher-level scenes.
-- Keep assemblies as composition layers only: minimal duplicated geometry in assembly files.
-- Keep all part parameters stable and documented so scenes can reuse the same part definitions.
+## Milestones
 
-## Required usage modes
-- `Single-part manufacturing`: render/export one part at a time for printing or other fabrication methods.
-- `Engineering drawing recreation`: compose drawing-style scenes from the same part modules.
-- `Assembly process animation`: sequence parts and subassemblies into step-by-step build animations.
-- `Assembled mechanism animation`: run kinematic motion on the fully assembled model.
-- `Exploded device view`: generate exploded layouts from the same assembly definition.
+1. Core: input, structural datums, Sun/date front display, Moon position/phase, Metonic calendar.
+2. Rear cycles: Callippic, Olympiad, Saros, Exeligmos and required drives.
+3. Complete virtual mechanism: Mercury, Venus, Mars, Jupiter, Saturn and all remaining interfaces.
+4. Later manufacturing: detailed tooth profiles, fits, materials, printing and physical validation.
 
-## Modeling principles
-- One source of truth for geometry: part files under `scad/parts/`.
-- One source of truth for relationships: assembly files under `scad/assemblies/`.
-- Config-driven scene selection via `scad/main.scad` and preset files.
-- Export workflows should consume the same scenes/modules used in OpenSCAD preview.
+## Principles
 
-## Non-goals (for now)
-- Perfect historical accuracy of every missing fragment
-- High-detail decorative geometry
+- One owning definition per physical part; stable source IDs; multiple assembly instances as needed.
+- Functional subsystems determine modeling order; source drawing/page indexes determine review navigation.
+- Simplified gear discs retain reference sizes, tooth-count evidence, axes, and thicknesses.
+- Motion-producing geometry is explicit; appearance details may remain simplified.
+- Single-input motion is checked against independent expectations, not accepted because it animates.
+- Keep source PDFs and hover review scenes alongside native dimensioned CAD drawings and working assemblies.
+- Presentation transforms never modify working part geometry or assembly placement.
+- Onshape owns native CAD; Git owns source catalogs, scripts, decisions, and verification records.
+- Preserve OpenSCAD as a comparison archive and retain all source attribution.
+
+Historical vision is preserved in `docs/onshape/archive/legacy_vision.md`.

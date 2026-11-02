@@ -4,10 +4,10 @@
 // Uncomment one mode line and edit the IDs or numbers to match what you want to preview.
 //
 // Single part:
-//mode = "part_a12";
+mode = "part_a10";
 //
 // Drawing sheet:
-mode = "drw001_sheet6";
+//mode = "drw001_sheet6";
 //
 // Drawing-specific subassembly:
 //mode = "drw001_a1_subassembly";

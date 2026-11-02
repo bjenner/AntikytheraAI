@@ -4,6 +4,56 @@ Active QA findings captured during review so they do not get lost in chat histor
 
 ## Open
 
+### DRW-002
+
+- Status: open
+- Scope: DRW-002 part quality pass
+- File: `scad/parts/DRW-002-B-Wheel-Frame-Assembly/b10_disc.scad`
+- Issue: `b10` places its two outer holes at a 20 mm center-to-center pitch, but the source detail shows the hole centers 4.0 mm above and below the disc center, which implies an 8.0 mm pitch.
+- Evidence: `ref/drawings/DRW-002-B-Wheel-Frame-Assembly/b_page08.png` dimensions the two `Ø4.0` holes relative to the centerline with a `4.0` offset, while `b10_profile_2d()` defaults `hole_pitch = 20` and then places the holes at `±hole_pitch / 2`
+- Confidence: high
+- Next action: reduce the default hole pitch to match the source offset and recheck Sheet 8 composition after the part update
+
+- Status: open
+- Scope: DRW-002 part quality pass
+- File: `scad/parts/DRW-002-B-Wheel-Frame-Assembly/b13_roller.scad`
+- Issue: `b13` under-models the chamfered end detail; the drawing calls out `0.4` end chamfers, but the current part uses `edge_chamfer = 0.1`.
+- Evidence: `ref/drawings/DRW-002-B-Wheel-Frame-Assembly/b_page09.png` shows `0.4` chamfer notes at both ends of `b13`, while `part_b13()` defaults to `edge_chamfer = 0.1`
+- Confidence: high
+- Next action: update the default chamfer depth to the source value and recompile the part plus any affected sheet mode
+
+- Status: open
+- Scope: DRW-002 part quality pass
+- File: `scad/parts/DRW-002-B-Wheel-Frame-Assembly/b14_pin.scad`
+- Issue: `b14` is currently 5.0 mm long, but the source detail dimensions the sleeve length as 4.0 mm.
+- Evidence: `ref/drawings/DRW-002-B-Wheel-Frame-Assembly/b_page09.png` gives a `4` length for `b14`, while `part_b14()` defaults to `h = 5.0`
+- Confidence: high
+- Next action: reduce the default length to 4.0 mm and verify the `b11`/`b12`/`b14` subassembly still reads correctly on Sheet 9
+
+- Status: open
+- Scope: DRW-002 part quality pass
+- File: `scad/parts/DRW-002-B-Wheel-Frame-Assembly/b15_wire_link.scad`
+- Issue: `b15` is modeled as a straight span with two short downward return legs, but the source detail is a bent wire link with offset end tabs in the drawing plane rather than two matching same-direction drops.
+- Evidence: `ref/drawings/DRW-002-B-Wheel-Frame-Assembly/b_page09.png` shows `b15` as a planar zig-zag link with a 17 mm main leg and `0.4` wire, while `part_b15()` builds one straight segment plus two vertical hook segments from the same baseline
+- Confidence: high
+- Next action: rebuild `b15` from the 2D wire path shown on Sheet 9 before treating the part as dimensionally complete
+
+- Status: open
+- Scope: DRW-002 part quality pass
+- File: `scad/parts/DRW-002-B-Wheel-Frame-Assembly/b16_rivet.scad`
+- Issue: `b16` overstates the rounded tip; the source detail calls out `R0.5`, but the current part defaults `tip_r = 0.75`.
+- Evidence: `ref/drawings/DRW-002-B-Wheel-Frame-Assembly/b_page09.png` labels the rivet tip `R.5`, while `part_b16()` defaults to `tip_r = 0.75`
+- Confidence: high
+- Next action: reduce the default tip radius to 0.5 mm and recheck the Sheet 9 subassembly silhouette
+
+- Status: open
+- Scope: DRW-002 part quality pass
+- File: `scad/parts/DRW-002-B-Wheel-Frame-Assembly/b7_hub.scad`
+- Issue: `b7` still has an unresolved feature-interpretation risk; the current model treats the lower and upper side features as vertical bores, but the Sheet 8 views suggest a more specific turned/relieved stack that may not be captured by those cuts.
+- Evidence: `ref/drawings/DRW-002-B-Wheel-Frame-Assembly/b_page08.png` shows multiple concentric step changes plus side-feature outlines in both plan and elevation, while `part_b7()` currently subtracts three simple vertical cylinders for those features
+- Confidence: medium
+- Next action: reconcile the Sheet 8 top and side views together before making geometry changes, so the next revision does not lock in the wrong stack interpretation
+
 ### DRW-001
 
 - Status: resolved

@@ -1,0 +1,7 @@
+axis_key,station_id,source_page_keys,evidence,status,z_datum_status
+B,P00,DRW-004-S03;DRW-004-S08,R6 passage and main shaft shown in S03; provisional association to main B axis,candidate_not_assembly_accepted,layout_z0_only
+C,P02,DRW-004-S04;DRW-004-S08;DRW-004-S09,B-C distance24.58 and C-D distance16.20; 6mm opening association remains candidate,candidate_not_assembly_accepted,layout_z0_only
+D,P01,DRW-004-S04;DRW-004-S08;DRW-004-S10,7mm opening and D-E distance35.83 support D station,candidate_not_assembly_accepted,layout_z0_only
+E,P03,DRW-004-S03;DRW-004-S08,B-E vertical separation16.27; source-view orientation unresolved,candidate_not_assembly_accepted,layout_z0_only
+L,P04,DRW-004-S08;DRW-004-S19,4.5mm opening versus l3 4.4mm body; B-L distance24.58; candidate,candidate_not_assembly_accepted,layout_z0_only
+M,P09,DRW-004-S08;DRW-004-S20,4mm shaft and L-M distance37.33 approximately match radii schedule; candidate,candidate_not_assembly_accepted,layout_z0_only

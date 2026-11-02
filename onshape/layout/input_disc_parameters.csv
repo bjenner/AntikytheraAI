@@ -1,0 +1,6 @@
+part_id,owner_document_key,radius_mm,thickness_mm,bore_diameter_mm,source_tooth_count,source_page_keys,status,limitations,onshape_element_url
+A1,AK-10,14.1,2,0,48,DRW-001-S05,native_simplified_envelope_created,Bore/key omitted; axial tooth form omitted; no fine teeth,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/18a6631fc3737158724d366f
+B1,AK-10,66,2,11,223,DRW-002-S06,native_simplified_envelope_created,Solid annular envelope; spoke windows and noncentral holes omitted; rim section simplified,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/e6f4ab56550e02b97e1e292e
+B2,AK-10,15.5,2,11,64,DRW-002-S06,native_simplified_envelope_created,Rivet holes omitted; no fine teeth,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c72eb443a428c5094cf21ca7
+B3,AK-10,8.6,1.6,0,32,DRW-002-S06,native_simplified_envelope_created,Noncircular bore/key omitted; no fine teeth,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/21d3960198f401fb220f52c1
+B0,AK-10,5.75,1.6,0,20,DRW-002-S06,native_simplified_envelope_created,Bore and compound axial tooth form omitted; no fine teeth,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/452d8cad5c07686a80fee32c

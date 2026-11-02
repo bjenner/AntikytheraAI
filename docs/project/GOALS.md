@@ -1,23 +1,27 @@
-# Current Goal: DRW-001 completion and ordering (Milestone C)
+# Active goal - complete static envelope model first
 
-## Status update
-- Milestone B is paused.
-- Active focus is narrowed to `DRW-001` only.
+Build a controlled inventory, all owning documents, simple envelopes with flush part IDs, source-page comparisons, grouped native dimensioned drawings and complete rough static assemblies. Explicit estimates are allowed. Detailed parts, rotation animation, motion validation and gear contact follow this first milestone.
 
-## Outcome
-Deliver a clean, complete, and ordered Drawing 1 implementation across parts, assembly sheets, router modes, and metadata.
+See `docs/onshape/ENVELOPE_WORKFLOW.md`. Previous functional milestone requirements below remain later-phase goals.
 
-## Acceptance criteria
-- `DRW-001` sheets `1..7` compile and render through `scad/main.scad` modes.
-- `DRW-001` page order is consistent across:
-  - `scad/assemblies/`
-  - `scad/main.scad` `use` lines
-  - `scad/main.scad` mode branches
-  - `scad/configs/presets.scad` mode comment list
-- All `a`-series part files used by Drawing 1 compile in library mode.
-- `ref/meta/drawing_index.csv` has correct `scad_status` and ordered `scad_sheets_done` for `DRW-001`.
-- `ref/meta/parts_list.csv` entries for Drawing 1 parts contain stable IDs and `scad_file` evidence.
-- Checkpoint commits are made at agreed milestones.
+# Current goal: complete virtual mechanism in Onshape
 
-## Next milestone (after C)
-Proceed to `DRW-002` cleanup using the same page-ordered workflow.
+Build the entire mechanism as a connected, animated CAD assembly before manufacturing refinement.
+The first major milestone is the core time/calendar mechanism: input drive, supporting structure,
+front Sun/date display, Moon position and phase, and Metonic calendar.
+Then add Callippic/Olympiad/Saros/Exeligmos and remaining drives, followed by all five planetary displays.
+
+## Acceptance
+
+- One input drives each milestone's outputs through documented mechanical relationships.
+- Compare ratios, directions, phase, and intermediate motion to an independent source-derived schedule.
+- Model moving carriers, eccentric pins, slots, and lunar phase mechanisms explicitly where needed.
+- Check intended degrees of freedom, shaft coupling, and structural interference.
+- Distinguish intentional simplified gear-envelope overlaps from structural collisions.
+- Keep source evidence, provisional interpretations, and review status visible.
+- Provide original-sheet hover scenes and native dimensioned Onshape drawings from the same part definitions.
+- Defer tooth contact, print tolerances, physical testing, and manufacturing exports until after virtual validation.
+
+Organization and guided next step: `docs/onshape/README.md` and `docs/onshape/START_HERE.md`.
+Legacy DRW-002 goals and tasks are preserved in `docs/onshape/archive/`; QA findings remain active evidence.
+No automatic Git commits. Work on main unless requested otherwise.

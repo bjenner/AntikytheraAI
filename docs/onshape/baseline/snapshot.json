@@ -1,0 +1,12 @@
+{
+  "captured_local_date": "2026-10-27",
+  "head": "1a951ad96ef4b60971430b4d5060bf75ee84f3f6",
+  "branch": "main",
+  "status": " M docs/project/GOALS.md\n M docs/project/QA_FINDINGS.md\n M docs/project/TASKS.md\n M scad/assemblies/DRW-002-B-Wheel-Frame-Assembly/drw002_sheet3.scad\n M scad/assemblies/DRW-002-B-Wheel-Frame-Assembly/drw002_sheet4.scad\n M scad/assemblies/DRW-002-B-Wheel-Frame-Assembly/drw002_sheet5.scad\n M scad/assemblies/parts_inventory.scad\n M scad/configs/presets.scad\n?? ref/parts/images/a8_pin.png\n",
+  "untracked_original": [
+    {
+      "path": "ref/parts/images/a8_pin.png",
+      "sha256": "0535568564951ace207bd0cbe5b0ed41534fdae8aeb0e042b618fba29a903bbc"
+    }
+  ]
+}

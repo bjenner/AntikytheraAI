@@ -1,0 +1,7 @@
+test_id,status,onshape_version_url,evidence_path,printer,nozzle_mm,material,layer_height_mm,orientation,slicer,shaft_measured_mm,bore_nominal_mm,bore_allowance_mm,input_turns,expected_output_turns,measured_output_turns,minimum_clearance_mm,notes
+feature_compile,pending,,,,,,,,,,,,,,,,Requires Onshape Feature Studio
+source_geometry,pending,,,,,,,,,,,,,,,,A1/B1 counts axial sections and perpendicular placement unresolved
+cad_mesh,pending,,,,,,,,,,,,,,,,Gear Relation alone cannot establish contact
+shaft_fit,pending,,,,,,,,,,,,,,,,Coupon series before gear print
+physical_forward,pending,,,,,,,,,,,,,,,,No print performed
+physical_reverse,pending,,,,,,,,,,,,,,,,No print performed

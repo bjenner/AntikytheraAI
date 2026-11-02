@@ -1,12 +1,12 @@
 # Agents Configuration
 
-This repository is an OpenSCAD-first codebase for modeling parts and recreating engineering drawing sheets.
+This repository is restarting in native parametric Onshape for a complete virtual mechanism before manufacturing refinement. The OpenSCAD codebase remains a comparison archive for parts and drawing sheets.
 Agents should keep changes checkpoint-friendly and preserve drawing/part traceability.
 
 ## Project
 
 - Name: `AntikytheraAI`
-- Primary stack: OpenSCAD (`.scad`), Markdown (`.md`), CSV metadata (`.csv`)
+- Primary stack: Onshape native CAD and FeatureScript (`.fs`), Markdown (`.md`), CSV metadata (`.csv`); legacy OpenSCAD (`.scad`)
 - Supporting tools: Bash scripts, small Python utilities, GitHub Actions, Git LFS
 - Core folders:
   - `scad/parts/<drawing-folder>/` reusable parts grouped by origin drawing
@@ -262,3 +262,22 @@ When an agent finishes, report:
 - Preferred checkpoint cadence: every drawing sheet
 - Include source PNGs in git: yes, via Git LFS where tracked
 - Branching strategy: main only unless the user requests otherwise
+
+## Onshape Virtual Mechanism Workflow
+
+- Read `docs/onshape/README.md`, `START_HERE.md`, and `SOURCE_REGISTER.md` before Onshape work.
+- Current first milestone: complete labeled static envelope model of ALL mechanism parts, full inventory/document tree, source-page hover comparisons and grouped native dimensioned drawings. Core time/calendar is a later functional milestone. Rotation animation, motion validation and tooth contact are deferred until after detailed geometry.
+- Operate Onshape through authorized native UI when available; prepare code, evidence, and explicit guidance. Do not assume API access. All12 public owner documents are authorized and created; retain exact links in the directory.
+- Organize by the12-document directory in `ref/meta/onshape_documents.csv`. Cover drawings in source order; jump as needed for dependencies. Track full-pass candidates, BOM claims, dimensions, planned tabs and page reviews under `onshape/inventory/` and `ref/meta/onshape_components.csv`. Counts of source-qualified candidates are not unique physical counts.
+- Each physical part has one owner. Treat legacy observations and candidate aliases separately; do not count them as confirmed unique parts or silently merge them.
+- Use simplified discs for gears; record tooth counts, axes, reference sizes, and source confidence. Fine teeth, print compensation, and physical meshing are deferred and do not gate virtual assemblies.
+- First pass uses simple discs/cylinders/rings/boxes and flush contrasting source-ID face labels with separately suppressible features. Detail features, explicit slots/carriers and functional motion follow later. Keep functional origins and stable part identities.
+- Use editable, explicitly flagged estimates for missing dimensions/placements; keep source, model and actual measured values separate. Static constraints are temporary and do not establish mechanical correctness. Later motion must be checked independently.
+- Keep source, assembly, motion, and future manufacturing status separate. No fabricated pass results or links.
+- Provide source-page hover scenes, grouped native dimensioned drawings and rough STATIC assemblies from the same owning geometry. Presentation transforms belong in Review tabs only. Preserve prior motion research as historical, not a gate.
+- Dependencies run Layout/shared -> Subsystems -> Integration. Use source versions across documents; record deliberate updates and rerun affected checks. Avoid circular links.
+- Keep stable IDs and legacy evidence; preserve existing user changes and QA findings. Prior physical-pilot-first instructions are superseded; archive is historical only.
+- Run `python3 scripts/check_onshape.py`, `python3 -m unittest discover -s tests -p 'test_onshape.py'`, and `bash scripts/check_agents_policy.sh` for organization/script changes. Local checks do not execute Onshape.
+- Regenerate `onshape/navigation/index.html` with `python3 scripts/build_onshape_navigation.py` after catalog changes.
+- Existing SCAD checks apply when modifying SCAD geometry or routing; this organization work adds no SCAD modes.
+- Create named Onshape versions when their gates pass; commit on main only when requested.

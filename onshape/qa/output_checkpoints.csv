@@ -1,0 +1,6 @@
+output_id,input_reference,input_position,expected_position,expected_direction,phase_convention,source_evidence,observed_position,version_url,status
+sun_front,b1 provisional annual datum,1 revolution,annual mean plus pin-slot modulation; equation pending,pending carrier convention,provisional; zero to be defined in CAD,DRW-021-S03/S04/S06/S08; manual p63,,,candidate_schedule_not_accepted
+date_front,b1 provisional annual datum,1 revolution,1 revolution,co-rotation after axis mapping,provisional; zero to be defined in CAD,Manual printed p22; DRW-002-S03; DRW-008-S03,,,candidate_schedule_not_accepted
+moon_position,b1 provisional annual datum,19 revolutions,candidate mean 254 revolutions plus periodic pin-slot motion,pending explicit axes,provisional; zero to be defined in CAD,DRW-004-S02/S04/S18; manual p77; CORE_MAP.md,,,candidate_schedule_not_accepted
+moon_phase,b1 provisional annual datum,19 revolutions,candidate 235 relative cycles conditional on annual Sun mean,pending orb convention,provisional; zero to be defined in CAD,DRW-016-S03/S04/S08; manual pp14-17; CORE_MAP.md,,,candidate_schedule_not_accepted
+metonic,b1 provisional annual datum,19 revolutions,candidate 5 pointer turns; n1 count unresolved,pending display coupling,provisional; zero to be defined in CAD,DRW-015-S02/S03/S06 conflicts with manual p77,,,candidate_schedule_not_accepted

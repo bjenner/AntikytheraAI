@@ -1,0 +1,132 @@
+{
+  "status": "source_transcription_not_cad_verified",
+  "units": "mm",
+  "source_page_key": "DRW-004-S08",
+  "source_revision": "8.1",
+  "frame": {
+    "origin": "P00 center of R6 opening",
+    "x_positive": "right on Sheet 8",
+    "y_positive": "up on Sheet 8",
+    "z_positive": "chosen out of Sheet 8; mechanism front/back unresolved",
+    "plate_z_min": 0,
+    "plate_z_max": 2
+  },
+  "plate": {
+    "width": 318,
+    "height": 184,
+    "thickness": 2,
+    "left_x": -159.2,
+    "right_x": 158.8,
+    "bottom_y": null,
+    "top_y": null,
+    "vertical_position_note": "Do not assume P00 is at plate mid-height; absolute vertical location not dimensioned in this view."
+  },
+  "stations": [
+    {
+      "id": "P00",
+      "x": 0,
+      "y": 0,
+      "diameter": 12,
+      "note": "Origin chosen at R6 circle center; functional shaft identity pending"
+    },
+    {
+      "id": "P01",
+      "x": -35.7,
+      "y": 19.3,
+      "diameter": 7,
+      "note": "35.8 oblique callout is retained separately; not a replacement X value"
+    },
+    {
+      "id": "P02",
+      "x": -22.5,
+      "y": 9.9,
+      "diameter": 6,
+      "note": "S08 drawing-facing coordinates"
+    },
+    {
+      "id": "P03",
+      "x": 0,
+      "y": 16.27,
+      "diameter": 4,
+      "note": "Not yet assigned a shaft name"
+    },
+    {
+      "id": "P04",
+      "x": 21.2,
+      "y": 12.44,
+      "diameter": 4.5,
+      "note": "Not yet assigned a shaft name"
+    },
+    {
+      "id": "P05",
+      "x": -72.7,
+      "y": 25.6,
+      "diameter": 3,
+      "note": "Alternative chain 16.30 + 56.5 = 72.8; 0.1 mm discrepancy"
+    },
+    {
+      "id": "P06",
+      "x": -72.7,
+      "y": 0,
+      "diameter": 5,
+      "note": "Alternative chain 16.30 + 56.5 = 72.8; 0.1 mm discrepancy"
+    },
+    {
+      "id": "P07",
+      "x": -56.5,
+      "y": -13.8,
+      "diameter": 3,
+      "note": "With P06 gives 16.2 rather than source 16.30"
+    },
+    {
+      "id": "P08",
+      "x": -84.23,
+      "y": 14.05,
+      "diameter": 3,
+      "note": "72.7 + 11.48 = 84.18; 0.05 mm discrepancy"
+    },
+    {
+      "id": "P09",
+      "x": 55.9,
+      "y": -1.33,
+      "diameter": 4,
+      "note": "Not yet assigned a shaft name"
+    },
+    {
+      "id": "P10",
+      "x": 72.8,
+      "y": 25.62,
+      "diameter": 4,
+      "note": "Shared vertical line with P11/P12"
+    },
+    {
+      "id": "P11",
+      "x": 72.8,
+      "y": 0,
+      "diameter": 3,
+      "note": "Not yet assigned a shaft name"
+    },
+    {
+      "id": "P12",
+      "x": 72.8,
+      "y": -25.62,
+      "diameter": 4,
+      "note": "Not yet assigned a shaft name"
+    },
+    {
+      "id": "P13",
+      "x": 82.1,
+      "y": -13.2,
+      "diameter": 3,
+      "note": "72.8 + 9.37 = 82.17; 0.07 mm discrepancy"
+    }
+  ],
+  "omitted": [
+    "R1 side lobe on central opening",
+    "perimeter fastening holes",
+    "lower pair of 3 mm holes",
+    "all shaft assignments",
+    "axial assembly offsets",
+    "A-axis position"
+  ]
+}

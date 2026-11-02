@@ -1,0 +1,2 @@
+checkpoint_id,consumer_document_key,consumer_version_url,source_document_key,source_version_url,validation_status,evidence_path
+LINK-01-V2,AK-02,https://cad.onshape.com/documents/6431b48cde70f1012cff9b4b/v/e166679b8c0d05bb1bba82c1/e/4d35df4269942eaa1b8449a7,AK-01,https://cad.onshape.com/documents/03ea55f86c49b28793056507/v/2f7e0a9aeb248fa3279f80ab/e/83ba43a1a3d775aa0942d9a3,workflow_proof_passed,onshape/qa/link01_cross_document_proof.md

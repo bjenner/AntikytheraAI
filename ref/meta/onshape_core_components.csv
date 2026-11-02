@@ -1,0 +1,155 @@
+component_key,source_part_id,legacy_part_id,owner_document_key,function,source_page_keys,identity_status,source_status,notes
+DRW-001:a1,a1,a1,AK-10,input gear,DRW-001-S02;DRW-001-S05;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a2,a2,a2,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a3,a3,a3,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a4,a4,a4,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a5,a5,a5,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a6,a6,a6,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a7,a7,a7,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S06;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,A7 spans Sheets 5-6.
+DRW-001:a8,a8,a8,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S06;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a9,a9,a9,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S06;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a10,a10,a10,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S06;DRW-001-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-001:a12,a12,a12,AK-10,B-wheel lock lever,DRW-001-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,Preserve project A11-to-A12 reconciliation; BOM/manual use a11. Not a new a11 part.
+DRW-002:b0,b0,b0,AK-10,Sun-mounted phase gear,DRW-002-S02;DRW-002-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b1,b1,b1,AK-10,B wheel / input carrier,DRW-002-S02;DRW-002-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b2,b2,b2,AK-10,annual drive gear,DRW-002-S02;DRW-002-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b3,b3,b3,AK-10,independent lunar output gear / axle,DRW-002-S02;DRW-002-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b4,b4,b4,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b5,b5,b5,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b6,b6,b6,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S07,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b7,b7,b7,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b8,b8,b8,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b9,b9,b9,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b10,b10,b10,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b11,b11,b11,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b12,b12,b12,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b13,b13,b13,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b14,b14,b14,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b15,b15,b15,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b16,b16,b16,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b17,b17,b17,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b18,b18,b18,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-004:c1,c1,,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:c2,c2,,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:c3,c3,,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:c4,c4,,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:c5,c5,,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:c6,c6,,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:d1,d1,d1,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:d2,d2,d2,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:d3,d3,d3,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:d4,d4,d4,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:d5,d5,d5,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:d6,d6,d6,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e1,e1,e1,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e2,e2,e2,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e3,e3,e3,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S12,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e4,e4,e4,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S13,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e5,e5,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e6,e6,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e7,e7,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e8,e8,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e9,e9,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e10,e10,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e11,e11,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e12,e12,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:e13,e13,,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k1,k1,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k2,k2,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k3,k3,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k7,k7,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k8,k8,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k9,k9,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k10,k10,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:k11,k11,,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:l1,l1,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:l2,l2,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:l3,l3,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:l4,l4,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:l5,l5,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:l6,l6,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m1,m1,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:m2,m2,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-004:m3,m3,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m4,m4,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m5,m5,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m6,m6,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m7,m7,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m8,m8,,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,source_identified_candidate,reviewed_claim_not_geometry_accepted,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:ip1,ip1,,AK-20,stationary internal plate / axle datums,DRW-004-S02;DRW-004-S07;DRW-004-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,This is the plate. Manual p77 also calls a separate 51T planetary gear ip1; never merge them.
+DRW-006:bp2,bp2,,AK-20,rear support / plate hardware,DRW-006-S02,candidate_detail_review_pending,reviewed_claim_not_geometry_accepted,Referenced by internal-plate assembly and manual pp54-58; detailed identity still to verify.
+DRW-006:bp6,bp6,,AK-20,rear support / plate hardware,DRW-006-S02,candidate_detail_review_pending,reviewed_claim_not_geometry_accepted,Referenced by internal-plate assembly and manual pp54-58; detailed identity still to verify.
+DRW-008:dat1,dat1,dat1,AK-30,annual date display,DRW-008-S02;DRW-008-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-008:dat2,dat2,dat2,AK-30,annual date display,DRW-008-S02;DRW-008-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-008:dat3,dat3,dat3,AK-30,annual date display,DRW-008-S02;DRW-008-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-008:dat4,dat4,dat4,AK-30,annual date display,DRW-008-S02;DRW-008-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-008:dat5,dat5,dat5,AK-30,annual date display,DRW-008-S02;DRW-008-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-008:dat6,dat6,dat6,AK-30,annual date display,DRW-008-S02;DRW-008-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-008:dat7,dat7,dat7,AK-30,annual date display,DRW-008-S02;DRW-008-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-008:dat8,dat8,dat8,AK-30,annual date display,DRW-008-S02;DRW-008-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun1,sun1,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun2,sun2,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun3,sun3,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun4,sun4,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun5,sun5,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun6,sun6,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun7,sun7,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun8,sun8,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun9,sun9,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun10,sun10,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun11,sun11,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun12,sun12,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun13,sun13,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun14,sun14,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun15,sun15,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun16,sun16,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-021:sun17,sun17,,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-016:moo1,moo1,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo2,moo2,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo3,moo3,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo5,moo5,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo6,moo6,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo7,moo7,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo8,moo8,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo9,moo9,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo10,moo10,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo11,moo11,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo12,moo12,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo13,moo13,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo14,moo14,,AK-40,lunar position / phase display,DRW-016-S02,source_identified_candidate,reviewed_claim_not_geometry_accepted,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:ma1,ma1,,AK-40,Moon phase bevel gear,DRW-016-S02;DRW-016-S04;DRW-016-S08,source_identified_candidate,reviewed_claim_not_geometry_accepted,Manual also calls it ma0; Sheet 4 title says mb2; PDF page 8 repeats printed Sheet 5. Preserve qualified IDs.
+DRW-015:n1,n1,,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,n1/n2/n3 counts conflict with manual p77; no automatic resolution.
+DRW-015:n2,n2,,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,n1/n2/n3 counts conflict with manual p77; no automatic resolution.
+DRW-015:n3,n3,,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,n1/n2/n3 counts conflict with manual p77; no automatic resolution.
+DRW-015:n4,n4,,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-015:n5,n5,,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,source_identified_candidate,reviewed_claim_not_geometry_accepted,
+DRW-015:met1,met1,,AK-50,Metonic pointer,DRW-015-S02;DRW-015-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,met2 output coupling and slider identity remain to trace.
+DRW-015:met2,met2,,AK-50,Metonic pointer,DRW-015-S02;DRW-015-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,met2 output coupling and slider identity remain to trace.
+DRW-015:met3,met3,,AK-50,Metonic pointer,DRW-015-S02;DRW-015-S05,source_identified_candidate,reviewed_claim_not_geometry_accepted,met2 output coupling and slider identity remain to trace.
+DRW-022:sp1,sp1,sp1,AK-70,shared front reference / annual carrier interface,DRW-022-S02,candidate_detail_review_pending,reviewed_claim_not_geometry_accepted,"Early core support dependency, not a request to model all planets."
+DRW-022:sp2,sp2,sp2,AK-70,shared front reference / annual carrier interface,DRW-022-S02,candidate_detail_review_pending,reviewed_claim_not_geometry_accepted,"Early core support dependency, not a request to model all planets."
+DRW-022:sp3,sp3,sp3,AK-70,shared front reference / annual carrier interface,DRW-022-S02,candidate_detail_review_pending,reviewed_claim_not_geometry_accepted,"Early core support dependency, not a request to model all planets."
+DRW-020:sat1,sat1,,AK-70,shared Sun drive interface,DRW-020-S02,candidate_detail_review_pending,reviewed_claim_not_geometry_accepted,Manual p46 and pp60-61 require shared Saturn/Sun support. Confirm minimum front gear set before true-Sun assembly.
+DRW-010:fp1,fp1,fp1,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp2,fp2,fp2,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp3,fp3,fp3,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp4,fp4,fp4,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp5,fp5,fp5,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp6,fp6,fp6,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp7,fp7,fp7,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp8,fp8,fp8,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp9,fp9,fp9,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp10,fp10,fp10,AK-20,front support / dial reference,DRW-010-S02,candidate_detail_review_pending,bom_reviewed_not_geometry_accepted,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-005:cp2,cp2,cp2,AK-01,common pointer / shaft retention hardware,DRW-005-S01,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp3,cp3,cp3,AK-01,common pointer / shaft retention hardware,DRW-005-S01,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp5,cp5,cp5,AK-01,common pointer / shaft retention hardware,DRW-005-S01,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp6,cp6,cp6,AK-01,common pointer / shaft retention hardware,DRW-005-S01,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp7,cp7,cp7,AK-01,common pointer / shaft retention hardware,DRW-005-S01,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp8,cp8,cp8,AK-01,common pointer / shaft retention hardware,DRW-005-S01,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp9,cp9,cp9,AK-01,common pointer / shaft retention hardware,DRW-005-S01,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f2,cp-f2,cpf2,AK-01,common pointer / shaft retention hardware,DRW-005-S02,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f3,cp-f3,cpf3,AK-01,common pointer / shaft retention hardware,DRW-005-S02,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f4,cp-f4,cpf4,AK-01,common pointer / shaft retention hardware,DRW-005-S02,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f5,cp-f5,cpf5,AK-01,common pointer / shaft retention hardware,DRW-005-S02,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f6,cp-f6,cpf6,AK-01,common pointer / shaft retention hardware,DRW-005-S02,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-r5,cp-r5,cpr5,AK-01,common pointer / shaft retention hardware,DRW-005-S03,candidate_cross_drawing_alias_pending,source_claim_not_geometry_accepted,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.

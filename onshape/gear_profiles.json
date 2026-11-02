@@ -1,0 +1,55 @@
+{
+  "a1": {
+    "teeth": 48,
+    "radii_mm": [
+      12.4,
+      12.8,
+      13.7,
+      14.1
+    ],
+    "half_width_pitch": [
+      0.48,
+      0.34,
+      0.21,
+      0.07
+    ],
+    "thickness_mm": 2.0,
+    "phase_deg": 0,
+    "radial_compensation_mm": 0,
+    "half_width_compensation_deg": 0,
+    "status": "experimental_not_source_verified",
+    "source": "DRW-001 Sheet 5",
+    "unresolved": [
+      "Angular widths inherited from SCAD; not drawing dimensions",
+      "78 degree axial detail must be reconciled; straight blank omits it"
+    ],
+    "tooth_count_evidence": "48-fold tooth boundary periodicity in full-resolution DRW-001 Sheet 5 orthographic A1 view; checked 2026-10-28. Replaces unverified legacy value 56; source ratio schedule still pending."
+  },
+  "b0": {
+    "teeth": 20,
+    "radii_mm": [
+      4.58,
+      4.92,
+      5.32,
+      5.75
+    ],
+    "half_width_pitch": [
+      0.16,
+      0.29,
+      0.42,
+      0.2767912054
+    ],
+    "thickness_mm": 1.6,
+    "phase_deg": 0,
+    "radial_compensation_mm": 0,
+    "half_width_compensation_deg": 0,
+    "status": "experimental_not_source_verified",
+    "source": "DRW-002 Sheets 2 and 6",
+    "unresolved": [
+      "20T from Sheet 2 filename",
+      "Middle stations and widths are SCAD approximations",
+      "Opposite face radii 3.28 and 4.48 must be modeled separately; no global taper assumption",
+      "Bore R2.0/R2.3 detail requires separate feature interpretation"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650">
+<rect width="1100" height="650" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#183148}.label{font-size:15px}.small{font-size:13px}</style>
+<text x="35" y="40" font-size="24">Internal plate: provisional station map</text>
+<text x="35" y="68" font-size="16">DRW-004 S08 Rev8.1 | Source coordinates only | Shaft identities not assigned</text>
+<path d="M90 340H1040 M535 110V500" stroke="#b4bec9" stroke-dasharray="6 5"/>
+<circle cx="535.0" cy="340.0" r="27.0" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="545.0" y="324.0">P00</text>
+<text class="small" x="545.0" y="365.0">(0, 0)</text>
+<circle cx="374.35" cy="253.14999999999998" r="15.75" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="384.35" y="237.14999999999998">P01</text>
+<text class="small" x="384.35" y="278.15">(-35.7, 19.3)</text>
+<circle cx="433.75" cy="295.45" r="13.5" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="443.75" y="279.45">P02</text>
+<text class="small" x="443.75" y="320.45">(-22.5, 9.9)</text>
+<circle cx="535.0" cy="266.78499999999997" r="9.0" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="545.0" y="250.78499999999997">P03</text>
+<text class="small" x="545.0" y="291.78499999999997">(0, 16.27)</text>
+<circle cx="630.4" cy="284.02" r="10.125" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="640.4" y="268.02">P04</text>
+<text class="small" x="640.4" y="309.02">(21.2, 12.44)</text>
+<circle cx="207.84999999999997" cy="224.8" r="6.75" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="217.84999999999997" y="208.8">P05</text>
+<text class="small" x="217.84999999999997" y="249.8">(-72.7, 25.6)</text>
+<circle cx="207.84999999999997" cy="340.0" r="11.25" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="217.84999999999997" y="324.0">P06</text>
+<text class="small" x="217.84999999999997" y="365.0">(-72.7, 0)</text>
+<circle cx="280.75" cy="402.1" r="6.75" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="290.75" y="386.1">P07</text>
+<text class="small" x="290.75" y="427.1">(-56.5, -13.8)</text>
+<circle cx="155.96499999999997" cy="276.775" r="6.75" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="165.96499999999997" y="260.775">P08</text>
+<text class="small" x="165.96499999999997" y="301.775">(-84.23, 14.05)</text>
+<circle cx="786.55" cy="345.985" r="9.0" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="796.55" y="329.985">P09</text>
+<text class="small" x="796.55" y="370.985">(55.9, -1.33)</text>
+<circle cx="862.5999999999999" cy="224.70999999999998" r="9.0" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="872.5999999999999" y="208.70999999999998">P10</text>
+<text class="small" x="872.5999999999999" y="249.70999999999998">(72.8, 25.62)</text>
+<circle cx="862.5999999999999" cy="340.0" r="6.75" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="872.5999999999999" y="324.0">P11</text>
+<text class="small" x="872.5999999999999" y="365.0">(72.8, 0)</text>
+<circle cx="862.5999999999999" cy="455.29" r="9.0" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="872.5999999999999" y="439.29">P12</text>
+<text class="small" x="872.5999999999999" y="480.29">(72.8, -25.62)</text>
+<circle cx="904.45" cy="399.4" r="6.75" fill="#e3f1fa" stroke="#2375a4" stroke-width="2"/>
+<text class="label" x="914.45" y="383.4">P13</text>
+<text class="small" x="914.45" y="424.4">(82.1, -13.2)</text>
+<text x="35" y="550" font-size="16">Plate envelope: 318 x 184 x 2 mm. Its vertical offset from P00 remains unresolved.</text>
+<text x="35" y="580" font-size="16">Dimension chains disagree by 0.05-0.10 mm at P05-P08 and P13; do not force all chains.</text>
+<text x="35" y="610" font-size="16">Central and outer patterns differ between views; do not apply a whole-sheet rotation.</text>
+</svg>

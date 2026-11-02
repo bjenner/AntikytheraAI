@@ -1,61 +1,36 @@
-# Tasks (next actions)
+# Active work queue: virtual mechanism
 
-## Active Milestone
-- `Milestone C`: complete and normalize `DRW-001` (`a assembly`) in strict sheet order.
+Source of truth: `ref/meta/onshape_work_queue.csv`. Organization: `docs/onshape/README.md`.
+Previous sheet-by-sheet OpenSCAD tasks are preserved in `docs/onshape/archive/legacy_tasks.md`.
 
-## DRW-001 snapshot
-- Source drawing: `ref/drawings/DRW-001-A-Assembly/a.pdf`
-- Source page PNGs: `ref/drawings/DRW-001-A-Assembly/a_page*.png`
-- Target sheets: `1,2,3,4,5,6,7`
-- Current file presence: all 7 assembly sheet files exist
-- Current priority: quality + ordering + metadata consistency
+## Now
 
-## Ordered execution plan (do in sequence)
+- [x] Create 12-document directory and retain current input experiment as sandbox.
+- [x] Index all 171 engineering sheets, preserving printed-sheet/page verification status.
+- [x] Classify 342 records as 137 named candidates and 205 observations; propose named-part owners.
+- [x] Record user-supplied sandbox URL and screenshot evidence of A1 generation.
+- [ ] ORG-01: Create AK-00 Reference Library in Onshape; import a.pdf and a_page05.png.
+- [ ] REV-01: Prove original-sheet hover review plus native dimensioned drawing using existing A1.
+- [ ] LINK-01: Demonstrate moving subassembly insertion and deliberate version update across documents.
 
-### 1) Baseline and ordering
-- [x] Verify `drw001_sheet1..drw001_sheet7.scad` each compile standalone.
-- [x] Normalize assembly module naming and main-guard consistency in all 7 sheet files.
-- [x] Reorder `use <assemblies/drw001_sheetX.scad>` lines in `scad/main.scad` to 1..7 (contiguous).
-- [x] Ensure `mode == "drw001_sheetX"` branches are present and ordered 1..7 in `scad/main.scad`.
-- [x] Ensure `presets.scad` mode comment list contains ordered `drw001_sheet1..drw001_sheet7`.
+## Next: core milestone
 
-### 2) Part quality pass (a-series only)
-- [x] Review `a1..a12` against `a_page*.png` references for obvious proportion and feature mismatches.
-- [x] Fix high-confidence geometry issues only (OD/ID, thickness, hole locations, tooth count where legible).
-- [x] Keep each part file compliant with project standard:
-  - [x] `part_<id>()` top-level module.
-  - [x] main guard block present.
+- [ ] CAT-01: Reconcile core component identities and ownership using general assembly evidence.
+- [ ] KIN-01: Map single-input paths, rigid groups, axes/carriers, and expected output schedules.
+- [ ] CORE-01: Input/B-wheel placement skeleton with simplified discs.
+- [ ] CORE-02: Sun/date front outputs.
+- [ ] CORE-03: Moon position and phase with explicit motion-producing geometry.
+- [ ] CORE-04: Metonic output.
+- [ ] CORE-05: Integrated core motion, DOF, source, and structural review; named Onshape versions.
 
-### 3) Sheet quality pass (1 to 7)
-- [x] Sheet 1: composition and label sanity.
-- [x] Sheet 2: composition and label sanity.
-- [x] Sheet 3: composition and label sanity.
-- [x] Sheet 4: composition and label sanity.
-- [x] Sheet 5: composition and label sanity.
-- [x] Sheet 6: composition and label sanity.
-- [x] Sheet 7: composition and label sanity.
-- [x] Ensure sheet files reuse part modules and do not duplicate part geometry.
+## Later
 
-### 4) Metadata synchronization
-- [x] Confirm `drawing_index.csv` row `DRW-001` has:
-  - `scad_status=complete`
-  - `scad_sheets_done="1,2,3,4,5,6,7"`
-- [x] Confirm `parts_list.csv` contains stable rows for `a`-series IDs used in `DRW-001`.
-- [x] Add/update `scad_file=...` evidence for updated/added entries.
+- [ ] REAR-01: Remaining rear calendar/eclipse mechanisms.
+- [ ] FULL-01: All planetary systems and complete mechanism.
+- [ ] Manufacturing refinement after complete virtual validation; physical pilot is deferred.
 
-### 5) QA gate
-- [x] Run OpenSCAD compile checks for changed a-series parts (`__LIB_MODE__=1`).
-- [x] Run OpenSCAD compile checks for all 7 `drw001_sheetX` modes.
-- [x] Validate no broken mode routing for `DRW-001` in `main.scad` and `presets.scad`.
+## Each work package
 
-## Definition of done for Milestone C
-- [x] All seven `DRW-001` sheets render from their own files and via `main.scad` modes.
-- [x] `DRW-001` routing and mode declarations are in strict numeric order everywhere.
-- [x] `a`-series parts used by `DRW-001` pass compile checks.
-- [x] Metadata rows for `DRW-001` and its parts are consistent and traceable.
-- [ ] Checkpoint commit created.
-
-## Commit cadence (for this milestone)
-- [ ] `checkpoint 1`: ordering + routing cleanup
-- [ ] `checkpoint 2`: part quality fixes
-- [ ] `checkpoint 3`: sheet quality + metadata + QA
+Identify relationship -> list required parts and source pages -> model in owner document ->
+assemble -> compare against source -> check motion -> record discrepancies/version/next task.
+Jump across drawings when assembly needs demand it. No fine-tooth gate and no automatic Git commit.

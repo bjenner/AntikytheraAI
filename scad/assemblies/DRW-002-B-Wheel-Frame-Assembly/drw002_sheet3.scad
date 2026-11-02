@@ -158,6 +158,7 @@ module drw002_sheet3() {
 
 
 // ---- "main guard" ----
+// Default to previewing when opened directly:
 if (is_undef(__LIB_MODE__)) {
     drw002_sheet3();
 }

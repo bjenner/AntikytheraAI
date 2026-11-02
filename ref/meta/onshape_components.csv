@@ -1,0 +1,444 @@
+component_key,source_part_id,owner_document_key,description,source_page_keys,legacy_part_id,identity_status,canonical_definition_key,envelope_kind,envelope_status,label_status,onshape_element_url,notes
+DRW-001:a1,a1,AK-10,input gear,DRW-001-S02;DRW-001-S05;DRW-001-S07,a1,owning_definition_established,DRW-001:a1,disc,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/18a6631fc3737158724d366f,Bore/key omitted; axial tooth form omitted; no fine teeth
+DRW-001:a10,a10,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S06;DRW-001-S07,a10,owning_definition_established,DRW-001:a10,disc,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/769df258780c086c8856adec,"DRW-001 S06 disc diameter 111 mm, thickness 3 mm; keyed bore and edge rounding omitted; independent measurements unchecked."
+DRW-001:a12,a12,AK-10,B-wheel lock lever,DRW-001-S02;DRW-001-S05,a12,owning_definition_established,DRW-001:a12,box,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/8ffc695f6fb85a6da27d0ceb,Provisional box 29x10x1mm; bounds estimates; pivot at larger hole center; holes and curves omitted. Preserve A11-to-A12 reconciliation. Native measurement unchecked.
+DRW-001:a2,a2,AK-10,input gear washer,DRW-001-S02;DRW-001-S05;DRW-001-S07,a2,owning_definition_established,DRW-001:a2,ring,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c970a2bea404b9b84bc2d517,Sheet5 explicit OD16 ID10 thickness0.7; native ring generated; dimensional measurement still unchecked
+DRW-001:a3,a3,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,a3,owning_definition_established,DRW-001:a3,cylinder,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/e83d42673422f0f2738daa18,Cylinder OD9.8 length16.6 including upper projection; steps/key/grooves omitted. Flush label verified; S05 plan overlay visually checked; independent measurement unchecked.
+DRW-001:a4,a4,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,a4,owning_definition_established,DRW-001:a4,box,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/ffff220bbf40b148dded6d7c,Box16x8x34.2; overall height32.2+2.0 upper projections; holes/rounding omitted. Flush label verified; S05 plan overlay visually checked; independent measurement unchecked.
+DRW-001:a5,a5,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,a5,owning_definition_established,DRW-001:a5,ring,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c5174e67066c7748393183e9,Ring OD12 ID8 length1. Flush label verified; S05 plan overlay visually checked; independent measurement unchecked.
+DRW-001:a6,a6,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S07,a6,owning_definition_established,DRW-001:a6,ring,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/1a2b9182ddb9bacc79f8991b,Tube OD11.8 ID8 length17; slots/grooves and bore steps omitted. Flush label verified; S05 plan overlay visually checked; independent measurement unchecked.
+DRW-001:a7,a7,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S05;DRW-001-S06;DRW-001-S07,a7,owning_definition_established,DRW-001:a7,box,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/8448f2dd1e22c65724e9804e,DRW-001 S06 box 16 x 8 x 40.2 mm; height derived from 35.2 body plus 5 projection; holes and rounded profile omitted; independent measurement unchecked.
+DRW-001:a8,a8,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S06;DRW-001-S07,a8,owning_definition_established,DRW-001:a8,cylinder,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/f3fed23212964e797b6b988b,"DRW-001 S06 pin diameter 3 mm, length 11 mm; drawing shows a8 x2 occurrences; end details deferred. Native dimension measurement unchecked."
+DRW-001:a9,a9,AK-10,input shaft / support / handle,DRW-001-S02;DRW-001-S06;DRW-001-S07,a9,owning_definition_established,DRW-001:a9,cylinder,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/0654e402a9e256854cf80873,"DRW-001 S06 cylinder diameter 14 mm, overall length 46.4 mm; steps, end pins and cross-hole omitted; independent measurements unchecked."
+DRW-001:cp-f5,cp-f5,AK-01,CP Fork 3W 12D 17L 12T.ipt,DRW-001-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-001:cp-f6,cp-f6,AK-01,CP Fork 3W 10D 6L 10T.ipt,DRW-001-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-001:cp-r5,cp-r5,AK-01,CP Rivet 3D 3.6L.ipt,DRW-001-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-002:b0,b0,AK-10,Sun-mounted phase gear,DRW-002-S02;DRW-002-S06,b0,owning_definition_established,DRW-002:b0,disc,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/452d8cad5c07686a80fee32c,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1. Bore and compound axial tooth form omitted; no fine teeth
+DRW-002:b1,b1,AK-10,B wheel / input carrier,DRW-002-S02;DRW-002-S06,b1,owning_definition_established,DRW-002:b1,disc,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/e6f4ab56550e02b97e1e292e,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1. Solid annular envelope; spoke windows and noncentral holes omitted; rim section simplified
+DRW-002:b10,b10,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,b10,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b11,b11,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,b11,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b12,b12,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,b12,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b13,b13,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,b13,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b14,b14,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,b14,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b15,b15,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,b15,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b16,b16,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S09,b16,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b17,b17,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S10,b17,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b18,b18,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S10,b18,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b2,b2,AK-10,annual drive gear,DRW-002-S02;DRW-002-S06,b2,owning_definition_established,DRW-002:b2,disc,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c72eb443a428c5094cf21ca7,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1. Rivet holes omitted; no fine teeth
+DRW-002:b3,b3,AK-10,independent lunar output gear / axle,DRW-002-S02;DRW-002-S06,b3,owning_definition_established,DRW-002:b3,disc,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/21d3960198f401fb220f52c1,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1. Noncircular bore/key omitted; no fine teeth
+DRW-002:b4,b4,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S06,b4,owning_definition_established,DRW-002:b4,cylinder,native_envelope_created,verified_flush_label,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/9340fa127657e58beacc8c7c,"DRW-002 S06 pin diameter 3 mm, length 4 mm. Source labels b4 x4 and also rivet b4 x2 to b2; preserve both claims pending placement reconciliation. Independent dimensions unchecked."
+DRW-002:b5,b5,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S07,b5,owning_definition_established,DRW-002:b5,box,native_envelope_created,created_unverified,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/32b3fd81271146a7e3bfcc03,DRW-002 S07 box envelope 4.5 x 7 x 29.7 mm; fitted length 29.2 also noted on drawing. Four occurrences called out. Label appearance and comparison review pending; independent measurements unchecked.
+DRW-002:b6,b6,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S07,b6,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b7,b7,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,b7,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b8,b8,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,b8,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:b9,b9,AK-10,B assembly hardware,DRW-002-S02;DRW-002-S08,b9,source_qualified_candidate,,box,not_created,not_created,,One owning geometry; b0 mounts on true-Sun axle and b3 is independently rotating. Integration must not rigidly group b0/b3 with b1.
+DRW-002:cp-f1,cp-f1,AK-01,CP Fork 1.5W 3D 5L 6T.ipt,DRW-002-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-002:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T.ipt,DRW-002-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-002:cp-f6,cp-f6,AK-01,CP Fork 3W 10D 6L 10T.ipt,DRW-002-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:bp6,bp6,AK-20,Back Plate Spacer.ipt,DRW-004-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:c1,c1,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:c2,c2,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:c3,c3,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:c4,c4,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:c5,c5,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:c6,c6,AK-40,lunar compound train,DRW-004-S02;DRW-004-S09,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T.ipt,DRW-004-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:cp-f3,cp-f3,AK-01,CP Fork 2W 4D 8L 7T.ipt,DRW-004-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:cp-f4,cp-f4,AK-01,CP Fork 2W 8D 8L 7T.ipt,DRW-004-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:cp8,cp8,AK-01,CP pin 1.5 x 3.5.ipt,DRW-004-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:cp9,cp9,AK-01,CP pin 1 x 3.5.ipt,DRW-004-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:d1,d1,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,d1,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:d2,d2,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,d2,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:d3,d3,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,d3,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:d4,d4,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,d4,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:d5,d5,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,d5,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:d6,d6,AK-40,lunar compound train,DRW-004-S02;DRW-004-S10,d6,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e1,e1,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,e1,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e10,e10,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e11,e11,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e12,e12,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e13,e13,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e2,e2,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,e2,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e3,e3,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S12,e3,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e4,e4,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S13,e4,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e4_alt,e4_alt,AK-20,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-004:e4_cut,e4_cut,AK-20,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-004:e5,e5,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e6,e6,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S11,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e7,e7,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e8,e8,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:e9,e9,AK-40,lunar concentric / carrier train,DRW-004-S02;DRW-004-S16,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:f1,f1,AK-20,f1 Gear 53T.ipt,DRW-004-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-004:f2,f2,AK-20,f2 Gear 30T.ipt,DRW-004-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-004:f3,f3,AK-20,f Axle.ipt,DRW-004-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:ip1,ip1,AK-20,stationary internal plate / axle datums,DRW-004-S02;DRW-004-S07;DRW-004-S08,,source_qualified_candidate,,cylinder,not_created,not_created,,This is the plate. Manual p77 also calls a separate 51T planetary gear ip1; never merge them.
+DRW-004:k1,k1,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:k10,k10,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:k11,k11,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:k2,k2,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:k3,k3,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:k7,k7,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:k8,k8,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:k9,k9,AK-40,lunar pin-slot mechanism,DRW-004-S02;DRW-004-S18,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-004:l1,l1,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:l2,l2,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:l3,l3,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:l4,l4,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:l5,l5,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:l6,l6,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S19,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m1,m1,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:m2,m2,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-004:m3,m3,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m4,m4,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m5,m5,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m6,m6,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m7,m7,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-004:m8,m8,AK-50,calendar and lunar-carrier shared drive,DRW-004-S02;DRW-004-S20,,source_qualified_candidate,,box,not_created,not_created,,"Source IDs for l/m hardware vary between BOM, detail and Metonic drawing; do not merge by suffix."
+DRW-005:cp-f1,cp-f1,AK-01,Common hardware definition; detail callout,DRW-005-S03,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp-f2,cp-f2,AK-01,common pointer / shaft retention hardware,DRW-005-S02;DRW-005-S03,cpf2,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f3,cp-f3,AK-01,common pointer / shaft retention hardware,DRW-005-S02;DRW-005-S03,cpf3,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f4,cp-f4,AK-01,common pointer / shaft retention hardware,DRW-005-S02;DRW-005-S03,cpf4,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f5,cp-f5,AK-01,common pointer / shaft retention hardware,DRW-005-S02;DRW-005-S03,cpf5,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-f6,cp-f6,AK-01,common pointer / shaft retention hardware,DRW-005-S02;DRW-005-S03,cpf6,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-r1,cp-r1,AK-01,Common hardware definition; detail callout,DRW-005-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp-r2,cp-r2,AK-01,Common hardware definition; detail callout,DRW-005-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp-r3,cp-r3,AK-01,Common hardware definition; detail callout,DRW-005-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp-r4,cp-r4,AK-01,Common hardware definition; detail callout,DRW-005-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp-r5,cp-r5,AK-01,common pointer / shaft retention hardware,DRW-005-S02;DRW-005-S03,cpr5,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp-r6,cp-r6,AK-01,Common hardware definition; detail callout,DRW-005-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp1,cp1,AK-01,Common hardware definition; detail callout,DRW-005-S01,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp2,cp2,AK-01,common pointer / shaft retention hardware,DRW-005-S01,cp2,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp3,cp3,AK-01,common pointer / shaft retention hardware,DRW-005-S01,cp3,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp4,cp4,AK-01,Common hardware definition; detail callout,DRW-005-S01,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-005:cp5,cp5,AK-01,common pointer / shaft retention hardware,DRW-005-S01,cp5,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp6,cp6,AK-01,common pointer / shaft retention hardware,DRW-005-S01,cp6,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp7,cp7,AK-01,common pointer / shaft retention hardware,DRW-005-S01,cp7,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp8,cp8,AK-01,common pointer / shaft retention hardware,DRW-005-S01,cp8,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cp9,cp9,AK-01,common pointer / shaft retention hardware,DRW-005-S01,cp9,source_qualified_candidate,,box,not_created,not_created,,Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge.
+DRW-005:cpf1,cpf1,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpf2,cpf2,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpf3,cpf3,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpf4,cpf4,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpf5,cpf5,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpf6,cpf6,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpr1,cpr1,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpr2,cpr2,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpr3,cpr3,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpr4,cpr4,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpr5,cpr5,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-005:cpr6,cpr6,AK-01,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-006:bp1,bp1,AK-20,Back Plate Dials.ipt,DRW-006-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-006:bp2,bp2,AK-20,rear support / plate hardware,DRW-006-S02,,source_qualified_candidate,,box,not_created,not_created,,Referenced by internal-plate assembly and manual pp54-58; detailed identity still to verify.
+DRW-006:bp3,bp3,AK-20,Back Plate Post.ipt,DRW-006-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-006:bp4,bp4,AK-20,Back Plate Post Handle.ipt,DRW-006-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-006:bp5,bp5,AK-20,Back Plate Post Cap.ipt,DRW-006-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-006:bp6,bp6,AK-20,rear support / plate hardware,DRW-006-S02,,source_qualified_candidate,,box,not_created,not_created,,Referenced by internal-plate assembly and manual pp54-58; detailed identity still to verify.
+DRW-006:bp7,bp7,AK-20,Back Plate Support.ipt,DRW-006-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-006:bp8,bp8,AK-20,Back Plate Support Short.ipt,DRW-006-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-006:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T.ipt,DRW-006-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-006:cp8,cp8,AK-01,CP pin 1.5 x 3.5.ipt,DRW-006-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-007:bp2,bp2,AK-20,Back Plate Inner.ipt,DRW-007-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-007:bp6,bp6,AK-20,Back Plate Spacer.ipt,DRW-007-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-007:cal1,cal1,AK-60,Callipic Pointer Axle.ipt,DRW-007-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-007:cp1,cp1,AK-01,CP Pointer Back Small.ipt,DRW-007-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-007:ip1,ip1,AK-20,Internal Mounting Plate.ipt,DRW-007-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-007:p1,p1,AK-60,p1 Gear 60T.ipt,DRW-007-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-007:p2,p2,AK-60,p2 Gear 12T.ipt,DRW-007-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-007:p3,p3,AK-60,p Axle.ipt,DRW-007-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-007:q1,q1,AK-60,q1 Gear 60T.ipt,DRW-007-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-007:q2,q2,AK-60,q Axle.ipt,DRW-007-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-008:cp3,cp3,AK-01,CP Pin D1 L2.ipt,DRW-008-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-008:cp6,cp6,AK-01,CP Orb base large.ipt,DRW-008-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-008:cp7,cp7,AK-01,CP Orb base small.ipt,DRW-008-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-008:dat1,dat1,AK-30,annual date display,DRW-008-S02;DRW-008-S04,dat1,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat10,dat10,AK-30,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-008:dat2,dat2,AK-30,annual date display,DRW-008-S02;DRW-008-S04,dat2,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat3,dat3,AK-30,annual date display,DRW-008-S02;DRW-008-S04,dat3,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat4,dat4,AK-30,annual date display,DRW-008-S02;DRW-008-S04,dat4,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat5,dat5,AK-30,annual date display,DRW-008-S02;DRW-008-S04,dat5,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat6,dat6,AK-30,annual date display,DRW-008-S02;DRW-008-S04,dat6,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat7,dat7,AK-30,annual date display,DRW-008-S02;DRW-008-S05,dat7,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat8,dat8,AK-30,annual date display,DRW-008-S02;DRW-008-S05,dat8,source_qualified_candidate,,box,not_created,not_created,,
+DRW-008:dat9,dat9,AK-30,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-009:cp1,cp1,AK-01,CP Pointer Back Small.ipt,DRW-009-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-009:exe1,exe1,AK-60,Exeligmos Pointer Axle.ipt,DRW-009-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-009:g2,g2,AK-60,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-009:h1,h1,AK-60,h1 Gear 60T.ipt,DRW-009-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-009:h2,h2,AK-60,h2 Gear 15T.ipt,DRW-009-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-009:h3,h3,AK-60,h Axle.ipt,DRW-009-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-009:i1,i1,AK-60,i1 Gear 60T.ipt,DRW-009-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-009:i2,i2,AK-60,i Axle.ipt,DRW-009-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-010:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T.ipt,DRW-010-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-010:fp1,fp1,AK-20,front support / dial reference,DRW-010-S02,fp1,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp10,fp10,AK-20,front support / dial reference,DRW-010-S02,fp10,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp2,fp2,AK-20,front support / dial reference,DRW-010-S02,fp2,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp3,fp3,AK-20,front support / dial reference,DRW-010-S02,fp3,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp4,fp4,AK-20,front support / dial reference,DRW-010-S02,fp4,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp5,fp5,AK-20,front support / dial reference,DRW-010-S02,fp5,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp6,fp6,AK-20,front support / dial reference,DRW-010-S02,fp6,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp7,fp7,AK-20,front support / dial reference,DRW-010-S02,fp7,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp8,fp8,AK-20,front support / dial reference,DRW-010-S02,fp8,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-010:fp9,fp9,AK-20,front support / dial reference,DRW-010-S02,fp9,source_qualified_candidate,,box,not_created,not_created,,Simplified structural/dial reference needed for core; engraving deferred.
+DRW-011:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:cp-fp6,cp-fp6,AK-01,CP Fork 3W 4D 10L 10T,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou1,hou1,AK-20,Housing Front Door,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou10,hou10,AK-20,Housing Dowel Pin,DRW-011-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-011:hou11,hou11,AK-20,Housing Top,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou12,hou12,AK-20,Housing top-bottom,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou13,hou13,AK-20,Housing hinge,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou14,hou14,AK-20,Housing Bottom,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou15,hou15,AK-20,Housing Slider Lock,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou2,hou2,AK-20,Housing Back Door,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou3,hou3,AK-20,Housing Door Knob Scaled,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou4,hou4,AK-20,Housing Door Knob Latch Back cut,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou5,hou5,AK-20,Housing Door Latch OD,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou6,hou6,AK-20,Hinge rivet,DRW-011-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-011:hou7,hou7,AK-20,Housing Pin,DRW-011-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-011:hou8,hou8,AK-20,Hinge top,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-011:hou9,hou9,AK-20,Hinge Bottom,DRW-011-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-012:cp-f3,cp-f3,AK-01,CP Fork 2W 4D 8L 7T.ipt,DRW-012-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-012:cp-f6,cp-f6,AK-01,CP Fork 3W 10D 6L 10T.ipt,DRW-012-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-012:cp-r5,cp-r5,AK-01,CP Rivet 3D 3.6L.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:cp3,cp3,AK-01,CP Pin D1 L2.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:cp9,cp9,AK-01,CP pin 1 x 3.5.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup1,jup1,AK-70,jup1.ipt,DRW-012-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-012:jup10,jup10,AK-70,jup4 axle.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup11,jup11,AK-70,jup5 axle.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup12,jup12,AK-70,Jupiter pointer base top.ipt,DRW-012-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-012:jup13,jup13,AK-70,Jupiter Pointer Orb.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup14,jup14,AK-70,Jupiter pointer pin.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup15,jup15,AK-70,Jupiter Pointer Orb small.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup16,jup16,AK-70,Jupiter pointer pin short.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup17,jup17,AK-70,Jupiter pointer axle bottom.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup18,jup18,AK-70,Jupiter pointer axle top.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup19,jup19,AK-70,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-012:jup2,jup2,AK-70,jup2.ipt,DRW-012-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-012:jup3,jup3,AK-70,jup3.ipt,DRW-012-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-012:jup4,jup4,AK-70,jup4.ipt,DRW-012-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-012:jup5,jup5,AK-70,jup5.ipt,DRW-012-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-012:jup6,jup6,AK-70,jup2 axle OD.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup7,jup7,AK-70,jup2 axle ID.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup8,jup8,AK-70,jup3 axle.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:jup9,jup9,AK-70,jup4 pin.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:mar1,mar1,AK-70,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-012:sp1,sp1,AK-70,Superior Planet Plate.ipt,DRW-012-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-012:sp10,sp10,AK-70,sp2 axle OD.ipt,DRW-012-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-012:sp2,sp2,AK-70,sp2.ipt,DRW-012-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-012:sp9,sp9,AK-70,Jupiter Mars latch.ipt,DRW-012-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-013:cp-f3,cp-f3,AK-01,CP Fork 2W 4D 8L 7T.ipt,DRW-013-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-013:cp3,cp3,AK-01,CP Pin D1 L2.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:cp6,cp6,AK-01,CP Orb base large.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:cp7,cp7,AK-01,CP Orb base small.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:ip1,ip1,AK-20,Superior Planet Plate.ipt,DRW-013-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-013:mar1,mar1,AK-40,mar1.ipt,DRW-013-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-013:mar10,mar10,AK-40,mar4 axle.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar11,mar11,AK-40,mar5 axle.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar12,mar12,AK-40,Mars pointer base top.ipt,DRW-013-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-013:mar13,mar13,AK-40,Mars Pointer Orb.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar14,mar14,AK-40,Mars pointer pin.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar15,mar15,AK-40,Mars Pointer Orb small.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar16,mar16,AK-40,Mars pointer pin short.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar17,mar17,AK-40,Mars pointer axle bottom.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar18,mar18,AK-40,Mars pointer axle top.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar2,mar2,AK-40,mar2.ipt,DRW-013-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-013:mar3,mar3,AK-40,mar3.ipt,DRW-013-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-013:mar4,mar4,AK-40,mar4.ipt,DRW-013-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-013:mar5,mar5,AK-40,mar5.ipt,DRW-013-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-013:mar6,mar6,AK-40,mar2 axle OD.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar7,mar7,AK-40,mar2 axle ID.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar8,mar8,AK-40,mar4 pin.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:mar9,mar9,AK-40,mar3 axle.ipt,DRW-013-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-013:sp9,sp9,AK-70,Jupiter Mars latch.ipt,DRW-013-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T.ipt,DRW-014-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:cp-r6,cp-r6,AK-01,CP Rivet 3D 2.6L.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:cp3,cp3,AK-01,CP Pin D1 L2.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:cp8,cp8,AK-01,CP pin 1.5 x 3.5.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer1,mer1,AK-80,mer1.ipt,DRW-014-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-014:mer10,mer10,AK-80,mer4 pin disk.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer11,mer11,AK-80,Mercury pin.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer12,mer12,AK-80,mer4 axle.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer13,mer13,AK-80,Mercury Axle.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer14,mer14,AK-80,mer4 shim.ipt,DRW-014-S02,,source_qualified_candidate,,ring,not_created,not_created,,
+DRW-014:mer15,mer15,AK-80,Mercury Slot.ipt,DRW-014-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:mer16,mer16,AK-80,Mercury phase pointer.ipt,DRW-014-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:mer17,mer17,AK-80,Mercury pointer base top.ipt,DRW-014-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:mer18,mer18,AK-80,Mercury Pointer Orb.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer19,mer19,AK-80,Mercury pointer pin wide.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer2,mer2,AK-80,mer2.ipt,DRW-014-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-014:mer20,mer20,AK-80,Mercury Pointer Orb small.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer21,mer21,AK-80,Mercury pointer pin.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer22,mer22,AK-80,Mercury pointer axle bottom.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer23,mer23,AK-80,Mercury pointer axle top.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer24,mer24,AK-80,Mercury Slot Spacer.ipt,DRW-014-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:mer3,mer3,AK-80,mer3.ipt,DRW-014-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-014:mer4,mer4,AK-80,mer4.ipt,DRW-014-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-014:mer5,mer5,AK-80,mer1 mer2 axle.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer6,mer6,AK-80,mercury axle ID.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-014:mer7,mer7,AK-80,mer1 mer2 latch.ipt,DRW-014-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:mer8,mer8,AK-80,mer1 mer2 latch bush.ipt,DRW-014-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-014:mer9,mer9,AK-80,mer3 axle.ipt,DRW-014-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-015:cp-f6,cp-f6,AK-01,CP Fork 2W 4D 8L 7T.ipt,DRW-015-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-015:cp2,cp2,AK-01,CP Pointer Slider Base.ipt,DRW-015-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-015:cp6,cp6,AK-01,CP Pointer Spacer.ipt,DRW-015-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-015:l1,l1,AK-50,l1 Gear 38T.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:l2,l2,AK-50,l2 Gear 53T.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:l3,l3,AK-50,l1 l2 Axle.ipt,DRW-015-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-015:l4,l4,AK-50,l2 Gear washer 1.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:l5,l5,AK-50,l2 Gear washer 2.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:l6,l6,AK-50,l1 l2  Axle washer.ipt,DRW-015-S02,,source_qualified_candidate,,ring,not_created,not_created,,
+DRW-015:m1,m1,AK-50,m1 Gear 96T.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:m2,m2,AK-50,m2 Gear 15T.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:m3,m3,AK-50,m3 Gear 27T.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:m4,m4,AK-50,m  Axle washer.ipt,DRW-015-S02,,source_qualified_candidate,,ring,not_created,not_created,,
+DRW-015:m5,m5,AK-50,m1 Gear washer 1.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:m6,m6,AK-50,m1 Gear washer 2.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:m7,m7,AK-50,m3 Gear e3 Guard.ipt,DRW-015-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:m8,m8,AK-50,m1 Axle.ipt,DRW-015-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-015:met1,met1,AK-50,Metonic pointer,DRW-015-S02;DRW-015-S05,,source_qualified_candidate,,box,not_created,not_created,,met2 output coupling and slider identity remain to trace.
+DRW-015:met2,met2,AK-50,Metonic pointer,DRW-015-S02;DRW-015-S05,,source_qualified_candidate,,box,not_created,not_created,,met2 output coupling and slider identity remain to trace.
+DRW-015:met3,met3,AK-50,Metonic pointer,DRW-015-S02;DRW-015-S05,,source_qualified_candidate,,box,not_created,not_created,,met2 output coupling and slider identity remain to trace.
+DRW-015:n1,n1,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,,source_qualified_candidate,,disc,not_created,not_created,,n1/n2/n3 counts conflict with manual p77; no automatic resolution.
+DRW-015:n2,n2,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,,source_qualified_candidate,,disc,not_created,not_created,,n1/n2/n3 counts conflict with manual p77; no automatic resolution.
+DRW-015:n3,n3,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,,source_qualified_candidate,,disc,not_created,not_created,,n1/n2/n3 counts conflict with manual p77; no automatic resolution.
+DRW-015:n4,n4,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-015:n5,n5,AK-50,Metonic compound gear / axle,DRW-015-S02;DRW-015-S06,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-016:b0,b0,AK-10,b0 Gear 20T cut,DRW-016-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-016:b3,b3,AK-10,b3 Gear 32T,DRW-016-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-016:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-016:ma1,ma1,AK-40,Moon phase bevel gear,DRW-016-S02;DRW-016-S04;DRW-016-S08,,source_qualified_candidate,,disc,not_created,not_created,,Manual also calls it ma0; Sheet 4 title says mb2; PDF page 8 repeats printed Sheet 5. Preserve qualified IDs.
+DRW-016:moo1,moo1,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo10,moo10,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo11,moo11,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo12,moo12,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo13,moo13,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo14,moo14,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo2,moo2,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo3,moo3,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo5,moo5,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo6,moo6,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo7,moo7,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo8,moo8,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-016:moo9,moo9,AK-40,lunar position / phase display,DRW-016-S02,,source_qualified_candidate,,box,not_created,not_created,,BOM identity only; detailed sheet numbering/callout variants need review.
+DRW-017:cp-f6,cp-f6,AK-01,CP Fork 3W 4D 10L 10T,DRW-017-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-017:cp3,cp3,AK-01,Pin D1mm x L2mm,DRW-017-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-017:nod1,nod1,AK-40,nod1,DRW-017-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-017:nod10,nod10,AK-40,Node pointer axle bottom,DRW-017-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-017:nod11,nod11,AK-40,Node pointer axle top,DRW-017-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-017:nod2,nod2,AK-40,nod2,DRW-017-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-017:nod3,nod3,AK-40,nod3,DRW-017-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-017:nod4,nod4,AK-40,nod4,DRW-017-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-017:nod5,nod5,AK-40,nod1 axle,DRW-017-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-017:nod6,nod6,AK-40,node axle ID,DRW-017-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-017:nod7,nod7,AK-40,node axle OD,DRW-017-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-017:nod8,nod8,AK-40,Node post,DRW-017-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-017:nod9,nod9,AK-40,Node pointer,DRW-017-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-018:cp1,cp1,AK-01,CP Pointer Back Small.ipt,DRW-018-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-018:o1,o1,AK-60,o1 Gear 60T.ipt,DRW-018-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-018:o2,o2,AK-60,o Axle.ipt,DRW-018-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-018:oly1,oly1,AK-60,Olympiad Pointer Axle.ipt,DRW-018-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-019:bp1,bp1,AK-20,Back Plate Dials.ipt,DRW-019-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-019:bp2,bp2,AK-20,Back Plate Inner.ipt,DRW-019-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-019:cp2,cp2,AK-01,CP Pointer Slider Base.ipt,DRW-019-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-019:cp6,cp6,AK-01,CP Pointer Spacer.ipt,DRW-019-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-019:f1,f1,AK-60,f1 Gear 53T.ipt,DRW-019-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-019:f2,f2,AK-60,f2 Gear 30T.ipt,DRW-019-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-019:f3,f3,AK-60,f Axle.ipt,DRW-019-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-019:g1,g1,AK-60,g1 Gear 54T.ipt,DRW-019-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-019:g2,g2,AK-60,g2 Gear 20T.ipt,DRW-019-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-019:g3,g3,AK-60,g Axle.ipt,DRW-019-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-019:sar1,sar1,AK-60,Saros Pointer.ipt,DRW-019-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-019:sar2,sar2,AK-60,Saros Axle.ipt,DRW-019-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:cp-f3,cp-f3,AK-01,CP Fork 2W 4D 8L 7T.ipt,DRW-020-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-020:cp3,cp3,AK-01,CP Pin D1 L2.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat1,sat1,AK-70,shared Sun drive interface,DRW-020-S02,,source_qualified_candidate,,box,not_created,not_created,,Manual p46 and pp60-61 require shared Saturn/Sun support. Confirm minimum front gear set before true-Sun assembly.
+DRW-020:sat10,sat10,AK-70,sat3 axle ID.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat11,sat11,AK-70,sat3 latch.ipt,DRW-020-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-020:sat12,sat12,AK-70,sat3 leaver post ID.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat13,sat13,AK-70,sat3 leaver post OD.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat15,sat15,AK-70,sat4 axle.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat16,sat16,AK-70,sat5 pin.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat17,sat17,AK-70,sat5 axle.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat18,sat18,AK-70,sat5 axle OD.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat19,sat19,AK-70,sat6 axle.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat2,sat2,AK-70,sat2.ipt,DRW-020-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-020:sat20,sat20,AK-70,Saturn pointer base top.ipt,DRW-020-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-020:sat21,sat21,AK-70,Saturn Pointer Orb.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat22,sat22,AK-70,Saturn pointer pin.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat23,sat23,AK-70,Saturn Pointer Orb small.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat24,sat24,AK-70,Saturn pointer pin short.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat25,sat25,AK-70,Saturn pointer axle bottom.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat26,sat26,AK-70,Saturn pointer axle top.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat3,sat3,AK-70,sat3.ipt,DRW-020-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-020:sat4,sat4,AK-70,sat4.ipt,DRW-020-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-020:sat5,sat5,AK-70,sat5.ipt,DRW-020-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-020:sat6,sat6,AK-70,sat6.ipt,DRW-020-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-020:sat7,sat7,AK-70,sat1 axle ID.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat8,sat8,AK-70,sat2 axle OD.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-020:sat9,sat9,AK-70,sat3 axle OD.ipt,DRW-020-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:b0,b0,AK-10,b0 Gear 20T cut.ipt,DRW-021-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-021:sun1,sun1,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun10,sun10,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun11,sun11,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun12,sun12,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun13,sun13,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun14,sun14,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun15,sun15,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S06,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun16,sun16,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S08,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun17,sun17,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S08,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun2,sun2,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun3,sun3,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun4,sun4,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S04,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun5,sun5,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun6,sun6,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun7,sun7,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun8,sun8,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:sun9,sun9,AK-30,true-Sun pin-slot / concentric display,DRW-021-S02;DRW-021-S05,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-021:ven19,ven19,AK-90,Venus pin.ipt,DRW-021-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-022:cp-f6,cp-f6,AK-01,CP Fork 3W 10D 6L 10T.ipt,DRW-022-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-022:cp-r4,cp-r4,AK-01,CP Rivet 3D 3.6L.ipt,DRW-022-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-022:sat1,sat1,AK-70,sat1.ipt,DRW-022-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-022:sat7,sat7,AK-70,sat1 axle ID.ipt,DRW-022-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-022:sp1,sp1,AK-70,shared front reference / annual carrier interface,DRW-022-S02,sp1,source_qualified_candidate,,box,not_created,not_created,,"Early core support dependency, not a request to model all planets."
+DRW-022:sp10,sp10,AK-70,sp2 axle OD.ipt,DRW-022-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-022:sp2,sp2,AK-70,shared front reference / annual carrier interface,DRW-022-S02,sp2,source_qualified_candidate,,box,not_created,not_created,,"Early core support dependency, not a request to model all planets."
+DRW-022:sp3,sp3,AK-70,shared front reference / annual carrier interface,DRW-022-S02,sp3,source_qualified_candidate,,box,not_created,not_created,,"Early core support dependency, not a request to model all planets."
+DRW-022:sp4,sp4,AK-70,sp1 axle.ipt,DRW-022-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-022:sp5,sp5,AK-70,sp3.ipt,DRW-022-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-022:sp6,sp6,AK-70,sp1 pin.ipt,DRW-022-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-022:sp7,sp7,AK-70,sp1 spacer.ipt,DRW-022-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-022:sp8,sp8,AK-70,sp2 axle ID.ipt,DRW-022-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-022:sp9,sp9,AK-70,Jupiter Mars latch.ipt,DRW-022-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-022:spp17,spp17,AK-70,Legacy named candidate - source reconciliation required,,,legacy_named_candidate_pending_source,,box,not_created,not_created,,Not independently matched to a source BOM in this extraction.
+DRW-022:sun1,sun1,AK-30,sun1.ipt,DRW-022-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-022:sun2,sun2,AK-30,sun1 axle ID.ipt,DRW-022-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:cp-f1,cp-f1,AK-01,CP Fork 1.5W 3D 5L 6T.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:cp-f2,cp-f2,AK-01,CP Fork 2W 4D 6L 7T.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:cp-f3,cp-f3,AK-01,CP Fork 2W 4D 8L 7T.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:cp-r1,cp-r1,AK-01,CP Rivet 2D 2L.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:cp3,cp3,AK-01,CP Pointer stopper.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:cp6,cp6,AK-01,CP Orb base large.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:cp7,cp7,AK-01,CP Orb base small.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven1,ven1,AK-90,ven1.ipt,DRW-023-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-023:ven10,ven10,AK-90,ven4 pin disk.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven12,ven12,AK-90,Venus Axle.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven13,ven13,AK-90,Venus Slot.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:ven14,ven14,AK-90,Venus phase pointer.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:ven15,ven15,AK-90,venus axle plate.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven16,ven16,AK-90,ven1 ven2 axle outer.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven17,ven17,AK-90,Venus post.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven18,ven18,AK-90,Venus pin.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven19,ven19,AK-90,Venus pointer base top.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:ven2,ven2,AK-90,ven2.ipt,DRW-023-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-023:ven20,ven20,AK-90,Venus Pointer Orb.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven21,ven21,AK-90,Venus pointer pin.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven22,ven22,AK-90,Venus Pointer Orb small.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven23,ven23,AK-90,Venus pointer pin short.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven24,ven24,AK-90,Venus pointer axle bottom.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven25,ven25,AK-90,Venus pointer axle top.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven3,ven3,AK-90,ven3.ipt,DRW-023-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-023:ven4,ven4,AK-90,ven4.ipt,DRW-023-S02,,source_qualified_candidate,,disc,not_created,not_created,,
+DRW-023:ven5,ven5,AK-90,ven1 ven2 axle.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven6,ven6,AK-90,ven1 axle.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven7,ven7,AK-90,ven3 pin disk axle.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,
+DRW-023:ven8,ven8,AK-90,ven1 ven2 latch.ipt,DRW-023-S02,,source_qualified_candidate,,box,not_created,not_created,,
+DRW-023:ven9,ven9,AK-90,ven4 pin disk axle.ipt,DRW-023-S02,,source_qualified_candidate,,cylinder,not_created,not_created,,

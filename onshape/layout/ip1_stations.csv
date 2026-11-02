@@ -1,0 +1,15 @@
+station_id,x_mm,y_mm,nominal_hole_diameter_mm,source_dimensions,limitations,source_page_key,status
+P00,0,0,12,R6 central opening; R1 side lobe omitted,Origin chosen at R6 circle center; functional shaft identity pending,DRW-004-S08,source_transcribed_not_cad_verified
+P01,-35.7,19.3,7,35.7 horizontal; 19.3 vertical,35.8 oblique callout is retained separately; not a replacement X value,DRW-004-S08,source_transcribed_not_cad_verified
+P02,-22.5,9.9,6,22.5 horizontal; 9.9 vertical,S08 drawing-facing coordinates,DRW-004-S08,source_transcribed_not_cad_verified
+P03,0,16.27,4,same vertical centerline; 16.27 vertical,Not yet assigned a shaft name,DRW-004-S08,source_transcribed_not_cad_verified
+P04,21.2,12.44,4.5,21.2 horizontal; 12.44 vertical,Not yet assigned a shaft name,DRW-004-S08,source_transcribed_not_cad_verified
+P05,-72.7,25.6,3,72.7 horizontal; 25.6 vertical,Alternative chain 16.30 + 56.5 = 72.8; 0.1 mm discrepancy,DRW-004-S08,source_transcribed_not_cad_verified
+P06,-72.7,0,5,same vertical line as P05; horizontal datum,Alternative chain 16.30 + 56.5 = 72.8; 0.1 mm discrepancy,DRW-004-S08,source_transcribed_not_cad_verified
+P07,-56.5,-13.8,3,56.5 horizontal; 13.8 vertical,With P06 gives 16.2 rather than source 16.30,DRW-004-S08,source_transcribed_not_cad_verified
+P08,-84.23,14.05,3,84.23 horizontal; 14.05 vertical,72.7 + 11.48 = 84.18; 0.05 mm discrepancy,DRW-004-S08,source_transcribed_not_cad_verified
+P09,55.9,-1.33,4,55.9 horizontal; 1.33 vertical,Not yet assigned a shaft name,DRW-004-S08,source_transcribed_not_cad_verified
+P10,72.8,25.62,4,72.8 horizontal; 25.62 vertical,Shared vertical line with P11/P12,DRW-004-S08,source_transcribed_not_cad_verified
+P11,72.8,0,3,same vertical line as P10; horizontal datum,Not yet assigned a shaft name,DRW-004-S08,source_transcribed_not_cad_verified
+P12,72.8,-25.62,4,same vertical line as P10; 25.62 vertical,Not yet assigned a shaft name,DRW-004-S08,source_transcribed_not_cad_verified
+P13,82.1,-13.2,3,82.1 horizontal; 13.2 vertical,72.8 + 9.37 = 82.17; 0.07 mm discrepancy,DRW-004-S08,source_transcribed_not_cad_verified

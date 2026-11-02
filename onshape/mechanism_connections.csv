@@ -1,0 +1,29 @@
+connection_id,input_part_id,output_part_id,relationship,axis_relationship,input_teeth,output_teeth,carrier_part_id,rigid_group_id,source_page_keys,status,notes,input_component_key,output_component_key,carrier_component_key,manual_evidence
+INPUT-A1-B1,a1,b1,gear_mesh,perpendicular,48,223,,,DRW-001-S03;DRW-002-S06,source_relationship_candidate,48/223 magnitude corroborated by manual p22; sign must follow chosen orthogonal axis convention. Placement not inferred from outside radii.,DRW-001:a1,DRW-002:b1,,Operating manual p22 section 3.9.1
+RIGID-B1-B2,b1,b2,rigid_group,coaxial,,,,R-B-ANNUAL,DRW-002-S02;DRW-002-S06,source_relationship_candidate,Candidate annual group; keep b3 independent.,DRW-002:b1,DRW-002:b2,,
+RIGID-C1-C2,,,rigid_group,coaxial,,,,R-C,DRW-004-S09,source_relationship_candidate,Riveted c1/c2 compound.,DRW-004:c1,DRW-004:c2,,
+RIGID-D1-D2,d1,d2,rigid_group,coaxial,,,,R-D,DRW-004-S10,source_relationship_candidate,Compound d1/d2 assembly; axle interfaces still to inspect.,DRW-004:d1,DRW-004:d2,,
+RIGID-E1-E6,e1,,rigid_group,coaxial,,,,R-E-OUTPUT,DRW-004-S16,source_relationship_candidate,e1/e6 inner output assembly.,DRW-004:e1,DRW-004:e6,,
+RIGID-E2-E5,e2,,rigid_group,coaxial,,,,R-E-INPUT,DRW-004-S16,source_relationship_candidate,e2/e5 outer input assembly; not rigid with e1/e6.,DRW-004:e2,DRW-004:e5,,
+RIGID-E3-E4,e3,e4,rigid_group,coaxial,,,,R-E-CARRIER,DRW-004-S14,source_relationship_candidate,e3/e4 compound carrier.,DRW-004:e3,DRW-004:e4,,
+RIGID-L1-L2,,,rigid_group,coaxial,,,,R-L,DRW-004-S19,source_relationship_candidate,Compound shared calendar drive.,DRW-004:l1,DRW-004:l2,,
+RIGID-M1-M2,,,rigid_group,coaxial,,,,R-M,DRW-004-S20,source_relationship_candidate,"Candidate common shaft; verify keyed hub and hardware aliases, manual p183.",DRW-004:m1,DRW-004:m2,,
+RIGID-M2-M3,,,rigid_group,coaxial,,,,R-M,DRW-004-S20,source_relationship_candidate,Shared calendar and carrier drive; do not duplicate m3 in Moon document.,DRW-004:m2,DRW-004:m3,,
+RIGID-N1-N2,,,rigid_group,coaxial,,,,R-N,DRW-015-S06,source_relationship_candidate,Press-fit common n4 axle; tooth counts unresolved.,DRW-015:n1,DRW-015:n2,,
+RIGID-N2-N3,,,rigid_group,coaxial,,,,R-N,DRW-015-S06,source_relationship_candidate,Press-fit common n4 axle; no mesh between n2 and n3.,DRW-015:n2,DRW-015:n3,,
+MESH-B2-C1,b2,,gear_mesh,parallel,64,38,,,DRW-002-S04;DRW-004-S04,source_relationship_candidate,"Drawing explicitly names b2/c1; manual p184 says b1/c1, p186 b2/c1.",DRW-002:b2,DRW-004:c1,,
+MESH-C2-D1,,d1,gear_mesh,parallel,48,24,,,DRW-002-S04;DRW-004-S04,source_relationship_candidate,Fixed-axis mesh.,DRW-004:c2,DRW-004:d1,,
+MESH-D2-E2,d2,e2,gear_mesh,parallel,127,32,,,DRW-004-S04,source_relationship_candidate,Source coordinate/distance reconciliation pending.,DRW-004:d2,DRW-004:e2,,
+MESH-B2-L1,b2,,gear_mesh,parallel,64,38,,,DRW-002-S05;DRW-015-S04,source_relationship_candidate,Shared calendar and lunar-carrier branch.,DRW-002:b2,DRW-004:l1,,
+MESH-L2-M1,,,gear_mesh,parallel,53,96,,,DRW-015-S04,source_relationship_candidate,Feeds shared m shaft.,DRW-004:l2,DRW-004:m1,,
+MESH-M2-N1,,,gear_mesh,parallel,15,,,,DRW-015-S03,source_relationship_candidate,Drawing-based n1 claim 53T remains provisional; manual differs.,DRW-004:m2,DRW-015:n1,,
+MESH-M3-E3,,e3,gear_mesh,parallel,27,223,,,DRW-015-S03,source_relationship_candidate,Connect once at integration boundary; do not create circular document references.,DRW-004:m3,DRW-004:e3,,
+MESH-E1-B3,e1,b3,gear_mesh,parallel,32,32,,,DRW-004-S03,source_relationship_candidate,Manual pp45/55: avoid erroneous b3/e2 and e3 disengagement.,DRW-004:e1,DRW-002:b3,,
+MESH-SP2-SUN1,sp2,,gear_mesh,parallel,64,56,b1,,DRW-021-S03,source_relationship_candidate,Front moving-carrier context must be resolved; do not impose absolute 64/56 relation.,DRW-022:sp2,DRW-021:sun1,DRW-002:b1,
+LUNAR-E5-K1,,,carrier_relative_gear_mesh,parallel,50,50,e3,,DRW-004-S05;DRW-004-S18,source_relationship_candidate,Equal tooth counts do not imply equal absolute speeds; use carrier-relative angles.,DRW-004:e5,DRW-004:k1,DRW-004:e3,
+LUNAR-K1-K2,,,pin_slot,parallel_eccentric,,,e3,,DRW-004-S18,source_relationship_candidate,"Explicit eccentric axes, pin k3 and slot in k2. Never replace with fixed gear relation.",DRW-004:k1,DRW-004:k2,DRW-004:e3,
+LUNAR-K2-E6,,,carrier_relative_gear_mesh,parallel,50,50,e3,,DRW-004-S06;DRW-004-S18,source_relationship_candidate,Output to e1/e6 inner shaft; moving carrier explicit.,DRW-004:k2,DRW-004:e6,DRW-004:e3,
+DATE-B1-DAT1,b1,dat1,display_coupling,coaxial,,,,,DRW-002-S03;DRW-008-S03,source_relationship_candidate,Manual p22 says date mechanically coupled to b1. Trace dat7/dat8/sp2 interfaces before CAD mate.,DRW-002:b1,DRW-008:dat1,,Operating manual p22 section 3.9.1
+SUN-PIN-SLOT,,,pin_slot,parallel,,,b1,,DRW-021-S04;DRW-021-S06,source_relationship_candidate,Candidate contact endpoints sun4/sun15; distinguish true-Sun sun16/sun17 assembly. Exact constraint topology pending.,DRW-021:sun1,DRW-021:sun15,DRW-002:b1,Manual p63 step38
+PHASE-B0-MA1,b0,,differential_mesh,perpendicular_moving,20,20,b3,,DRW-016-S03;DRW-016-S04;DRW-021-S08,source_relationship_candidate,Sun-mounted b0 vs lunar carrier b3; drives orb relative to Moon. Do not use fixed global 1:1 gear relation.,DRW-002:b0,DRW-016:ma1,DRW-002:b3,Manual pp49-50 and pp14-17
+METONIC-N1-POINTER,,,display_coupling,coaxial,,,,,DRW-015-S05;DRW-015-S06,source_relationship_candidate,"Pointer/axle/slider coupling remains to identify; five-turn dial schedule is a candidate, not accepted motion.",DRW-015:n1,DRW-015:met1,,

@@ -1,0 +1,8 @@
+from_axis,to_axis,station_pair,calculated_distance_mm,source_distance_mm,source_page_key,status
+B,C,P00;P02,24.581701,24.58,DRW-004-S04,source_comparison_not_acceptance
+C,D,P02;P01,16.204938,16.19,DRW-004-S04,source_comparison_not_acceptance
+D,E,P01;P03,35.828353,35.83,DRW-004-S04,source_comparison_not_acceptance
+B,E,P00;P03,16.270000,16.27,DRW-004-S03,source_comparison_not_acceptance
+C,D,P02;P01,16.204938,16.29,DRW-004-S04,alternative_source_formula_conflict
+D,E,P01;P03,35.828353,39.28,DRW-004-S04,alternative_source_formula_conflict
+B,E,P00;P03,16.270000,16.28,DRW-004-S03,alternative_source_formula_conflict

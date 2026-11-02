@@ -1,6 +1,12 @@
 # AntikytheraAI
 
-OpenSCAD project for building and animating an Antikythera-inspired mechanism with AI assistants.
+Antikythera mechanism reconstruction with AI assistants. Active development targets a complete, connected virtual mechanism in Onshape before manufacturing refinement. OpenSCAD remains a comparison archive.
+
+First major milestone: input drive, supporting structure, Sun/date front display, Moon position and phase, and Metonic calendar. Then the remaining rear cycles and all planetary systems. Fine tooth meshing and physical printing are deferred.
+
+Start with [the guided next session](docs/onshape/START_HERE.md), [project organization](docs/onshape/README.md), or [the searchable local navigator](onshape/navigation/index.html). Review combines source-sheet hover scenes, native dimensioned Onshape drawings, and animated assemblies using the same part definitions.
+
+Run `python3 scripts/check_onshape.py` to check catalogs and experimental profile mathematics. Run `python3 scripts/build_onshape_navigation.py` after catalog updates. These do not validate live CAD or motion. The commands below retain the legacy OpenSCAD workflow.
 
 ## Project Layout
 
