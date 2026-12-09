@@ -151,3 +151,24 @@ class EnvelopeCatalogTests(unittest.TestCase):
         row['status'] = 'created'
         with self.assertRaisesRegex(ValueError, 'missing actual link'):
             check.validate_catalogs(self.tables)
+
+
+spec_status = importlib.util.spec_from_file_location(
+    'generate_parts_status', ROOT/'scripts/generate_parts_status.py')
+status_report = importlib.util.module_from_spec(spec_status)
+spec_status.loader.exec_module(status_report)
+
+
+class ReviewedStatusTests(unittest.TestCase):
+    def test_not_reviewed_is_not_counted(self):
+        self.assertFalse(status_report.is_reviewed_status('not_reviewed'))
+
+    def test_pending_is_not_counted(self):
+        self.assertFalse(status_report.is_reviewed_status('pending_visual_classification'))
+
+    def test_explicit_reviewed_statuses(self):
+        for value in ('rough_outlines_verified_by_user',
+                      'reviewed_no_new_envelopes',
+                      'reviewed_link_issue_resolved'):
+            with self.subTest(status=value):
+                self.assertTrue(status_report.is_reviewed_status(value))

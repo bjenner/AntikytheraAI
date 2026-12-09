@@ -10,6 +10,21 @@ COMPONENTS = ROOT / "ref/meta/onshape_components.csv"
 DRAWING_PAGES = ROOT / "ref/meta/onshape_drawing_pages.csv"
 OUT = ROOT / "docs/onshape/PARTS_STATUS.md"
 
+REVIEWED_PAGE_STATUSES = frozenset({
+    "rough_outlines_verified_by_user",
+    "reviewed_no_new_envelopes",
+    "reviewed_link_issue_resolved",
+})
+
+
+def is_reviewed_status(status):
+    """Return True only for explicit reviewed states.
+
+    Statuses are matched exactly. A substring check wrongly treats
+    ``not_reviewed`` as reviewed.
+    """
+    return status in REVIEWED_PAGE_STATUSES
+
 
 def main():
     with COMPONENTS.open(newline="") as f:
@@ -38,7 +53,8 @@ def main():
     # reviewed sheets
     with DRAWING_PAGES.open(newline="") as f:
         pages = list(csv.DictReader(f))
-    reviewed = [p for p in pages if "verified" in p["review_status"] or "reviewed" in p["review_status"]]
+    reviewed = [p for p in pages if is_reviewed_status(p["review_status"])]
+    status_counts = Counter(p["review_status"] for p in pages)
 
     lines = []
     lines.append("# Onshape part envelope status")
@@ -53,7 +69,11 @@ def main():
     lines.append(f"- Created with verified flush label: {labels.get('verified_flush_label', 0)}")
     lines.append(f"- Created with unverified label: {labels.get('created_unverified', 0)}")
     lines.append(f"- Created with no label recorded: {labels.get('not_created', 0)}")
-    lines.append(f"- Source sheets reviewed as rough outlines: {len(reviewed)}")
+    lines.append(f"- Source sheets reviewed: {len(reviewed)} of {len(pages)}")
+    lines.append(
+        "- Review status counts: "
+        + ", ".join(f"{key}={value}" for key, value in sorted(status_counts.items()))
+    )
     lines.append("")
     lines.append("## Reviewed source sheets")
     lines.append("")

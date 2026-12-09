@@ -5,92 +5,51 @@ Generated from `ref/meta/onshape_components.csv` and `ref/meta/onshape_drawing_p
 ## Summary
 
 - Unique source part IDs in component catalog: 352
-- Native envelopes created: 84
-- Not yet created: 268
+- Native envelopes created: 88
+- Not yet created: 264
 - Created with verified flush label: 18
 - Created with unverified label: 12
-- Created with no label recorded: 54
-- Source sheets reviewed as rough outlines: 171
+- Created with no label recorded: 58
+- Source sheets reviewed: 77 of 171
+- Review status counts: not_reviewed=94, reviewed_link_issue_resolved=5, reviewed_no_new_envelopes=58, rough_outlines_verified_by_user=14
 
 ## Reviewed source sheets
 
 | Sheet | Parts | Review status | Notes |
 |---|---|---|---|
-| DRW-001-S01 |  | not_reviewed |  |
-| DRW-001-S02 |  | not_reviewed | Part-list source label a11 reconciles to a12; see source register |
-| DRW-001-S03 |  | not_reviewed |  |
-| DRW-001-S04 |  | not_reviewed |  |
-| DRW-001-S05 | a1;a2;a3;a4;a5;a6;a12 | rough_outlines_verified_by_user | Live GUI review 2026-10-31: PDF page 5 is printed Sheet 5 of 7, title block Rev 8.0 (catalog family revision retained). Hover and native drawing created in retained sandbox; no source fidelity acceptance. See onshape/qa/a1_presentation_review.md Core map audit records actual page Rev 8.0, superseding family revision label.; six-envelope source overlay created; no dimensional acceptance User review 2026-11-09: all envelopes on Sheet 5 verified as rough outlines created; no dimensional or source-fidelity acceptance. |
-| DRW-001-S06 | a7;a8;a9;a10 | rough_outlines_verified_by_user | A7 through A10 envelopes and original source page visible together; independent dimensions and grouped native drawing pending. User review 2026-11-09: all envelopes on Sheet 6 verified as rough outlines created; no dimensional or source-fidelity acceptance. |
-| DRW-001-S07 |  | not_reviewed |  |
-| DRW-002-S01 |  | not_reviewed |  |
-| DRW-002-S02 |  | not_reviewed |  |
-| DRW-002-S03 |  | not_reviewed |  |
-| DRW-002-S04 |  | not_reviewed |  |
-| DRW-002-S05 |  | not_reviewed |  |
+| DRW-001-S05 | a1;a2;a3;a4;a5;a6;a12 | rough_outlines_verified_by_user | Live GUI review 2026-10-31: PDF page 5 is printed Sheet 5 of 7, title block Rev 8.0 (catalog family revision retained). Hover and native drawing created in retained sandbox; no source fidelity acceptance. See onshape/qa/a1_presentation_review.md Core map audit records actual page Rev 8.0, superseding family revision label.; six-envelope source overlay created; no dimensional acceptance User review 2026-11-09: all envelopes on Sheet 5 verified as rough outlines created; no dimensional or source-fidelity acceptance. Separate provisional A1/A3 assembled hover: https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/fc718e70fc5546a56a14ca08 |
+| DRW-001-S06 | a7;a8;a9;a10 | rough_outlines_verified_by_user | A7 through A10 envelopes and original source page visible together; independent dimensions and grouped native drawing pending. User review 2026-11-09: all envelopes on Sheet 6 verified as rough outlines created; no dimensional or source-fidelity acceptance. Separate provisional A8 assembled hover: https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/d804f85f4b43c9d6dc7a447d |
 | DRW-002-S06 | b0;b1;b2;b3;b4 | rough_outlines_verified_by_user | ; six-envelope source overlay created; no dimensional acceptance; small B overlay https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c69ee18d751ce3f04589fa1e; B4 added to small-part overlay; x4 and rivet x2 claims require reconciliation. User review 2026-11-09: all envelopes on Sheet 6 (B1 and B0/B2/B3/B4 overlays) verified as rough outlines created; no dimensional or source-fidelity acceptance. User review 2026-11-09: all envelopes on Sheet 6 (B1 and B0/B2/B3/B4 overlays) verified as rough outlines created; no dimensional or source-fidelity acceptance. |
 | DRW-002-S07 | b5;b6 | rough_outlines_verified_by_user | B5 and B6 side-view overlay; native drawing and independent measurements pending. User review 2026-11-09: all envelopes on Sheet 7 verified as rough outlines created; no dimensional or source-fidelity acceptance. |
 | DRW-002-S08 | b7;b8;b9;b10 | rough_outlines_verified_by_user | Four simplified envelopes over source views. B7 interpretation and B10 hole spacing remain unresolved; native drawing and independent measurements pending. User review 2026-11-09: all envelopes on Sheet 8 verified as rough outlines created; no dimensional or source-fidelity acceptance. |
 | DRW-002-S09 | b11;b12;b13;b14;b15;b16 | rough_outlines_verified_by_user | B11 plate and B12 pin envelopes over source detail views. B12 quantity two. Assembly callouts require identity reconciliation; other parts and native drawing pending. B13 roller over end view; axial length estimated pending confirmation. B14 sleeve added over end view; bore deferred. B15 straight wire proxy over side view; bends deferred. Update: B15 now includes two provisional right-angle returns. B16 cylinder envelope added over end view; taper and rounding deferred. B17 is also referenced in assembly annotation and requires reconciliation. Independent measurements and native drawing pending. User review 2026-11-09: all envelopes on Sheet 9 verified as rough outlines created; no dimensional or source-fidelity acceptance. |
 | DRW-002-S10 | b17;b18 | rough_outlines_verified_by_user | B17 post and B18 plate envelopes shown over detail views. B18 cutout, rounded corners and holes deferred; B17 fitted length remains open. Independent measurements and native drawing pending. User review 2026-11-09: all envelopes on Sheet 10 verified as rough outlines created; no dimensional or source-fidelity acceptance. |
-| DRW-003-S01 |  | not_reviewed |  |
-| DRW-004-S01 |  | not_reviewed |  |
-| DRW-004-S02 |  | not_reviewed |  |
-| DRW-004-S03 |  | not_reviewed |  |
-| DRW-004-S04 |  | not_reviewed |  |
-| DRW-004-S05 |  | not_reviewed |  |
-| DRW-004-S06 |  | not_reviewed |  |
-| DRW-004-S07 |  | not_reviewed |  |
 | DRW-004-S08 |  | rough_outlines_verified_by_user | IP1 318 x 184 x 2 mm envelope; hole positions and detailed geometry deferred. Face label and independent verification pending. User review 2026-11-09: rough outline (IP1) verified as created; no dimensional or source-fidelity acceptance. |
 | DRW-004-S09 |  | rough_outlines_verified_by_user | C1 through C6 outlines overlaid. User identifies cp-f3 as a fork referenced by the assembly and defined elsewhere; common-parts candidate detail DRW-005 S03. Title block also lists cp15; its meaning remains to be checked. Labels and independent measurements pending. User review 2026-11-10: rough outlines verified as created; no dimensional or source-fidelity acceptance. |
-| DRW-004-S10 | d1;d2;d3;d4;d5;d6 | rough_outlines_verified_by_user | D1-D6 overlays; D6 overall height corrected to 6 mm. Drawing image placement and independent measurements pending. User review 2026-11-10: rough outlines verified as created; no dimensional or source-fidelity acceptance. |
+| DRW-004-S10 | d1;d2;d3;d4;d5;d6 | rough_outlines_verified_by_user | D1-D6 overlays; D6 overall height corrected to 6 mm. Drawing image placement and independent measurements pending. User review 2026-11-10: rough outlines verified as created; no dimensional or source-fidelity acceptance. 2026-11-24: D1/D3 assembled comparison uses a fixed 1 mm board with the full Sheet 10 decal. At 210 mm page width the D2 edge view spans about 56.3 mm versus source diameter 56.2 mm. The review mate positions the linked assembly about 15 mm above the decal at its D1 connector. Top-view alignment is approximate and a positive board gap was observed edge-on. Source board: https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/c91c831577d4c28d28786ff3. Earlier individual-part comparison: https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/f66d5bcb55aca8e25e68a96f. Shared review also contains linked D1-D6 envelope instances above their individual plan views. Each instance has its own review-only Fastened mate with an 8 mm gap above the decal. Top and edge-on views were inspected in Onshape. 2026-11-24: Native ISO A3 drawing linked to D1-D6. Thirteen of 14 envelope dimensions agree with source Sheet 10. D5 bore measures 5 mm in Onshape versus 6 mm on the source. 2026-11-24: The D2/D6 working subassembly is linked in the same review over the d2 sub assembly illustration. A second 1 mm board uses the full decal at 420 mm width for this view. Top and edge-on checks showed close registration and positive clearance. The working 5 mm axial offset is provisional. Working assembly: https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/96871698f097fc5bb6ae979f. 2026-11-25: Added the linked combined D1/D2 stack over the lower-right assembly illustration on the existing 420 mm decal board. The model uses the D1/D3 and D2/D6 subassemblies, D5 and a versioned CP-F2 envelope. Sheet 10 calls the retainer cp16, while Sheet 2 calls it CP-F2. Top-view alignment and a positive board gap were observed. Axial placements and fit remain provisional. Combined working assembly: https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/52f2b59dc9f2994971d4b2cf. 2026-11-25: Corrected the owning D5 bore to the source diameter of 6 mm. The updated native drawing shows diameter 6 mm, outside diameter 9 mm and thickness 0.1 mm. All 14 checked envelope dimensions now match. Onshape Measure reported 6.000 mm on the linked D5 bore in both the working and review assemblies. 2026-11-25: D2 now has a source-dimensioned 17 mm through bore. Verified the associative drawing callout and measured 17.000 mm in the part, working subassembly and sheet review. D6 still uses a solid 20 mm envelope. The D2/D6 fit remains provisional. Sheet 2 lists D4 as the first D1 gear washer and locates D5 between D1 and the internal plate. The Sheet 2 exploded view, Sheet 10 assembly views and manual photos on printed pages 54, 58 and 187 leave D4 placement unresolved. 2026-11-25: D6 now has a 1 mm tall Ø17 pilot and seats D2 on the flange at the existing 5 mm offset from the D6 base. Onshape Measure reported Ø17.000 mm on the pilot. The two-part assembly has zero nominal diametral clearance and Onshape reported no interferences. The native drawing shows the stepped D6 profile, Ø17 pilot and Ø14 recess. The revised D6 is visible both individually and in the linked stacks in the same Sheet 10 review. |
 | DRW-004-S11 | e1;e2 | rough_outlines_verified_by_user | E1, E2, E5 and E6 overlays. Approximate 2:1 view calibration. Independent dimensions, labels and native drawing pending. User review 2026-11-10: rough outlines verified as created; no dimensional or source-fidelity acceptance. |
 | DRW-004-S12 | e3 | rough_outlines_verified_by_user | E3 overlay; model 60.8 mm instructed from legacy, visibly smaller than S12 depiction. Source size and identity require reconciliation; do not treat as verified. User review 2026-11-10: rough outlines verified as created; no dimensional or source-fidelity acceptance. |
 | DRW-004-S13 | e4 | rough_outlines_verified_by_user | E4 overlay; model 105.2 mm differs from S13 annular E4 R50.19 (100.38 mm diameter); S12 cut pattern has R52.60. Identity and dimensions require reconciliation. User review 2026-11-10: rough outlines verified as created; no dimensional or source-fidelity acceptance. |
-| DRW-004-S14 |  | not_reviewed |  |
-| DRW-004-S15 |  | not_reviewed |  |
 | DRW-004-S16 |  | rough_outlines_verified_by_user | E8-E12 overlaid; source views approximately calibrated to title-block 2:1 scale. Labels and independent measurements pending. User review 2026-11-10: rough outlines verified as created; no dimensional or source-fidelity acceptance. |
-| DRW-004-S17 |  | not_reviewed |  |
 | DRW-004-S18 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
 | DRW-004-S19 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
 | DRW-004-S20 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
-| DRW-005-S01 |  | not_reviewed |  |
-| DRW-005-S02 |  | not_reviewed |  |
-| DRW-005-S03 |  | not_reviewed |  |
-| DRW-006-S01 |  | not_reviewed |  |
-| DRW-006-S02 |  | not_reviewed |  |
-| DRW-006-S03 |  | not_reviewed |  |
 | DRW-006-S04 |  | reviewed_link_issue_resolved | User review 2026-11-09: sheet reviewed; no new rough outlines created. ISSUE: BP1 part changes (including simplified/renamed part) are not reflected in the DRW-006 S04 drawing; derived/link appears stale. See https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/b186139b95e24611b0fdb706 Resolved by user 2026-11-09: linked-document version updated; drawings now reflect part changes. |
-| DRW-006-S05 |  | not_reviewed |  |
 | DRW-006-S06 |  | reviewed_link_issue_resolved | ISSUE: BP2 part changes are not reflected in the DRW-006 S06 drawing; derived/link appears stale. Resolved by user 2026-11-09: linked-document version updated; drawings now reflect part changes. |
 | DRW-006-S07 |  | reviewed_link_issue_resolved | ISSUE: DRW-006 S07 parts BP3-BP7 appear to be copies rather than live links; updating the parts does not update the drawing. Resolved by user 2026-11-09: linked-document version updated; drawings now reflect part changes. |
-| DRW-007-S01 |  | not_reviewed |  |
-| DRW-007-S02 |  | not_reviewed |  |
-| DRW-007-S03 |  | not_reviewed |  |
 | DRW-007-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-007 S04 - CAL1 overlay reviewed; no new rough outlines created. |
 | DRW-007-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-007 S05 - P1 P2 P3 Q1 Q2 overlay reviewed; no new rough outlines created. |
-| DRW-008-S01 |  | not_reviewed |  |
-| DRW-008-S02 |  | not_reviewed |  |
-| DRW-008-S03 |  | not_reviewed |  |
 | DRW-008-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
 | DRW-008-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
-| DRW-009-S01 |  | not_reviewed |  |
-| DRW-009-S02 |  | not_reviewed |  |
-| DRW-009-S03 |  | not_reviewed |  |
 | DRW-009-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-009 S04 - EXE1 overlay reviewed; no new rough outlines created. |
 | DRW-009-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-009 S05 - H1 H2 H3 overlay reviewed; no new rough outlines created. |
 | DRW-009-S06 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-009 S06 - I1 I2 overlay reviewed; no new rough outlines created. |
-| DRW-010-S01 |  | not_reviewed |  |
-| DRW-010-S02 |  | not_reviewed |  |
-| DRW-010-S03 |  | not_reviewed |  |
 | DRW-010-S04 |  | reviewed_link_issue_resolved | ISSUE: DRW-010 S04 FP1 part changes are not reflected in the drawing; derived/link appears stale. Resolved by user 2026-11-09: linked-document version updated; drawings now reflect part changes. |
 | DRW-010-S05 |  | reviewed_link_issue_resolved | ISSUE: DRW-010 S05 FP2 part changes are not reflected in the drawing; derived/link appears stale. Resolved by user 2026-11-09: linked-document version updated; drawings now reflect part changes. |
 | DRW-010-S06 |  | reviewed_no_new_envelopes | User review 2026-11-09: sheet reviewed; no new rough outlines created. |
 | DRW-010-S07 |  | reviewed_no_new_envelopes | User review 2026-11-09: sheet reviewed; no new rough outlines created. |
 | DRW-010-S08 |  | reviewed_no_new_envelopes | User review 2026-11-09: sheet reviewed; no new rough outlines created. |
 | DRW-010-S09 |  | reviewed_no_new_envelopes | User review 2026-11-09: sheet reviewed (FP9 and FP10 calibrated review); no new rough outlines created. |
-| DRW-011-S01 |  | not_reviewed |  |
-| DRW-011-S02 |  | not_reviewed |  |
 | DRW-011-S03 |  | reviewed_no_new_envelopes | User review 2026-11-09: sheet reviewed; no new rough outlines created. |
 | DRW-011-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
 | DRW-011-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
@@ -98,89 +57,37 @@ Generated from `ref/meta/onshape_components.csv` and `ref/meta/onshape_drawing_p
 | DRW-011-S07 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
 | DRW-011-S08 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
 | DRW-011-S09 |  | reviewed_no_new_envelopes | User review 2026-11-10: sheet reviewed; no new rough outlines created. |
-| DRW-012-S01 |  | not_reviewed |  |
-| DRW-012-S02 |  | not_reviewed |  |
-| DRW-012-S03 |  | not_reviewed |  |
-| DRW-012-S04 |  | not_reviewed |  |
 | DRW-012-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-012 S05 - Jupiter overlay reviewed; no new rough outlines created. |
 | DRW-012-S06 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-012 S06 - Jupiter comparison reviewed; no new rough outlines created. |
 | DRW-012-S07 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-012 S07 - Jupiter comparison reviewed; no new rough outlines created. |
 | DRW-012-S08 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-012 S08 - Jupiter small parts comparison reviewed; no new rough outlines created. User review 2026-11-10: REV - DRW-012 S08 - Jupiter pointer comparison also reviewed; same sheet, separate pointer view. |
 | DRW-012-S09 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-012 S09 - Jupiter comparison reviewed; no new rough outlines created. |
-| DRW-013-S01 |  | not_reviewed |  |
-| DRW-013-S02 |  | not_reviewed |  |
-| DRW-013-S03 |  | not_reviewed |  |
 | DRW-013-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-013 S04 - Mars comparison reviewed; no new rough outlines created. |
 | DRW-013-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-013 S05 - Mars comparison reviewed; no new rough outlines created. |
 | DRW-013-S06 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-013 S06 - Mars comparison reviewed; no new rough outlines created. |
 | DRW-013-S07 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-013 S07 - Mars comparison reviewed; no new rough outlines created. |
-| DRW-014-S01 |  | not_reviewed |  |
-| DRW-014-S02 |  | not_reviewed |  |
-| DRW-014-S03 |  | not_reviewed |  |
-| DRW-014-S04 |  | not_reviewed |  |
-| DRW-014-S05 |  | not_reviewed |  |
 | DRW-014-S06 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-014 S06 - Mercury comparison reviewed; no new rough outlines created. |
 | DRW-014-S07 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-014 S07 - Mercury comparison reviewed; no new rough outlines created. |
 | DRW-014-S08 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-014 S08 - Mercury comparison reviewed; MER14 duplicate names on S08 and S09. No new rough outlines created. |
 | DRW-014-S09 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-014 S09 - Mercury comparison reviewed; includes duplicate-named MER14 (also on S08). No new rough outlines created. |
 | DRW-014-S10 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-014 S10 - Mercury comparison reviewed; no new rough outlines created. |
-| DRW-015-S01 |  | not_reviewed |  |
-| DRW-015-S02 |  | not_reviewed |  |
-| DRW-015-S03 |  | not_reviewed |  |
-| DRW-015-S04 |  | not_reviewed |  |
 | DRW-015-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-015 S05 - Metonic comparison reviewed; no new rough outlines created. |
 | DRW-015-S06 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-015 S06 - Metonic comparison reviewed; no new rough outlines created. |
-| DRW-016-S01 |  | not_reviewed |  |
-| DRW-016-S02 |  | not_reviewed |  |
-| DRW-016-S03 |  | not_reviewed |  |
-| DRW-016-S04 |  | not_reviewed |  |
-| DRW-016-S05 |  | not_reviewed |  |
-| DRW-016-S06 |  | not_reviewed |  |
 | DRW-016-S07 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-016 S07 - Moon comparison reviewed; no new rough outlines created. |
 | DRW-016-S08 |  | reviewed_no_new_envelopes | Core source audit: PDF page 8 prints Sheet 5; use PDF key, not printed sheet as unique identity. User review 2026-11-10: REV - DRW-016 S08 - Moon comparison reviewed; no new rough outlines created. |
 | DRW-016-S09 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-016 S09 - Moon comparison reviewed; second MOO7 variant named "MOO7 dome". No new rough outlines created. |
 | DRW-016-S10 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-016 S10 - Moon comparison reviewed; second MOO11 variant named "MOO11 axle". No new rough outlines created. |
-| DRW-017-S01 |  | not_reviewed |  |
-| DRW-017-S02 |  | not_reviewed |  |
-| DRW-017-S03 |  | not_reviewed |  |
 | DRW-017-S04 |  | reviewed_no_new_envelopes | 2026-11-10: Linked Node envelopes visible; approximate raster-centered review placement; independent dimensions, face labels and native drawings pending. User review 2026-11-11: REV - DRW-017 S04 - Node comparison reviewed; no new rough outlines created. |
 | DRW-017-S05 |  | reviewed_no_new_envelopes | 2026-11-10: Linked Node envelopes visible; approximate raster-centered review placement; independent dimensions, face labels and native drawings pending. Rings use 210 mm page width; pointer uses 420 mm page width in separate review: https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/666c4cf9c38d4d0e6c6cf05d User review 2026-11-11: REV - DRW-017 S05 - Node rings reviewed; no new rough outlines created. User review 2026-11-11: REV - DRW-017 S05 - Node pointer reviewed; same sheet, separate pointer view (420 mm page width). |
 | DRW-017-S06 |  | reviewed_no_new_envelopes | 2026-11-10: Linked Node envelopes visible; approximate raster-centered review placement; independent dimensions, face labels and native drawings pending. User review 2026-11-11: REV - DRW-017 S06 - Node comparison reviewed; no new rough outlines created. |
-| DRW-018-S01 |  | not_reviewed |  |
-| DRW-018-S02 |  | not_reviewed |  |
-| DRW-018-S03 |  | not_reviewed |  |
 | DRW-018-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-018 S04 - Olympiad comparison reviewed; no new rough outlines created. |
-| DRW-019-S01 |  | not_reviewed |  |
-| DRW-019-S02 |  | not_reviewed |  |
-| DRW-019-S03 |  | not_reviewed |  |
 | DRW-019-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-019 S04 - Saros comparison reviewed; no new rough outlines created. |
 | DRW-019-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-019 S05 - Saros comparison reviewed; no new rough outlines created. |
-| DRW-020-S01 |  | not_reviewed |  |
-| DRW-020-S02 |  | not_reviewed |  |
-| DRW-020-S03 |  | not_reviewed |  |
 | DRW-020-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-020 S04 - Saturn comparison reviewed; no new rough outlines created. |
 | DRW-020-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-020 S05 - Saturn comparison reviewed; SAT11 missing. No new rough outlines created. ISSUE: SAT11 missing from REV - DRW-020 S05 - Saturn comparison. |
 | DRW-020-S06 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-020 S06 - Saturn comparison reviewed; includes distinct SAT13/SAT14 (S06 variants). No new rough outlines created. |
 | DRW-020-S07 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-020 S07 - Saturn small parts reviewed; no new rough outlines created. User review 2026-11-10: REV - DRW-020 S07 - Saturn pointer reviewed; same sheet, separate pointer view. |
 | DRW-020-S08 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-020 S08 - Saturn comparison reviewed; no new rough outlines created. |
-| DRW-021-S01 |  | not_reviewed |  |
-| DRW-021-S02 |  | not_reviewed |  |
-| DRW-021-S03 |  | not_reviewed |  |
-| DRW-021-S04 |  | not_reviewed |  |
-| DRW-021-S05 |  | not_reviewed |  |
-| DRW-021-S06 |  | not_reviewed |  |
-| DRW-021-S07 |  | not_reviewed |  |
-| DRW-021-S08 |  | not_reviewed |  |
-| DRW-022-S01 |  | not_reviewed |  |
-| DRW-022-S02 |  | not_reviewed |  |
-| DRW-022-S03 |  | not_reviewed |  |
-| DRW-022-S04 |  | not_reviewed |  |
-| DRW-022-S05 |  | not_reviewed |  |
-| DRW-022-S06 |  | not_reviewed |  |
-| DRW-022-S07 |  | not_reviewed |  |
-| DRW-023-S01 |  | not_reviewed |  |
-| DRW-023-S02 |  | not_reviewed |  |
-| DRW-023-S03 |  | not_reviewed |  |
 | DRW-023-S04 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-023 Venus comparison reviewed; no new rough outlines created. |
 | DRW-023-S05 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-023 Venus comparison reviewed; no new rough outlines created. |
 | DRW-023-S06 |  | reviewed_no_new_envelopes | User review 2026-11-10: REV - DRW-023 Venus comparison reviewed; no new rough outlines created. |
@@ -228,28 +135,32 @@ Generated from `ref/meta/onshape_components.csv` and `ref/meta/onshape_drawing_p
 | c4 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/617f7023ae68cdc4ffaaa09b) | DRW-004 S09 C4 cylindrical envelope diameter 5.9 mm x overall length 8.5 mm. Shaft steps and recesses deferred; face label and independent measurements pending. Reuses C1 envelope feature with dimensions adjusted. |
 | c5 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/ecd976a77cbec02c781dd684) | DRW-004 S09 washer OD 12 mm, ID 6 mm, thickness 0.1 mm. Face label and independent measurements pending. Feature dimensions currently fixed in FeatureScript. |
 | c6 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/f49780420207242c2675a500) | DRW-004 S09 C6 envelope diameter 8 mm x thickness 2.5 mm. Central bore and groove deferred; face label and independent measurements pending. Reuses C1 envelope feature with dimensions adjusted. |
+| cp-f2 | AK-01 | box | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/adc50e9fb2629bef80f62a48) | Existing shared rectangular envelope with 1 mm extrusion. Slot and detailed fork geometry remain pending. DRW-004-S02 uses CP-F2 at the D2 position and DRW-004-S10 calls that retainer cp16. The identification is provisional and the source-qualified records retain their identifiers. |
+| cp-f3 | AK-01 | box | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/8388736eff20466b5b414dc4) | Common-parts definitions proposed; validate actual geometry against local assembly label. cp5/cp6 and cp-f6 names conflict across source lists; no automatic alias merge. |
 | cp-r1 | AK-01 | cylinder | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/422621ce19b7e7cf1a1ae4ee) | User-created bounding cylinder; detailed rivet shape and face label deferred. Independent measurements pending. |
 | cp-r2 | AK-01 | cylinder | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/03b43d3c8b3060fd9efe75e7) | User-created bounding cylinder; detailed rivet shape and face label deferred. Independent measurements pending. |
 | cp-r3 | AK-01 | cylinder | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/25e3c56cb56d219e541446e8) | User-created bounding cylinder; detailed rivet shape and face label deferred. Independent measurements pending. |
 | cp-r4 | AK-01 | cylinder | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/bb3312fb3a98390f5403a5a7) | User-created bounding cylinder; detailed rivet shape and face label deferred. Independent measurements pending. |
 | cp-r5 | AK-01 | cylinder | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/953ee0bcf0aa58b876ffd72f) | User-created bounding cylinder; detailed rivet shape and face label deferred. Independent measurements pending. |
 | cp-r6 | AK-01 | cylinder | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/e39f648354c6ef47cb42cecc) | User-created bounding cylinder; detailed rivet shape and face label deferred. Independent measurements pending. |
-| d1 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6b62cf3d2e4c754a11337ade) | DRW-004 S10: outside radius 5.85 mm gives 11.7 mm diameter; thickness 2 mm. Teeth and bore deferred. Face label and independent measurements pending. |
-| d2 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6517b6fa227cf7075090bc1c) | DRW-004 S10: radius R28.1 gives 56.2 mm outside diameter; thickness 1 mm. Bore and teeth deferred. Label and independent measurement pending. |
-| d3 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/e1d4398bdbeae78b3100b7b5) | DRW-004 S10: maximum diameter 9 mm, overall length 9.5 mm. Stem steps, shoulders and recess deferred. Label and independent measurements pending. |
-| d4 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/4bc9f2c44b977a86c548acac) | DRW-004 S10 washer: outside diameter 12 mm, inside diameter 5 mm, thickness 0.1 mm. Label and independent measurements pending. |
-| d5 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/2e957d30a6a9ecf7ef3db4af) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
-| d6 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/65c163da26dbff69c89962d6) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. Overall height corrected to 6 mm from S10; 2.2 mm is upper section height. |
+| cp9 | AK-01 | cylinder | not_created | [link](https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/48bfb705a36a7efe8306d82c) | Sketch diameter 1 mm and extrusion 3.5 mm verified. Assembly links to the named CP9 static envelope version. Axial and lateral seating remain provisional. |
+| d1 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6b62cf3d2e4c754a11337ade) | DRW-004 S10: outside radius 5.85 mm gives 11.7 mm diameter; thickness 2 mm. Teeth and bore deferred. Face label pending. Native drawing dimensions match the source envelope dimensions. |
+| d2 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6517b6fa227cf7075090bc1c) | DRW-004 S10: 56.2 mm outside diameter from R28.1, 17 mm bore and 1 mm thickness. All three dimensions verified in the native drawing. Teeth and face label pending. |
+| d3 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/e1d4398bdbeae78b3100b7b5) | DRW-004 S10: maximum diameter 9 mm, overall length 9.5 mm. Stem steps, shoulders and recess deferred. Face label pending. Native drawing dimensions match the source envelope dimensions. |
+| d4 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/4bc9f2c44b977a86c548acac) | DRW-004 S10 washer with 12 mm outside diameter, 5 mm bore and 0.1 mm thickness, verified on the native drawing. Face label pending. Sheet 2 lists D4 as the first D1 gear washer and locates D5 between D1 and the internal plate. The Sheet 2 exploded view, Sheet 10 assembly views and manual photos on printed pages 54, 58 and 187 leave D4 placement unresolved. |
+| d5 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/2e957d30a6a9ecf7ef3db4af) | Native D5 washer with a 6 mm bore, 9 mm outside diameter and 0.1 mm thickness. Verified in the native drawing and both live assembly contexts. Face label pending. |
+| d6 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/65c163da26dbff69c89962d6) | DRW-004 S10: Ø20 flange, 6 mm overall, Ø17 pilot 1 mm tall and Ø6.9 lower boss. The Ø14 recess is modeled 2.2 mm deep by interpreting the partial height callout. Used the 2.7 mm nominal flange thickness. Fitted 3.2, keyed opening, R0.5 fillet and face label remain open. |
 | e1 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/c06785f6d7782b30789bbe98) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
-| e10 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/ea16c4643ee4ee76eff65a00) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
-| e11 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/815a6628fa3ff17c68dbe60c) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
-| e12 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/13ee5fc0d4983398f0c13a8f) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
+| e10 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/ea16c4643ee4ee76eff65a00) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. 2026-11-29: measured current solid envelope D12 at end centers local Z0 and6.3, XY0. Stepped D9 interface absent. Check-only coaxial engaged placement interferes with E3 D9 bore. Detail owner before accepting fit. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-11-29 superseding envelope fit failure: native stepped axial profile D12x1.1 flange, D9 to Z4.7, D7.5 to Z6.3, D6 through-bore; axes independently measured XY0. Seated check-only interface with E3 reports No interferences. Keyed lobes/0.8 detail remain deferred; zero nominal bore clearance. Original datum preserved. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-11-30: upper 2x R0.5 native Add feature implemented, separately suppressible and flagged provisional. Independent arc centers X+/-3.750,Y0,Z6.300; lower arc Z4.700. One solid, suppression/restore verified. Lower pair deferred. E5 keyed fit remains unchecked because E5 is solid. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-11-30: E5 opening now modeled. Isolated keyed-fit check75bbddc125c033d305982fde axes/seat agree but four native keyed-flank interference regions found. Upper keyed fit fails; resolve center interpretation/allowance. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-11-30 superseding upper fit failure for active E5 center-radius3.75 trial only: axes/seat match and native two-part check No interferences. E10 unchanged; zero nominal keyed clearance remains. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-12-01: lower provisional R0.75 pair added as separate native feature; measured arc centers(0,+/-4.500,1.900), intendedZ1.1-1.9. One solid/datum retained. Existing E3 check unchanged: active two native interferences; suppressed No interferences. Lower feature left suppressed in owner/workspace. Source/function unresolved. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. |
+| e11 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/815a6628fa3ff17c68dbe60c) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. 2026-12-01: independently measured native OD22/ID9/t0.4, axisXY0 and lowerZ0, matches S16. Owner unedited. Linked once in isolated stack studyfe582a318514ddec00eac220. Active lower lobes: flange-seated guard candidate collides; corrected lobe-top candidate No interferences. Seat/function remains provisional; lower feature restored suppressed. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. |
+| e12 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/13ee5fc0d4983398f0c13a8f) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. 2026-12-01: independently measured native OD20/ID9/t0.5, axisXY0 and lowerZ0, matches S16. Owner unedited. Linked once in isolated stack studyfe582a318514ddec00eac220. Active lower lobes: flange-seated guard candidate collides; corrected lobe-top candidate No interferences. Seat/function remains provisional; lower feature restored suppressed. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-12-02 separate gap study e5d7310a7ac670d0390cb3cf: E12-only0.3/0 and0.15/0.15 gap allocations both No interferences with lower lobes suppressed; final measured E12 studyZ1.750/2.250; original seat preserved; diagnostic only. |
 | e13 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/202437b8b88845db38f3d8f2) | Created from Sheet 16 as OD 20 mm, ID 6 mm, thickness 0.5 mm; face label and independent measurement pending. |
-| e2 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/e5dcbc32511b651de47cf6a1) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
-| e3 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/53105066fcc354dba33b5105) | Sheet 12 diameter not called out; 105 mm is a provisional image-based estimate. Replaces legacy 60.8 mm for comparison. Thickness 1.6 mm inferred from adjacent pattern; verify independently. Face label pending. |
-| e4 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/9273d2e7f3a7d2bf2f1de58a) | Existing OD 105.2 mm disc corresponds in outline to Sheet 12 E4 sheet-metal cut pattern R52.60, not Sheet 13 annular E4 R50.19. Relationship and identity remain unresolved. S13 review rings are review-only proxies. |
-| e5 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/dcba3d4d43ad0993ffd92c39) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
+| e2 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/e5dcbc32511b651de47cf6a1) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. 2026-12-01: live measured solid D17.200 atXY0,Z0/1.600; only original envelope, keyed opening and recess absent. S11 R4.5 opening/R0.8 reliefs/D12 face enlargement reviewed; relief centers and recess depth/side require provisional reconstruction. OD agreesR8.60 but edge-view16.9 conflicts. No edits or study insertion. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md.; 2026-12-02 native D9 bore/R0.8 reliefs at +/-4.5/D12x0.8 Z0 recess added as separate provisional cuts; six-owner isolated study No interferences with E10 lower lobes suppressed; see E3_E4_SOURCE_REVIEW.md |
+| e3 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/53105066fcc354dba33b5105) | Sheet 12 diameter not called out; 105 mm is a provisional image-based estimate. Replaces legacy 60.8 mm for comparison. Thickness 1.6 mm inferred from adjacent pattern; verify independently. Face label pending. 2026-11-29: existing provisional 4x D3 through-cut inspected; all hole centers measured aligned with E4/E7 at XY +/-32.55. Six-instance native interference check: No interferences. Stem ends flush Z0; head undersides seated Z3.2. Zero nominal diametral clearance; source acceptance remains open. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-11-29: provisional centered D9 through-bore added and independently measured at XY0, Z0/1.6. Separate cut suppression/restoration verified. E10 coaxial envelope interference found; detailed fit not accepted. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-12-01: unchanged E3 D9 tested with new provisional E10 lower pair. Active pair yields two native interferences; lower feature suppressed gives No interferences at same seat. No E3 relief or clearance edits. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-12-07 separate suppressible radial-clearance cut trial9.05/9.10 compared; both six-part No interferences; finalactive9.10 measuredcoaxial; originalD9 feature retained; Sketch3 constraint audit pending; seats unchanged. See E3_E4_SOURCE_REVIEW.md. 2026-12-07 constraint audit completed: removed unused inner circle; remaining D9.10 origin-coincident circle fully defined; remeasured D9.100 coaxial; six-part No interferences. Supersedes pending constraint audit. |
+| e4 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/9273d2e7f3a7d2bf2f1de58a) | 2026-11-28: Existing native owner corrected from OD105.2 solid disc to annular OD100.38 ID85 mm per S13; original envelope feature retains provisional thickness1.6 mm. Concentric diameter85 sketch and through-all remove added. One E4 part observed and ring propagated into S14 working assembly. Onshape Measure verified OD100.380 ID85.000 and axial edge separation1.600 mm; source thickness remains inferred; pin holes, teeth, seating and source thickness confirmation pending. S12 cut-pattern identity remains unresolved. See docs/onshape/E3_E4_SOURCE_REVIEW.md Four D3 through-holes added on centered65.1x65.1 construction square; width and symmetry flagged PROVISIONAL in native cut name. All four E7 circular center distances measured0.000 mm in S14 working assembly. E7 remains D5 cylindrical envelope; stem/head fit and axial seating unverified. |
+| e5 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/dcba3d4d43ad0993ffd92c39) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. 2026-11-30 live inspection: still a solid disc envelope with only original feature; no native keyed opening. S11 supports D7.6 bore and opposed R0.5 reliefs, thickness1.6; relief-center radius/phase require flagged reconstruction and measurement before E10 keyed-fit test. No geometry changed. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-11-30 superseding solid-envelope status: separate provisional D7.6 through-bore and 2x R0.5 relief cuts implemented; measured centers XY0 bore and reliefs(0,+/-3.8), topZ1.6. One solid and datum retained; relief sketch references bore. Isolated E5/E10 check axes/seat agree at Z4.7-6.3 with90-degree phase; native interference finds four keyed-flank regions. Fit not accepted. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. 2026-11-30 superseding3.80 trial fit failure: Sketch2 centers now explicit driving3.75 offsets, measured R0.500 centers locally(0,+/-3.75) and assembly(+/-3.75,0,6.3). Bore R3.8 axisXY0 upperZ6.3/lowerZ4.7. Existing seat and phase unchanged; exact E5/E10 native check No interferences. Provisional mating-center hypothesis, zero nominal flank clearance. Restore both offsets3.80 for baseline. Evidence docs/onshape/E3_E4_SOURCE_REVIEW.md. |
 | e6 | AK-40 | disc | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/4987cf311ec3d0ed5f597938) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
+| e7 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/4bb43be0ae6f1181605e98cc) | 2026-11-28: Existing native owner verified and detailed: D3 stem length3.20; D5 head height1.60; R0.5 top round; total4.80 mm. Original axis and stem-end datum preserved. Measure D3.000 D5.000 top flatD4.000; local Z0/3.200/4.800. Four linked shoulders at assemblyZ1.600 versus E4 outerZ3.200: seating fails; +1.600 Z correction pending. E3 holes absent. E7/E12 identity unresolved. Evidence=docs/onshape/E3_E4_SOURCE_REVIEW.md 2026-11-28 follow-up: Four E7 mate local Z offsets changed1.6 to0 mm, producing +1.600 assembly Z movement with existing connector orientation. All four head underside D5 circular centers measured Z3.200 at unchanged XY +/-32.550; E4 outer edge plane independently Z3.200. Nominal head seating passes; earlier failed placement superseded. E3 joining holes remain absent and full fit pending. E3 proposed D3 through pattern65.1x65.1 is explicitly provisional transfer from E4, not resolved S12 dimensions. Evidence=docs/onshape/E3_E4_SOURCE_REVIEW.md |
 | e8 | AK-40 | cylinder | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/8ace80ebed90350cb642efe0) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
 | e9 | AK-40 | ring | not_created | [link](https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/2432e72bbb037812ee4608e9) | User-created envelope present and shown in source overlay; independent dimensional measurement and face label pending. |
 | ip1 | AK-20 | box | not_created | [link](https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/35bf55b79f206bc41a00e348) | DRW-004 S08 internal mounting plate, 318 x 184 x 2 mm. Centered box; holes deferred. Face ID pending. Independent measurements pending. Manual p77 also calls a separate 51T planetary gear ip1; never merge them. Other drawing-qualified ip1 candidates require identity reconciliation. |
@@ -279,9 +190,9 @@ Generated from `ref/meta/onshape_components.csv` and `ref/meta/onshape_drawing_p
 
 ## Not yet created (by owner document)
 
-### AK-01 (28)
+### AK-01 (25)
 
-cp-f1, cp-f2, cp-f3, cp-f4, cp-f5, cp-f6, cp-fp6, cp1, cp2, cp3, cp4, cp5, cp6, cp7, cp8, cp9, cpf1, cpf2, cpf3, cpf4, cpf5, cpf6, cpr1, cpr2, cpr3, cpr4, cpr5, cpr6
+cp-f1, cp-f4, cp-f5, cp-f6, cp-fp6, cp1, cp2, cp3, cp4, cp5, cp6, cp7, cp8, cpf1, cpf2, cpf3, cpf4, cpf5, cpf6, cpr1, cpr2, cpr3, cpr4, cpr5, cpr6
 
 ### AK-20 (38)
 
@@ -291,9 +202,9 @@ bp1, bp2, bp3, bp4, bp5, bp6, bp7, bp8, e4_alt, e4_cut, f1, f2, f3, fp1, fp10, f
 
 dat1, dat10, dat2, dat3, dat4, dat5, dat6, dat7, dat8, dat9, sun1, sun10, sun11, sun12, sun13, sun14, sun15, sun16, sun17, sun2, sun3, sun4, sun5, sun6, sun7, sun8, sun9
 
-### AK-40 (43)
+### AK-40 (42)
 
-e7, ma1, mar10, mar11, mar12, mar13, mar14, mar15, mar16, mar17, mar18, mar2, mar3, mar4, mar5, mar6, mar7, mar8, mar9, moo1, moo10, moo11, moo12, moo13, moo14, moo2, moo3, moo5, moo6, moo7, moo8, moo9, nod1, nod10, nod11, nod2, nod3, nod4, nod5, nod6, nod7, nod8, nod9
+ma1, mar10, mar11, mar12, mar13, mar14, mar15, mar16, mar17, mar18, mar2, mar3, mar4, mar5, mar6, mar7, mar8, mar9, moo1, moo10, moo11, moo12, moo13, moo14, moo2, moo3, moo5, moo6, moo7, moo8, moo9, nod1, nod10, nod11, nod2, nod3, nod4, nod5, nod6, nod7, nod8, nod9
 
 ### AK-50 (8)
 

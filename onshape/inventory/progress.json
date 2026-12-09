@@ -1,13 +1,14 @@
 {
+  "generated_by": "scripts/generate_progress.py",
   "bom_quantity_claims": 400,
-  "source_qualified_candidates": 443,
-  "native_envelopes": 54,
+  "source_qualified_candidates": 444,
+  "native_envelopes": 88,
   "source_pages": 171,
-  "planned_or_existing_tabs": 796,
-  "notes": "D5-D6 and E1-E6, E8-E12 source overlays created; E3 and E4 drawing/legacy discrepancies unresolved; labels and measurements pending.",
-  "established_owning_definitions": 54,
+  "planned_or_existing_tabs": 806,
+  "established_owning_definitions": 55,
   "standard_folder_sets_created": 12,
   "verified_flush_labels": 18,
+  "source_overlay_review_tabs": 14,
   "six_part_overlay_review_tabs": 4,
-  "source_overlay_review_tabs": 14
+  "notes": "Counts are generated from the Onshape catalogs; see scripts/generate_progress.py. Candidate counts are drawing-qualified rows, not unique physical parts. Manual counter(s) carried over: six_part_overlay_review_tabs."
 }
