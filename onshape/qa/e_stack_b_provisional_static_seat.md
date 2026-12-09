@@ -56,3 +56,8 @@ No baseline promotion, manufacturing release, motion acceptance or Git commit is
 ## Subsequent source audit 2026-12-08
 
 Re-inspection of S02/S11/S16 and manual189-190,192-193,195,54-55 reconfirmed E11 guard identity and explicit E5/E10 friction-fit intent. Manual190 establishes that an E2 gear riveting operation was described, but names E1 axle despite manual189 describing nested E2/E1 bearing axles; the correct retained interface is unresolved. E11 fastening, E2 recess depth/side and pull-off retention, and quantitative E5 holding remain open. No checkpoint assumptions, CAD state or immutable version changed. See the post-checkpoint retention source audit in the E3/E4 review for details.
+
+
+## Riveting target interpretation 2026-12-08
+
+A subsequent high-resolution comparison of manual189-190 photos with S02/S11/S16 strongly identifies the short hollow flanged E10 bush as the intended E2 riveting target, rather than E8 (E1/E6 axle). This is an inferred correction of the manual's E1 wording, not an author-confirmed erratum. It supports qualitative E2/E10 fixed attachment intent, while rivet/peened geometry, E2 recess depth and exact retained seat, E11 attachment and holding performance remain unresolved. No CAD or immutable checkpoint changes. Full reasoning is recorded in the E3/E4 review.
