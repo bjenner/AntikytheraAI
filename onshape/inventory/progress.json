@@ -1,13 +1,13 @@
 {
   "bom_quantity_claims": 400,
   "source_qualified_candidates": 443,
-  "native_envelopes": 17,
+  "native_envelopes": 54,
   "source_pages": 171,
   "planned_or_existing_tabs": 796,
-  "notes": "Seventeen owning definitions; B5 label and source review pending verification; A12 footprint estimated. Remaining candidates are not a physical-part count. Independent measurements and native drawing gates remain open.",
-  "established_owning_definitions": 17,
+  "notes": "D5-D6 and E1-E6, E8-E12 source overlays created; E3 and E4 drawing/legacy discrepancies unresolved; labels and measurements pending.",
+  "established_owning_definitions": 54,
   "standard_folder_sets_created": 12,
-  "verified_flush_labels": 16,
-  "six_part_overlay_review_tabs": 3,
-  "source_overlay_review_tabs": 4
+  "verified_flush_labels": 18,
+  "six_part_overlay_review_tabs": 4,
+  "source_overlay_review_tabs": 14
 }

@@ -1,0 +1,38 @@
+{
+  "assembly_key": "DRW-002-S06:B2",
+  "assembly_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/ad2fa97e4076a9e043cea18f",
+  "review_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/fdc7f61c36395cf83eb2a336",
+  "source_page_key": "DRW-002-S06",
+  "occurrences": {
+    "B2": 1,
+    "B4": 4
+  },
+  "pin_center_offsets_mm": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      -10,
+      0,
+      0
+    ],
+    [
+      0,
+      -10,
+      0
+    ]
+  ],
+  "axial_depth": "provisional; origins coincident",
+  "findings": [
+    "B4 detail and illustration show four pins; rivet note says two.",
+    "Review board copy is 210 x 148.5 mm with a 210 mm wide source decal, based on the sheet's 2:1 scale. The existing physical-size board is unchanged.",
+    "B2 is shown face-on over an isometric illustration; its apparent outline and the illustration's effective scale remain approximate. Verify dimensions against the orthographic detail."
+  ]
+}

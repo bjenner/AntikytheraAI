@@ -43,3 +43,150 @@ DRW-002:b4:axial_length_mm,DRW-002:b4,axial_length,mm,4,4,,explicit_dimension,DR
 DRW-002:b5:width_mm,DRW-002:b5,width,mm,4.5,4.5,,explicit_dimension,DRW-002-S07,4.5 width,,,unchecked,
 DRW-002:b5:depth_mm,DRW-002:b5,depth,mm,7,7,,explicit_dimension,DRW-002-S07,7 end view,,,unchecked,
 DRW-002:b5:length_mm,DRW-002:b5,length,mm,29.7,29.7,,explicit_dimension,DRW-002-S07,29.7 overall; fitted 29.2,,,unchecked,
+DRW-002:b6:width_mm,DRW-002:b6,width,mm,5,5,,explicit_dimension,DRW-002-S07,5,,,unchecked,
+DRW-002:b6:depth_mm,DRW-002:b6,depth,mm,3,3,,explicit_dimension,DRW-002-S07,3.0,,,unchecked,
+DRW-002:b6:height_mm,DRW-002:b6,height,mm,7.3,7.3,,derived,DRW-002-S07,5.3 body and 2.0 projection; fitted note,5.3 + 2.0; interpretation provisional,,unchecked,
+DRW-002:b7:outside_diameter_mm,DRW-002:b7,outside_diameter,mm,20,20,,explicit_dimension,DRW-002-S08,diameter 20,,,unchecked,
+DRW-002:b7:axial_length_mm,DRW-002:b7,axial_length,mm,13.9,13.9,,explicit_dimension,DRW-002-S08,overall length 13.9,,,unchecked,
+DRW-002:b8:outside_diameter_mm,DRW-002:b8,outside_diameter,mm,1.5,1.5,,explicit_dimension,DRW-002-S08,diameter 1.5,,,unchecked,
+DRW-002:b8:axial_length_mm,DRW-002:b8,axial_length,mm,6.2,6.2,,explicit_dimension,DRW-002-S08,length 6.2 (fitted 5.5 also noted),,,unchecked,
+DRW-002:b9:outside_diameter_mm,DRW-002:b9,outside_diameter,mm,2,2,,explicit_dimension,DRW-002-S08,diameter 2,,,unchecked,
+DRW-002:b9:axial_length_mm,DRW-002:b9,axial_length,mm,3.5,3.5,,explicit_dimension,DRW-002-S08,length 3.5,,,unchecked,
+DRW-002:b10:outside_diameter_mm,DRW-002:b10,outside_diameter,mm,30,30,,explicit_dimension,DRW-002-S08,diameter 30,,,unchecked,
+DRW-002:b10:axial_length_mm,DRW-002:b10,axial_length,mm,2,2,,explicit_dimension,DRW-002-S08,length 2,,,unchecked,
+DRW-002:b11:width_mm,DRW-002:b11,width,mm,16,16,,explicit_dimension,DRW-002-S09,width 16,,,unchecked,
+DRW-002:b11:length_mm,DRW-002:b11,length,mm,24,24,,explicit_dimension,DRW-002-S09,length 24,,,unchecked,
+DRW-002:b11:thickness_mm,DRW-002:b11,thickness,mm,3,3,,explicit_dimension,DRW-002-S09,thickness 3,,,unchecked,
+DRW-002:b12:diameter_mm,DRW-002:b12,diameter,mm,3,3,,explicit_dimension,DRW-002-S09,diameter 3,,,unchecked,
+DRW-002:b12:length_mm,DRW-002:b12,length,mm,9,9,,explicit_dimension,DRW-002-S09,length 9,,,unchecked,
+DRW-002:b13:diameter_mm,DRW-002:b13,diameter,mm,5,5,,explicit_dimension,DRW-002-S09,outside diameter 5,,,unchecked,
+DRW-002:b13:length_mm,DRW-002:b13,length,mm,,5,,estimated,DRW-002-S09,side view,,No clear axial dimension; approximate side-view proportions and legacy model use 5 mm.,unchecked,
+DRW-002:b14:diameter_mm,DRW-002:b14,diameter,mm,1.5,1.5,,explicit_dimension,DRW-002-S09,outside diameter 1.5,,,unchecked,
+DRW-002:b14:length_mm,DRW-002:b14,length,mm,5,5,,explicit_dimension,DRW-002-S09,length 5,,,unchecked,
+DRW-002:b15:diameter_mm,DRW-002:b15,diameter,mm,0.4,0.4,,explicit_dimension,DRW-002-S09,wire diameter 0.4,,,unchecked,
+DRW-002:b15:length_mm,DRW-002:b15,inside_span,mm,17,17,,explicit_dimension,DRW-002-S09,17 between extension lines; interpreted as inside span,,,unchecked,
+DRW-002:b15:return_length_mm,DRW-002:b15,return_length,mm,,2,,estimated,DRW-002-S09,short bent wire ends,,Approximate from image proportions; no explicit return-length callout.,unchecked,
+DRW-002:b15:overall_span_mm,DRW-002:b15,overall_span,mm,17,17.8,,derived,DRW-002-S09,17 span and 0.4 wire diameter,17 + 2 x 0.4 assuming 17 between inner faces; interpretation provisional,,unchecked,
+DRW-002:b16:diameter_mm,DRW-002:b16,diameter,mm,2,2,,explicit_dimension,DRW-002-S09,diameter 2,,,unchecked,
+DRW-002:b16:length_mm,DRW-002:b16,length,mm,3,3,,explicit_dimension,DRW-002-S09,length 3,,,unchecked,
+DRW-002:b17:width_mm,DRW-002:b17,width,mm,5,5,,explicit_dimension,DRW-002-S10,body width 5.0,,,unchecked,
+DRW-002:b17:depth_mm,DRW-002:b17,depth,mm,4,4,,explicit_dimension,DRW-002-S10,body depth 4,,,unchecked,
+DRW-002:b17:length_mm,DRW-002:b17,length,mm,18.9,18.9,,explicit_dimension,DRW-002-S10,overall dimension 18.9; fitted length subject to clearance,,,unchecked,
+DRW-002:b18:length_mm,DRW-002:b18,length,mm,124,124,,explicit_dimension,DRW-002-S10,length 124,,,unchecked,
+DRW-002:b18:width_mm,DRW-002:b18,width,mm,24,24,,explicit_dimension,DRW-002-S10,width 24,,,unchecked,
+DRW-002:b18:thickness_mm,DRW-002:b18,thickness,mm,1.6,1.6,,explicit_dimension,DRW-002-S10,thickness 1.6,,,unchecked,
+DRW-004:ip1:width_mm,DRW-004:ip1,width,mm,318,318,,explicit_dimension,DRW-004-S08,width 318,,,unchecked,
+DRW-004:ip1:height_mm,DRW-004:ip1,height,mm,184,184,,explicit_dimension,DRW-004-S08,height 184,,,unchecked,
+DRW-004:ip1:thickness_mm,DRW-004:ip1,thickness,mm,2,2,,explicit_dimension,DRW-004-S08,thickness 2,,,unchecked,
+DRW-004:c1:diameter_mm,DRW-004:c1,diameter,mm,19.64,19.64,,explicit_dimension,DRW-004-S09,outside diameter 19.64,,,unchecked,
+DRW-004:c1:thickness_mm,DRW-004:c1,thickness,mm,2,2,,explicit_dimension,DRW-004-S09,thickness 2,,,unchecked,
+DRW-004:c2:diameter_mm,DRW-004:c2,diameter,mm,22.50,22.50,,explicit_dimension,DRW-004-S09,outside diameter 22.50,,,unchecked,
+DRW-004:c2:thickness_mm,DRW-004:c2,thickness,mm,2,2,,explicit_dimension,DRW-004-S09,thickness 2,,,unchecked,
+DRW-004:c3:diameter_mm,DRW-004:c3,diameter,mm,1.5,1.5,,explicit_dimension,DRW-004-S09,diameter 1.5,,,unchecked,
+DRW-004:c3:length_mm,DRW-004:c3,length,mm,4,4,,explicit_dimension,DRW-004-S09,length 4.0,,,unchecked,
+DRW-004:c4:diameter_mm,DRW-004:c4,diameter,mm,5.9,5.9,,explicit_dimension,DRW-004-S09,maximum diameter 5.9,,,unchecked,
+DRW-004:c4:length_mm,DRW-004:c4,length,mm,8.5,8.5,,explicit_dimension,DRW-004-S09,overall length 8.5,,,unchecked,
+DRW-004:c5:outer_diameter_mm,DRW-004:c5,outer_diameter,mm,12,12,,explicit_dimension,DRW-004-S09,outside diameter 12,,,unchecked,
+DRW-004:c5:inner_diameter_mm,DRW-004:c5,inner_diameter,mm,6,6,,explicit_dimension,DRW-004-S09,inside diameter 6,,,unchecked,
+DRW-004:c5:thickness_mm,DRW-004:c5,thickness,mm,0.1,0.1,,explicit_dimension,DRW-004-S09,thickness .1,,,unchecked,
+DRW-004:c6:diameter_mm,DRW-004:c6,diameter,mm,8,8,,explicit_dimension,DRW-004-S09,outside diameter 8,,,unchecked,
+DRW-004:c6:thickness_mm,DRW-004:c6,thickness,mm,2.5,2.5,,explicit_dimension,DRW-004-S09,overall thickness 2.5,,,unchecked,
+DRW-004:d1:diameter_mm,DRW-004:d1,diameter,mm,11.7,11.7,11.7,derived,DRW-004-S10,outside radius R5.85; diameter = 2 * source radius,2 * 5.85 mm,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d1:thickness_mm,DRW-004:d1,thickness,mm,2,2,2,explicit_dimension,DRW-004-S10,thickness 2.0,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d2:diameter_mm,DRW-004:d2,diameter,mm,56.2,56.2,56.2,derived,DRW-004-S10,outside radius R28.1; diameter = 2 * source radius,2 * 28.1 mm,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d2:inside_diameter_mm,DRW-004:d2,inside_diameter,mm,17,17,17,explicit_dimension,DRW-004-S10,inside diameter 17.0,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d2:thickness_mm,DRW-004:d2,thickness,mm,1,1,1,explicit_dimension,DRW-004-S10,thickness 1.0,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d3:diameter_mm,DRW-004:d3,diameter,mm,9,9,9,explicit_dimension,DRW-004-S10,head diameter 9,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d3:length_mm,DRW-004:d3,length,mm,9.5,9.5,9.5,explicit_dimension,DRW-004-S10,overall height 9.5,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d4:outside_diameter_mm,DRW-004:d4,outside_diameter,mm,12,12,12,explicit_dimension,DRW-004-S10,outside diameter 12,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d4:inside_diameter_mm,DRW-004:d4,inside_diameter,mm,5,5,5,explicit_dimension,DRW-004-S10,inside diameter 5,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d4:thickness_mm,DRW-004:d4,thickness,mm,0.1,0.1,0.1,explicit_dimension,DRW-004-S10,thickness 0.1,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d5:outside_diameter_mm,DRW-004:d5,outside_diameter,mm,9,9,9,explicit_dimension,DRW-004-S10,outside diameter 9,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d5:inside_diameter_mm,DRW-004:d5,inside_diameter,mm,6,6,6,explicit_dimension,DRW-004-S10,inside diameter 6,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d5:thickness_mm,DRW-004:d5,thickness,mm,0.1,0.1,0.1,explicit_dimension,DRW-004-S10,thickness 0.1,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d6:outside_diameter_mm,DRW-004:d6,outside_diameter,mm,20,20,20,explicit_dimension,DRW-004-S10,outside diameter 20,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d6:height_mm,DRW-004:d6,height,mm,6,6,6,explicit_dimension,DRW-004-S10,overall height 6.0,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d6:pilot_diameter_mm,DRW-004:d6,pilot_diameter,mm,17,17,17,explicit_dimension,DRW-004-S10,pilot diameter 17.0,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d6:pilot_height_mm,DRW-004:d6,pilot_height,mm,1,1,,explicit_dimension,DRW-004-S10,pilot height 1.0,,,unchecked,
+DRW-004:d6:flange_thickness_mm,DRW-004:d6,flange_thickness,mm,2.7,2.7,,explicit_dimension,DRW-004-S10,nominal flange thickness 2.7; separate Fitted 3.2 note pending,,,unchecked,
+DRW-004:d6:lower_boss_diameter_mm,DRW-004:d6,lower_boss_diameter,mm,6.9,6.9,,explicit_dimension,DRW-004-S10,lower boss diameter 6.9,,,unchecked,
+DRW-004:d6:lower_boss_height_mm,DRW-004:d6,lower_boss_height,mm,2.3,2.3,,derived,DRW-004-S10,"overall height 6.0, pilot height 1.0, nominal flange thickness 2.7",6.0 - 1.0 - 2.7 mm,,unchecked,
+DRW-004:d6:upper_recess_diameter_mm,DRW-004:d6,upper_recess_diameter,mm,14,14,14,explicit_dimension,DRW-004-S10,upper recess diameter 14.0,,,measured_match,docs/onshape/RESUME_ENVELOPES.md
+DRW-004:d6:upper_recess_depth_mm,DRW-004:d6,upper_recess_depth,mm,,2.2,,estimated,DRW-004-S10,partial vertical dimension 2.2 from top face,,Interpreted the partial vertical dimension as the upper recess depth.,unchecked,
+DRW-004:e3:diameter_mm,DRW-004:e3,diameter,mm,,105,105.000,estimated,DRW-004-S12,E3 front view,,Approximate image comparison to adjacent R52.60 pattern; no E3 diameter callout,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e13:diameter_mm,DRW-004:e13,diameter,mm,20,20,,explicit_dimension,DRW-004-S16,outside diameter 20,,,unchecked,
+DRW-004:e13:bore_diameter_mm,DRW-004:e13,bore_diameter,mm,6,6,,explicit_dimension,DRW-004-S16,inside diameter 6,,,unchecked,
+DRW-004:e13:thickness_mm,DRW-004:e13,thickness,mm,0.5,0.5,,explicit_dimension,DRW-004-S16,thickness 0.5,,,unchecked,
+DRW-004:l2:diameter_mm,DRW-004:l2,diameter,mm,27.5,27.5,,derived,DRW-004-S19,R13.75,2 * source radius,,unchecked,
+DRW-004:l2:thickness_mm,DRW-004:l2,thickness,mm,2,2,,explicit_dimension,DRW-004-S19,2.0 thickness,,,unchecked,
+DRW-004:l3:diameter_mm,DRW-004:l3,diameter,mm,4.4,4.4,,explicit_dimension,DRW-004-S19,diameter 4.4; application to whole envelope unverified,,,unchecked,
+DRW-004:l3:length_mm,DRW-004:l3,length,mm,9.3,9.3,,explicit_dimension,DRW-004-S19,overall 9.3,,,unchecked,
+DRW-004:l4:outside_diameter_mm,DRW-004:l4,outside_diameter,mm,12,12,,explicit_dimension,DRW-004-S19,diameter 12,,,unchecked,
+DRW-004:l4:inside_diameter_mm,DRW-004:l4,inside_diameter,mm,5,5,,explicit_dimension,DRW-004-S19,diameter 5,,,unchecked,
+DRW-004:l4:thickness_mm,DRW-004:l4,thickness,mm,0.1,0.1,,explicit_dimension,DRW-004-S19,0.1 thickness,,,unchecked,
+DRW-004:l5:outside_diameter_mm,DRW-004:l5,outside_diameter,mm,8,8,,explicit_dimension,DRW-004-S19,diameter 8,,,unchecked,
+DRW-004:l5:inside_diameter_mm,DRW-004:l5,inside_diameter,mm,5,5,,explicit_dimension,DRW-004-S19,diameter 5,,,unchecked,
+DRW-004:l5:thickness_mm,DRW-004:l5,thickness,mm,0.1,0.1,,explicit_dimension,DRW-004-S19,0.1 thickness,,,unchecked,
+DRW-004:l6:outside_diameter_mm,DRW-004:l6,outside_diameter,mm,8,8,,explicit_dimension,DRW-004-S19,diameter 8,,,unchecked,
+DRW-004:l6:thickness_mm,DRW-004:l6,thickness,mm,3,3,,explicit_dimension,DRW-004-S19,3.0 overall thickness,,,unchecked,
+DRW-004:m1:diameter_mm,DRW-004:m1,diameter,mm,49,49,,derived,DRW-004-S20,R24.50,2 * source radius,,unchecked,
+DRW-004:m1:thickness_mm,DRW-004:m1,thickness,mm,1,1,,explicit_dimension,DRW-004-S20,1.0 thickness,,,unchecked,
+DRW-004:m2:diameter_mm,DRW-004:m2,diameter,mm,8.42,8.42,,derived,DRW-004-S20,R4.21,2 * source radius,,unchecked,
+DRW-004:m2:thickness_mm,DRW-004:m2,thickness,mm,2,2,,explicit_dimension,DRW-004-S20,2.0 thickness,,,unchecked,
+DRW-004:m3:diameter_mm,DRW-004:m3,diameter,mm,13,13,,derived,DRW-004-S20,R6.50; diameter=2*R,2 * source radius,,unchecked,
+DRW-004:m3:thickness_mm,DRW-004:m3,thickness,mm,2,2,,explicit_dimension,DRW-004-S20,thickness 2,,,unchecked,
+DRW-004:m4:diameter_mm,DRW-004:m4,diameter,mm,8,8,,derived,DRW-004-S20,R4; diameter=2*R,2 * source radius,,unchecked,
+DRW-004:m4:thickness_mm,DRW-004:m4,thickness,mm,3.5,3.5,,explicit_dimension,DRW-004-S20,thickness 3.5,,,unchecked,
+DRW-004:m5:diameter_mm,DRW-004:m5,diameter,mm,16,16,,explicit_dimension,DRW-004-S20,diameter 16,,,unchecked,
+DRW-004:m5:thickness_mm,DRW-004:m5,thickness,mm,0.5,0.5,,explicit_dimension,DRW-004-S20,thickness 0.5,,,unchecked,
+DRW-004:m6:diameter_mm,DRW-004:m6,diameter,mm,8,8,,explicit_dimension,DRW-004-S20,diameter 8,,,unchecked,
+DRW-004:m6:thickness_mm,DRW-004:m6,thickness,mm,0.7,0.7,,explicit_dimension,DRW-004-S20,thickness 0.7,,,unchecked,
+DRW-004:m7:diameter_mm,DRW-004:m7,diameter,mm,9,9,,explicit_dimension,DRW-004-S20,diameter 9,,,unchecked,
+DRW-004:m7:thickness_mm,DRW-004:m7,thickness,mm,1.6,1.6,,explicit_dimension,DRW-004-S20,thickness 1.6,,,unchecked,
+DRW-004:m8:diameter_mm,DRW-004:m8,diameter,mm,14,14,,explicit_dimension,DRW-004-S20,flange diameter 14,,,unchecked,
+DRW-004:m8:thickness_mm,DRW-004:m8,thickness,mm,22,22,,explicit_dimension,DRW-004-S20,overall length 22,,,unchecked,
+DRW-004:e4:diameter_mm,DRW-004:e4,diameter,mm,100.38,100.38,100.380,derived,DRW-004-S13,R50.19,2 * 50.19,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e4:inner_diameter_mm,DRW-004:e4,inner_diameter,mm,85,85,85.000,explicit_dimension,DRW-004-S13,diameter85,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e4:thickness_mm,DRW-004:e4,thickness,mm,,1.6,1.600,estimated,DRW-004-S13,Template thickness1.6; manual p191 general gear thickness,,User-authorized provisional finished thickness; individual E4 callout unconfirmed,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e4:joining_hole_diameter_mm,DRW-004:e4,joining_hole_diameter,mm,3,3,3.000,explicit_dimension,DRW-004-S13,Diameter3 leader at upper-right hole,,Repeating diameter to all four is inferred from matching pins,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e4:joining_hole_spacing_y_mm,DRW-004:e4,joining_hole_spacing_y,mm,65.1,65.1,,explicit_dimension,DRW-004-S13,65.1 right-hand center spacing,,,unchecked,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e4:joining_hole_spacing_x_mm,DRW-004:e4,joining_hole_spacing_x,mm,,65.1,,estimated,DRW-004-S13,Centered square reconstruction,,Horizontal spacing and centered symmetry user-authorized provisional assumptions,unchecked,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e7:stem_diameter_mm,DRW-004:e7,stem_diameter,mm,3,3,3,explicit_dimension,DRW-004-S14,D3 plan view,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e7:head_diameter_mm,DRW-004:e7,head_diameter,mm,5,5,5,explicit_dimension,DRW-004-S14,D5 plan view,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e7:stem_length_mm,DRW-004:e7,stem_length,mm,3.2,3.2,3.2,explicit_dimension,DRW-004-S14,3.20 axial endpoints,Measured local shoulder Z3.200 minus stem-end Z0.000,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e7:head_height_mm,DRW-004:e7,head_height,mm,1.6,1.6,1.6,derived,DRW-004-S14,1.10 straight wall + R0.5,1.10 + 0.50; measured center distance1.600,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e7:overall_height_mm,DRW-004:e7,overall_height,mm,4.8,4.8,4.8,explicit_dimension,DRW-004-S14,4.8 overall,Measured top Z4.800 minus stem-end Z0.000,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e7:top_round_radius_mm,DRW-004:e7,top_round_radius,mm,0.5,0.5,,explicit_dimension,DRW-004-S14,R0.5 top outer round,Feature input verified; independent radius measurement not available,,unchecked,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e7:top_flat_diameter_mm,DRW-004:e7,top_flat_diameter,mm,4,4,4,derived,DRW-004-S14,D5 and R0.5,5 - 2*0.5,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e3:joining_hole_diameter_mm,DRW-004:e3,joining_hole_diameter,mm,,3,3.000,estimated,DRW-004-S12,Four peripheral holes visible; dimensions transferred provisionally from E4,,S12 right-pattern identity unresolved; not an explicit E3 diameter callout,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e3:center_bore_diameter_mm,DRW-004:e3,center_bore_diameter,mm,,9.10,9.100,estimated,DRW-004-S12,D9 on disputed right-hand pattern; S16 E10 R4.5 corroborates nominal interface,,Nominal D9 transfer unresolved; active separate provisional radial-clearance trial increases diameter0.10; suppress trial to restore9.0,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:flange_diameter_mm,DRW-004:e10,flange_diameter,mm,12,12,12.000,explicit_dimension,DRW-004-S16,Diameter12,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:flange_thickness_mm,DRW-004:e10,flange_thickness,mm,1.1,1.1,1.100,explicit_dimension,DRW-004-S16,1.1 flange thickness,Difference of independently measured axial edge-center coordinates; see review table,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:body_diameter_mm,DRW-004:e10,body_diameter,mm,9,9,9.000,derived,DRW-004-S16,R4.5; 2*R,2 * 4.5 = 9,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:body_height_mm,DRW-004:e10,body_height,mm,3.6,3.6,3.600,explicit_dimension,DRW-004-S16,3.6 flange top to upper shoulder,Difference of independently measured axial edge-center coordinates; see review table,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:shoulder_height_mm,DRW-004:e10,shoulder_height,mm,4.7,4.7,4.700,explicit_dimension,DRW-004-S16,4.7 from bottom datum,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:upper_diameter_mm,DRW-004:e10,upper_diameter,mm,7.5,7.5,7.500,derived,DRW-004-S16,R3.75; 2*R,2 * 3.75 = 7.5,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:upper_height_mm,DRW-004:e10,upper_height,mm,1.6,1.6,1.600,derived,DRW-004-S16,6.3 minus4.7,6.3 - 4.7 = 1.6; measured axial-center difference,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:overall_height_mm,DRW-004:e10,overall_height,mm,6.3,6.3,6.300,explicit_dimension,DRW-004-S16,6.3 overall,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:bore_diameter_mm,DRW-004:e10,bore_diameter,mm,6,6,6.000,explicit_dimension,DRW-004-S16,Diameter6,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:upper_lobe_radius_mm,DRW-004:e10,upper_lobe_radius,mm,0.5,0.5,0.500,explicit_dimension,DRW-004-S16,S16 R0.50; opposed repetition inferred,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:upper_lobe_center_offset_mm,DRW-004:e10,upper_lobe_center_offset,mm,,3.75,3.750,estimated,DRW-004-S16,Nominal center on R3.75 upper circle,,Center radius and horizontal phase reconstructed from plan view,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:upper_lobe_height_mm,DRW-004:e10,upper_lobe_height,mm,1.6,1.6,1.600,derived,DRW-004-S16,Upper section axial extent,6.3 - 4.7 = 1.6,Transferring upper-section extent to key remains provisional,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e5:bore_diameter_mm,DRW-004:e5,bore_diameter,mm,7.6,7.6,7.600,derived,DRW-004-S11,S11 R3.8,2 * 3.8 = 7.6,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e5:relief_radius_mm,DRW-004:e5,relief_radius,mm,0.5,0.5,0.500,explicit_dimension,DRW-004-S11,S11 R0.5; opposed repetition inferred,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e5:relief_center_offset_mm,DRW-004:e5,relief_center_offset,mm,,3.75,3.750,estimated,DRW-004-S11,S11 relief topology; center radius not dimensioned,,User-authorized mating-center trial aligned to E10; explicit driving offsets; baseline3.80 retained in evidence,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:lower_lobe_radius_mm,DRW-004:e10,lower_lobe_radius,mm,0.75,0.75,0.750,explicit_dimension,DRW-004-S16,S16 R0.75; opposed repetition inferred,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:lower_lobe_center_offset_mm,DRW-004:e10,lower_lobe_center_offset,mm,,4.5,4.500,estimated,DRW-004-S16,S16 plan protrusion near R4.5 body,,Center radius and90-degree phase relative to upper pair reconstructed,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:lower_lobe_height_mm,DRW-004:e10,lower_lobe_height,mm,0.8,0.8,,explicit_dimension,DRW-004-S16,S16 short axial detail0.8,,Association with lower R0.75 pair provisional; saved depth not independent edge-difference measure,unchecked,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e10:lower_lobe_top_height_mm,DRW-004:e10,lower_lobe_top_height,mm,1.9,1.9,1.900,derived,DRW-004-S16,Flange top plus short axial detail,1.1 + 0.8 = 1.9,Association and start-face interpretation provisional,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e11:outside_diameter_mm,DRW-004:e11,outside_diameter,mm,22,22,22.000,explicit_dimension,DRW-004-S16,S16 e11 annulus dimension,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e11:bore_diameter_mm,DRW-004:e11,bore_diameter,mm,9,9,9.000,explicit_dimension,DRW-004-S16,S16 e11 annulus dimension,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e11:thickness_mm,DRW-004:e11,thickness,mm,0.4,0.4,0.400,explicit_dimension,DRW-004-S16,S16 e11 annulus dimension,Measured difference of upper/lower bore-edge centerZ,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e12:outside_diameter_mm,DRW-004:e12,outside_diameter,mm,20,20,20.000,explicit_dimension,DRW-004-S16,S16 e12 annulus dimension,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e12:bore_diameter_mm,DRW-004:e12,bore_diameter,mm,9,9,9.000,explicit_dimension,DRW-004-S16,S16 e12 annulus dimension,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e12:thickness_mm,DRW-004:e12,thickness,mm,0.5,0.5,0.500,explicit_dimension,DRW-004-S16,S16 e12 annulus dimension,Measured difference of upper/lower bore-edge centerZ,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e2:bore_diameter_mm,DRW-004:e2,bore_diameter,mm,9,9,9.000,derived,DRW-004-S11,S11 R4.5,2 * 4.5 = 9,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e2:relief_radius_mm,DRW-004:e2,relief_radius,mm,0.8,0.8,0.800,explicit_dimension,DRW-004-S11,S11 R0.8,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e2:relief_center_offset_mm,DRW-004:e2,relief_center_offset,mm,,4.5,4.500,estimated,DRW-004-S11,S11 opposed relief topology,,Centers on nominal bore radius reconstructed,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e2:recess_diameter_mm,DRW-004:e2,recess_diameter,mm,12,12,12.000,explicit_dimension,DRW-004-S11,S11 diameter12 face feature,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DRW-004:e2:recess_depth_mm,DRW-004:e2,recess_depth,mm,,0.8,0.800,estimated,DRW-004-S11,S11 face feature; depth unspecified,,User-authorized provisional depth and Z0 side,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md

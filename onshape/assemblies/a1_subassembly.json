@@ -1,0 +1,70 @@
+{
+  "assembly_key": "DRW-001-S05:A1",
+  "source_page_key": "DRW-001-S05",
+  "owner_document_key": "AK-10",
+  "source_callout": "a1 sub assembly; rivet a1 to a4",
+  "assembly_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/123749fd104070ba0ec177c1",
+  "review_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/fc718e70fc5546a56a14ca08",
+  "feature_studio_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/66a6750be01ca786b849166f",
+  "checkpoint_name": "WIP - A1 envelope static review",
+  "status": "provisional_ready_for_review",
+  "occurrences": [
+    {
+      "component_key": "DRW-001:a1",
+      "instance": "A1 <1>",
+      "quantity": 1,
+      "owner_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/18a6631fc3737158724d366f",
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "basis": "assembly_datum",
+      "reference": "REF - A1 axis and lower face"
+    },
+    {
+      "component_key": "DRW-001:a3",
+      "instance": "A3 <1>",
+      "quantity": 1,
+      "owner_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/e83d42673422f0f2738daa18",
+      "translation_mm": [
+        0,
+        0,
+        -14.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "basis": "estimated",
+      "reference": "REF - A3 keyed end - provisional"
+    }
+  ],
+  "placement": {
+    "hub_keyed_end_z_mm": 16.6,
+    "fastened_z_offset_mm": 2,
+    "basis": "Coaxial inferred from rendered subassembly. The 2 mm insertion uses the drawn key height and gear thickness; flush seating is provisional."
+  },
+  "review_presentation": {
+    "image_width_mm": 210,
+    "image_basis": "A3 source sheet at printed 2:1 scale; isometric comparison qualitative",
+    "gear_center_px": [
+      208,
+      1445
+    ],
+    "hover_mm": 20,
+    "rotation_y_deg": -70,
+    "rotation_z_deg": -12
+  },
+  "unresolved_findings": [
+    "Illustration calls the cylindrical hub a4, whereas the dimensioned A4 is a rectangular bearing block and A3 matches the cylindrical profile. A3 is a provisional interpretation; do not merge or rename owners.",
+    "A1 and A3 envelopes overlap at the 2 mm keyed region because the key and matching bore are omitted. Clearance and assembly fit are not verified.",
+    "Exact keyed phase and insertion remain to be checked during detailed modeling."
+  ]
+}

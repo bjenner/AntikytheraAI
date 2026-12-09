@@ -15,97 +15,96 @@ PS:DRW-001:cp-f6,AK-01,Parts/DRW-001,part_studio,PS - DRW-001 - cp-f6 - Envelope
 PS:DRW-001:cp-r5,AK-01,Parts/DRW-001,part_studio,PS - DRW-001 - cp-r5 - Envelope,DRW-001:cp-r5,,planned,
 PS:DRW-002:b0,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b0 - Envelope,DRW-002:b0,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/452d8cad5c07686a80fee32c
 PS:DRW-002:b1,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b1 - Envelope,DRW-002:b1,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/e6f4ab56550e02b97e1e292e
-PS:DRW-002:b10,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b10 - Envelope,DRW-002:b10,,planned,
-PS:DRW-002:b11,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b11 - Envelope,DRW-002:b11,,planned,
-PS:DRW-002:b12,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b12 - Envelope,DRW-002:b12,,planned,
-PS:DRW-002:b13,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b13 - Envelope,DRW-002:b13,,planned,
-PS:DRW-002:b14,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b14 - Envelope,DRW-002:b14,,planned,
-PS:DRW-002:b15,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b15 - Envelope,DRW-002:b15,,planned,
-PS:DRW-002:b16,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b16 - Envelope,DRW-002:b16,,planned,
-PS:DRW-002:b17,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b17 - Envelope,DRW-002:b17,,planned,
-PS:DRW-002:b18,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b18 - Envelope,DRW-002:b18,,planned,
+PS:DRW-002:b10,AK-10,Parts/DRW-002,part_studio,PS - B10 - Static envelope,DRW-002:b10,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/4e8c9147022dfbe64ce985ab
+PS:DRW-002:b11,AK-10,Parts/DRW-002,part_studio,PS - B11 - Static envelope,DRW-002:b11,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/af6b3d0f38c6a7c1fa2c7de8
+PS:DRW-002:b12,AK-10,Parts/DRW-002,part_studio,PS - B12 - Static envelope,DRW-002:b12,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/fd084003860a4de28c1939d2
+PS:DRW-002:b13,AK-10,Parts/DRW-002,part_studio,PS - B13 - Static envelope,DRW-002:b13,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/de6d8699aa65bf3ffeb3f866
+PS:DRW-002:b14,AK-10,Parts/DRW-002,part_studio,PS - B14 - Static envelope,DRW-002:b14,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/82120b7bbfa4806012605c98
+PS:DRW-002:b15,AK-10,Parts/DRW-002,part_studio,PS - B15 - Static envelope,DRW-002:b15,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/ff84b2109ab8bb68fcbb187b
+PS:DRW-002:b16,AK-10,Parts/DRW-002,part_studio,PS - B16 - Static envelope,DRW-002:b16,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/433bbde1a28849504dd7dc24
+PS:DRW-002:b17,AK-10,Parts/DRW-002,part_studio,PS - B17 - Static envelope,DRW-002:b17,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c107fe54c44d51a40e3858b8
+PS:DRW-002:b18,AK-10,Parts/DRW-002,part_studio,PS - B18 - Static envelope,DRW-002:b18,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/2d36efa58e81d8e792e072ad
 PS:DRW-002:b2,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b2 - Envelope,DRW-002:b2,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c72eb443a428c5094cf21ca7
 PS:DRW-002:b3,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b3 - Envelope,DRW-002:b3,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/21d3960198f401fb220f52c1
 PS:DRW-002:b4,AK-10,Parts/DRW-002,part_studio,PS - B4 - Static envelope,DRW-002:b4,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/9340fa127657e58beacc8c7c
 PS:DRW-002:b5,AK-10,Parts/DRW-002,part_studio,PS - B5 - Static envelope,DRW-002:b5,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/32b3fd81271146a7e3bfcc03
-PS:DRW-002:b6,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b6 - Envelope,DRW-002:b6,,planned,
-PS:DRW-002:b7,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b7 - Envelope,DRW-002:b7,,planned,
-PS:DRW-002:b8,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b8 - Envelope,DRW-002:b8,,planned,
-PS:DRW-002:b9,AK-10,Parts/DRW-002,part_studio,PS - DRW-002 - b9 - Envelope,DRW-002:b9,,planned,
+PS:DRW-002:b6,AK-10,Parts/DRW-002,part_studio,PS - B6 - Static envelope,DRW-002:b6,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/150c3f14234a9a064b1e1563
+PS:DRW-002:b7,AK-10,Parts/DRW-002,part_studio,PS - B7 - Static envelope,DRW-002:b7,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/3f6438b07efcd8fa29ccd784
+PS:DRW-002:b8,AK-10,Parts/DRW-002,part_studio,PS - B8 - Static envelope,DRW-002:b8,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/38160da2f0d4682aabb4e494
+PS:DRW-002:b9,AK-10,Parts/DRW-002,part_studio,PS - B9 - Static envelope,DRW-002:b9,,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/3973607065dfa84ef7107474
 PS:DRW-002:cp-f1,AK-01,Parts/DRW-002,part_studio,PS - DRW-002 - cp-f1 - Envelope,DRW-002:cp-f1,,planned,
 PS:DRW-002:cp-f2,AK-01,Parts/DRW-002,part_studio,PS - DRW-002 - cp-f2 - Envelope,DRW-002:cp-f2,,planned,
 PS:DRW-002:cp-f6,AK-01,Parts/DRW-002,part_studio,PS - DRW-002 - cp-f6 - Envelope,DRW-002:cp-f6,,planned,
 PS:DRW-004:bp6,AK-20,Parts/DRW-004,part_studio,PS - DRW-004 - bp6 - Envelope,DRW-004:bp6,,planned,
-PS:DRW-004:c1,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - c1 - Envelope,DRW-004:c1,,planned,
-PS:DRW-004:c2,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - c2 - Envelope,DRW-004:c2,,planned,
-PS:DRW-004:c3,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - c3 - Envelope,DRW-004:c3,,planned,
-PS:DRW-004:c4,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - c4 - Envelope,DRW-004:c4,,planned,
-PS:DRW-004:c5,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - c5 - Envelope,DRW-004:c5,,planned,
-PS:DRW-004:c6,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - c6 - Envelope,DRW-004:c6,,planned,
+PS:DRW-004:c1,AK-40,Parts/DRW-004,part_studio,PS - C1 - Static envelope,DRW-004:c1,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/c621102fe9345f47f3889618
+PS:DRW-004:c2,AK-40,Parts/DRW-004,part_studio,PS - C2 - Static envelope,DRW-004:c2,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/3d73d5fa5dfb006bd2342b4f
+PS:DRW-004:c3,AK-40,Parts/DRW-004,part_studio,PS - C3 - Static envelope,DRW-004:c3,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/b35e3e619e2c0f174cbfd290
+PS:DRW-004:c4,AK-40,Parts/DRW-004,part_studio,PS - C4 - Static envelope,DRW-004:c4,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/617f7023ae68cdc4ffaaa09b
+PS:DRW-004:c5,AK-40,Parts/DRW-004,part_studio,PS - C5 - Static envelope,DRW-004:c5,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/ecd976a77cbec02c781dd684
+PS:DRW-004:c6,AK-40,Parts/DRW-004,part_studio,PS - C6 - Static envelope,DRW-004:c6,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/f49780420207242c2675a500
 PS:DRW-004:cp-f2,AK-01,Parts/DRW-004,part_studio,PS - DRW-004 - cp-f2 - Envelope,DRW-004:cp-f2,,planned,
 PS:DRW-004:cp-f3,AK-01,Parts/DRW-004,part_studio,PS - DRW-004 - cp-f3 - Envelope,DRW-004:cp-f3,,planned,
 PS:DRW-004:cp-f4,AK-01,Parts/DRW-004,part_studio,PS - DRW-004 - cp-f4 - Envelope,DRW-004:cp-f4,,planned,
 PS:DRW-004:cp8,AK-01,Parts/DRW-004,part_studio,PS - DRW-004 - cp8 - Envelope,DRW-004:cp8,,planned,
 PS:DRW-004:cp9,AK-01,Parts/DRW-004,part_studio,PS - DRW-004 - cp9 - Envelope,DRW-004:cp9,,planned,
-PS:DRW-004:d1,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - d1 - Envelope,DRW-004:d1,,planned,
-PS:DRW-004:d2,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - d2 - Envelope,DRW-004:d2,,planned,
-PS:DRW-004:d3,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - d3 - Envelope,DRW-004:d3,,planned,
-PS:DRW-004:d4,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - d4 - Envelope,DRW-004:d4,,planned,
-PS:DRW-004:d5,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - d5 - Envelope,DRW-004:d5,,planned,
-PS:DRW-004:d6,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - d6 - Envelope,DRW-004:d6,,planned,
-PS:DRW-004:e1,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e1 - Envelope,DRW-004:e1,,planned,
-PS:DRW-004:e10,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e10 - Envelope,DRW-004:e10,,planned,
-PS:DRW-004:e11,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e11 - Envelope,DRW-004:e11,,planned,
-PS:DRW-004:e12,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e12 - Envelope,DRW-004:e12,,planned,
-PS:DRW-004:e13,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e13 - Envelope,DRW-004:e13,,planned,
-PS:DRW-004:e2,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e2 - Envelope,DRW-004:e2,,planned,
-PS:DRW-004:e3,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e3 - Envelope,DRW-004:e3,,planned,
-PS:DRW-004:e4,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e4 - Envelope,DRW-004:e4,,planned,
+PS:DRW-004:d1,AK-40,Parts/DRW-004,part_studio,PS - D1 - Static envelope,DRW-004:d1,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6b62cf3d2e4c754a11337ade
+PS:DRW-004:d2,AK-40,Parts/DRW-004,part_studio,PS - D2 - Static envelope,DRW-004:d2,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6517b6fa227cf7075090bc1c
+PS:DRW-004:d3,AK-40,Parts/DRW-004,part_studio,PS - D3 - Static envelope,DRW-004:d3,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/e1d4398bdbeae78b3100b7b5
+PS:DRW-004:d4,AK-40,Parts/DRW-004,part_studio,PS - D4 - Static envelope,DRW-004:d4,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/4bc9f2c44b977a86c548acac
+PS:DRW-004:d5,AK-40,Parts/DRW-004,part_studio,PS - D5 - Static envelope,DRW-004:d5,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/2e957d30a6a9ecf7ef3db4af
+PS:DRW-004:d6,AK-40,Parts/DRW-004,part_studio,PS - D6 - Static envelope,DRW-004:d6,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/65c163da26dbff69c89962d6
+PS:DRW-004:e1,AK-40,Parts/DRW-004,part_studio,PS - E1 - Static envelope,DRW-004:e1,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/c06785f6d7782b30789bbe98
+PS:DRW-004:e10,AK-40,Parts/DRW-004,part_studio,PS - E10 - Static envelope,DRW-004:e10,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/ea16c4643ee4ee76eff65a00
+PS:DRW-004:e11,AK-40,Parts/DRW-004,part_studio,PS - E11 - Static envelope,DRW-004:e11,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/815a6628fa3ff17c68dbe60c
+PS:DRW-004:e12,AK-40,Parts/DRW-004,part_studio,PS - E12 - Static envelope,DRW-004:e12,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/13ee5fc0d4983398f0c13a8f
+PS:DRW-004:e13,AK-40,Parts/DRW-004,part_studio,PS - E13 - Static envelope,DRW-004:e13,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/202437b8b88845db38f3d8f2
+PS:DRW-004:e2,AK-40,Parts/DRW-004,part_studio,PS - E2 - Static envelope,DRW-004:e2,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/e5dcbc32511b651de47cf6a1
+PS:DRW-004:e3,AK-40,Parts/DRW-004,part_studio,PS - E3 - Static envelope,DRW-004:e3,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/53105066fcc354dba33b5105
+PS:DRW-004:e4,AK-40,Parts/DRW-004,part_studio,PS - E4 - Static envelope,DRW-004:e4,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/9273d2e7f3a7d2bf2f1de58a
 PS:DRW-004:e4_alt,AK-20,Parts/DRW-004,part_studio,PS - DRW-004 - e4_alt - Envelope,DRW-004:e4_alt,,planned,
 PS:DRW-004:e4_cut,AK-20,Parts/DRW-004,part_studio,PS - DRW-004 - e4_cut - Envelope,DRW-004:e4_cut,,planned,
-PS:DRW-004:e5,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e5 - Envelope,DRW-004:e5,,planned,
-PS:DRW-004:e6,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e6 - Envelope,DRW-004:e6,,planned,
+PS:DRW-004:e5,AK-40,Parts/DRW-004,part_studio,PS - E5 - Static envelope,DRW-004:e5,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/dcba3d4d43ad0993ffd92c39
+PS:DRW-004:e6,AK-40,Parts/DRW-004,part_studio,PS - E6 - Static envelope,DRW-004:e6,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/4987cf311ec3d0ed5f597938
 PS:DRW-004:e7,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e7 - Envelope,DRW-004:e7,,planned,
-PS:DRW-004:e8,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e8 - Envelope,DRW-004:e8,,planned,
-PS:DRW-004:e9,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - e9 - Envelope,DRW-004:e9,,planned,
+PS:DRW-004:e8,AK-40,Parts/DRW-004,part_studio,PS - E8 - Static envelope,DRW-004:e8,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/8ace80ebed90350cb642efe0
+PS:DRW-004:e9,AK-40,Parts/DRW-004,part_studio,PS - E9 - Static envelope,DRW-004:e9,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/2432e72bbb037812ee4608e9
 PS:DRW-004:f1,AK-20,Parts/DRW-004,part_studio,PS - DRW-004 - f1 - Envelope,DRW-004:f1,,planned,
 PS:DRW-004:f2,AK-20,Parts/DRW-004,part_studio,PS - DRW-004 - f2 - Envelope,DRW-004:f2,,planned,
 PS:DRW-004:f3,AK-20,Parts/DRW-004,part_studio,PS - DRW-004 - f3 - Envelope,DRW-004:f3,,planned,
-PS:DRW-004:ip1,AK-20,Parts/DRW-004,part_studio,PS - DRW-004 - ip1 - Envelope,DRW-004:ip1,,planned,
+PS:DRW-004:ip1,AK-20,Parts/DRW-004,part_studio,PS - IP1 - Static envelope,DRW-004:ip1,,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/35bf55b79f206bc41a00e348
 PS:DRW-004:k1,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k1 - Envelope,DRW-004:k1,,planned,
-PS:DRW-004:k10,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k10 - Envelope,DRW-004:k10,,planned,
-PS:DRW-004:k11,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k11 - Envelope,DRW-004:k11,,planned,
+PS:DRW-004:k10,AK-40,Parts/DRW-004,part_studio,PS - K10 - Static envelope,DRW-004:k10,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/0a2c3f08630ca0f80dd47305
+PS:DRW-004:k11,AK-40,Parts/DRW-004,part_studio,PS - K11 - Static envelope,DRW-004:k11,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/b2a6096921a6fd4dfd0bf71c
 PS:DRW-004:k2,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k2 - Envelope,DRW-004:k2,,planned,
 PS:DRW-004:k3,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k3 - Envelope,DRW-004:k3,,planned,
 PS:DRW-004:k7,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k7 - Envelope,DRW-004:k7,,planned,
 PS:DRW-004:k8,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k8 - Envelope,DRW-004:k8,,planned,
-PS:DRW-004:k9,AK-40,Parts/DRW-004,part_studio,PS - DRW-004 - k9 - Envelope,DRW-004:k9,,planned,
-PS:DRW-004:l1,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - l1 - Envelope,DRW-004:l1,,planned,
-PS:DRW-004:l2,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - l2 - Envelope,DRW-004:l2,,planned,
-PS:DRW-004:l3,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - l3 - Envelope,DRW-004:l3,,planned,
-PS:DRW-004:l4,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - l4 - Envelope,DRW-004:l4,,planned,
-PS:DRW-004:l5,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - l5 - Envelope,DRW-004:l5,,planned,
-PS:DRW-004:l6,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - l6 - Envelope,DRW-004:l6,,planned,
-PS:DRW-004:m1,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m1 - Envelope,DRW-004:m1,,planned,
-PS:DRW-004:m2,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m2 - Envelope,DRW-004:m2,,planned,
-PS:DRW-004:m3,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m3 - Envelope,DRW-004:m3,,planned,
-PS:DRW-004:m4,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m4 - Envelope,DRW-004:m4,,planned,
-PS:DRW-004:m5,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m5 - Envelope,DRW-004:m5,,planned,
-PS:DRW-004:m6,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m6 - Envelope,DRW-004:m6,,planned,
-PS:DRW-004:m7,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m7 - Envelope,DRW-004:m7,,planned,
-PS:DRW-004:m8,AK-50,Parts/DRW-004,part_studio,PS - DRW-004 - m8 - Envelope,DRW-004:m8,,planned,
+PS:DRW-004:k9,AK-40,Parts/DRW-004,part_studio,PS - K9 - Static envelope,DRW-004:k9,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/effff293b43a84c3c10dbce2
+PS:DRW-004:l1,AK-40,Parts,part_studio,PS - L1 - Static envelope,DRW-004:l1,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/5ad7540b7e83b0925bb706d4
+PS:DRW-004:l3,AK-40,Parts,part_studio,PS - L3 - Static envelope,DRW-004:l3,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6f7f19b0bb09ac7bd3c0f9d5
+PS:DRW-004:l4,AK-40,Parts,part_studio,PS - L4 - Static envelope,DRW-004:l4,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/3a18c724635e203b450609e2
+PS:DRW-004:l5,AK-40,Parts,part_studio,PS - L5 - Static envelope,DRW-004:l5,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/4ab2a2e533f7869dc11920d8
+PS:DRW-004:l6,AK-40,Parts,part_studio,PS - L6 - Static envelope,DRW-004:l6,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/33d323791ae5cb73f933f1ce
+PS:DRW-004:m1,AK-40,Parts,part_studio,PS - M1 - Static envelope,DRW-004:m1,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/b5085c665855318c84541561
+PS:DRW-004:m2,AK-40,Parts,part_studio,PS - M2 - Static envelope,DRW-004:m2,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/49c6b362704bd438fd8f56f9
+PS:DRW-004:m3,AK-40,Parts,part_studio,PS - M3 - Static envelope,DRW-004:m3,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6a879114010c7b3ca21d88dc
+PS:DRW-004:m4,AK-40,Parts,part_studio,PS - M4 - Static envelope,DRW-004:m4,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/0646ed111c00dbf9d7fc7e99
+PS:DRW-004:m5,AK-40,Parts,part_studio,PS - M5 - Static envelope,DRW-004:m5,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/2c63d4631992c10b3f1193ee
+PS:DRW-004:m6,AK-40,Parts,part_studio,PS - M6 - Static envelope,DRW-004:m6,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/ace896e5a94fe6dd87238ede
+PS:DRW-004:m7,AK-40,Parts,part_studio,PS - M7 - Static envelope,DRW-004:m7,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/6446cd9741dfbd2f53760e21
+PS:DRW-004:m8,AK-40,Parts,part_studio,PS - M8 - Static envelope,DRW-004:m8,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/0ac5d93ca29eecb361a64fca
 PS:DRW-005:cp-f1,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-f1 - Envelope,DRW-005:cp-f1,,planned,
-PS:DRW-005:cp-f2,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-f2 - Envelope,DRW-005:cp-f2,,planned,
+PS:DRW-005:cp-f2,AK-01,document root,part_studio,PS - CP-F2 - Static envelope,DRW-005:cp-f2,DRW-005-S03,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/adc50e9fb2629bef80f62a48
 PS:DRW-005:cp-f3,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-f3 - Envelope,DRW-005:cp-f3,,planned,
 PS:DRW-005:cp-f4,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-f4 - Envelope,DRW-005:cp-f4,,planned,
 PS:DRW-005:cp-f5,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-f5 - Envelope,DRW-005:cp-f5,,planned,
 PS:DRW-005:cp-f6,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-f6 - Envelope,DRW-005:cp-f6,,planned,
-PS:DRW-005:cp-r1,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-r1 - Envelope,DRW-005:cp-r1,,planned,
-PS:DRW-005:cp-r2,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-r2 - Envelope,DRW-005:cp-r2,,planned,
-PS:DRW-005:cp-r3,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-r3 - Envelope,DRW-005:cp-r3,,planned,
-PS:DRW-005:cp-r4,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-r4 - Envelope,DRW-005:cp-r4,,planned,
-PS:DRW-005:cp-r5,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-r5 - Envelope,DRW-005:cp-r5,,planned,
-PS:DRW-005:cp-r6,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp-r6 - Envelope,DRW-005:cp-r6,,planned,
+PS:DRW-005:cp-r1,AK-01,document root,part_studio,PS - CP-R1 - Static envelope,DRW-005:cp-r1,,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/422621ce19b7e7cf1a1ae4ee
+PS:DRW-005:cp-r2,AK-01,document root,part_studio,PS - CP-R2 - Static envelope,DRW-005:cp-r2,,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/03b43d3c8b3060fd9efe75e7
+PS:DRW-005:cp-r3,AK-01,document root,part_studio,PS - CP-R3 - Static envelope,DRW-005:cp-r3,,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/25e3c56cb56d219e541446e8
+PS:DRW-005:cp-r4,AK-01,document root,part_studio,PS - CP-R4 - Static envelope,DRW-005:cp-r4,,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/bb3312fb3a98390f5403a5a7
+PS:DRW-005:cp-r5,AK-01,document root,part_studio,PS - CP-R5 - Static envelope,DRW-005:cp-r5,,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/953ee0bcf0aa58b876ffd72f
+PS:DRW-005:cp-r6,AK-01,document root,part_studio,PS - CP-R6 - Static envelope,DRW-005:cp-r6,,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/e39f648354c6ef47cb42cecc
 PS:DRW-005:cp1,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp1 - Envelope,DRW-005:cp1,,planned,
 PS:DRW-005:cp2,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp2 - Envelope,DRW-005:cp2,,planned,
 PS:DRW-005:cp3,AK-01,Parts/DRW-005,part_studio,PS - DRW-005 - cp3 - Envelope,DRW-005:cp3,,planned,
@@ -468,13 +467,13 @@ REV:DRW-002-S05,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002-S05 - E
 DWG:DRW-002-S05,AK-10,Native Drawings/DRW-002,native_drawing,DWG - DRW-002-S05 - Envelope review,,DRW-002-S05,planned_pending_page_classification,
 REV:DRW-002-S06,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002 S06 - B1 overlay,,DRW-002-S06,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/5e1094d9a75fbc65ac19c9da
 DWG:DRW-002-S06,AK-10,Native Drawings/DRW-002,native_drawing,DWG - DRW-002-S06 - Envelope review,,DRW-002-S06,planned_pending_page_classification,
-REV:DRW-002-S07,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002-S07 - Envelope review,,DRW-002-S07,planned_pending_page_classification,
+REV:DRW-002-S07,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002 S07 - B5 B6 overlay,,DRW-002-S07,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/258b06a2af9d02e5d5f1e2b9
 DWG:DRW-002-S07,AK-10,Native Drawings/DRW-002,native_drawing,DWG - DRW-002-S07 - Envelope review,,DRW-002-S07,planned_pending_page_classification,
-REV:DRW-002-S08,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002-S08 - Envelope review,,DRW-002-S08,planned_pending_page_classification,
+REV:DRW-002-S08,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002 S08 - B7 B8 B9 B10 overlay,,DRW-002-S08,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/f5681cad875d751747884e25
 DWG:DRW-002-S08,AK-10,Native Drawings/DRW-002,native_drawing,DWG - DRW-002-S08 - Envelope review,,DRW-002-S08,planned_pending_page_classification,
-REV:DRW-002-S09,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002-S09 - Envelope review,,DRW-002-S09,planned_pending_page_classification,
+REV:DRW-002-S09,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002 S09 - B11 to B16 overlay,,DRW-002-S09,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/57c03b818e26de8307bc18bc
 DWG:DRW-002-S09,AK-10,Native Drawings/DRW-002,native_drawing,DWG - DRW-002-S09 - Envelope review,,DRW-002-S09,planned_pending_page_classification,
-REV:DRW-002-S10,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002-S10 - Envelope review,,DRW-002-S10,planned_pending_page_classification,
+REV:DRW-002-S10,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002 S10 - B17 B18 overlay,,DRW-002-S10,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/cc39b85d579aad530e206908
 DWG:DRW-002-S10,AK-10,Native Drawings/DRW-002,native_drawing,DWG - DRW-002-S10 - Envelope review,,DRW-002-S10,planned_pending_page_classification,
 REV:DRW-003-S01,AK-10,Source Reviews/DRW-003,source_review,REV - DRW-003-S01 - Envelope review,,DRW-003-S01,planned_pending_page_classification,
 DWG:DRW-003-S01,AK-10,Native Drawings/DRW-003,native_drawing,DWG - DRW-003-S01 - Envelope review,,DRW-003-S01,planned_pending_page_classification,
@@ -492,35 +491,40 @@ REV:DRW-004-S06,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S06 - E
 DWG:DRW-004-S06,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S06 - Envelope review,,DRW-004-S06,planned_pending_page_classification,
 REV:DRW-004-S07,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S07 - Envelope review,,DRW-004-S07,planned_pending_page_classification,
 DWG:DRW-004-S07,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S07 - Envelope review,,DRW-004-S07,planned_pending_page_classification,
-REV:DRW-004-S08,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S08 - Envelope review,,DRW-004-S08,planned_pending_page_classification,
+REV:DRW-004-S08,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004 S08 - IP1 overlay,,DRW-004-S08,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/8e603846400f42a341fe78ce
 DWG:DRW-004-S08,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S08 - Envelope review,,DRW-004-S08,planned_pending_page_classification,
-REV:DRW-004-S09,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S09 - Envelope review,,DRW-004-S09,planned_pending_page_classification,
+REV:DRW-004-S09,AK-40,Source Reviews/DRW-004,source_review,REV - DRW-004 S09 - C1 overlay,,DRW-004-S09,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/cd99278997319831a4cfa028
 DWG:DRW-004-S09,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S09 - Envelope review,,DRW-004-S09,planned_pending_page_classification,
-REV:DRW-004-S10,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S10 - Envelope review,,DRW-004-S10,planned_pending_page_classification,
-DWG:DRW-004-S10,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S10 - Envelope review,,DRW-004-S10,planned_pending_page_classification,
-REV:DRW-004-S11,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S11 - Envelope review,,DRW-004-S11,planned_pending_page_classification,
+REV:DRW-004-S10,AK-40,Source Reviews/DRW-004,source_review,REV - DRW-004 S10 - D1 overlay,,DRW-004-S10,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/f66d5bcb55aca8e25e68a96f
+PS:DRW-004-S10:BOARD,AK-40,Source Reviews,part_studio,PS - DRW-004 S10 - Source board,,DRW-004-S10,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/c91c831577d4c28d28786ff3
+PS:DRW-004-S10:BOARD-ASSEMBLY-SCALE,AK-40,Source Reviews,part_studio,PS - DRW-004 S10 - Source board - assembly scale,,DRW-004-S10,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/f1e5ebe4c75374dddd3a3773
+REV:DRW-004-S10:D1,AK-40,Source Reviews,source_review,REV - DRW-004 S10 - Source comparison,,DRW-004-S10,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/5fe507ade68941a6fb9e30d8
+DWG:DRW-004-S10,AK-40,Native Drawings,native_drawing,DWG - DRW-004 S10 - D1-D6 envelopes,,DRW-004-S10,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/594c27808f317b43d02267a7
+ASM:DRW-004-S10:D2,AK-40,Assemblies,static_assembly,ASM - DRW-004 S10 - D2 subassembly,,DRW-004-S10,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/96871698f097fc5bb6ae979f
+ASM:DRW-004-S10:D1-D2,AK-40,Assemblies,static_assembly,ASM - DRW-004 S10 - D1-D2 combined,,DRW-004-S10,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/52f2b59dc9f2994971d4b2cf
+REV:DRW-004-S11,AK-40,Source Reviews/DRW-004,source_review,REV - DRW-004 S11 - E1 E2 E5 E6,,DRW-004-S11,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/c9a57c663dd5ac9714ae7121
 DWG:DRW-004-S11,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S11 - Envelope review,,DRW-004-S11,planned_pending_page_classification,
-REV:DRW-004-S12,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S12 - Envelope review,,DRW-004-S12,planned_pending_page_classification,
+REV:DRW-004-S12,AK-40,Source Reviews/DRW-004,source_review,REV - DRW-004 S12 - E3,,DRW-004-S12,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/7acbea03363635da5ddd7259
 DWG:DRW-004-S12,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S12 - Envelope review,,DRW-004-S12,planned_pending_page_classification,
-REV:DRW-004-S13,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S13 - Envelope review,,DRW-004-S13,planned_pending_page_classification,
+REV:DRW-004-S13,AK-40,Source Reviews/DRW-004,source_review,REV - DRW-004 S13 - E4,,DRW-004-S13,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/c1b19bf31dafc0703798de0e
 DWG:DRW-004-S13,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S13 - Envelope review,,DRW-004-S13,planned_pending_page_classification,
 REV:DRW-004-S14,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S14 - Envelope review,,DRW-004-S14,planned_pending_page_classification,
 DWG:DRW-004-S14,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S14 - Envelope review,,DRW-004-S14,planned_pending_page_classification,
 REV:DRW-004-S15,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S15 - Envelope review,,DRW-004-S15,planned_pending_page_classification,
 DWG:DRW-004-S15,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S15 - Envelope review,,DRW-004-S15,planned_pending_page_classification,
-REV:DRW-004-S16,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S16 - Envelope review,,DRW-004-S16,planned_pending_page_classification,
+REV:DRW-004-S16,AK-40,Source Reviews/DRW-004,source_review,REV - DRW-004 S16 - E8 to E12,,DRW-004-S16,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/aad0be8997a1cc977eb68ed8
 DWG:DRW-004-S16,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S16 - Envelope review,,DRW-004-S16,planned_pending_page_classification,
 REV:DRW-004-S17,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S17 - Envelope review,,DRW-004-S17,planned_pending_page_classification,
 DWG:DRW-004-S17,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S17 - Envelope review,,DRW-004-S17,planned_pending_page_classification,
-REV:DRW-004-S18,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S18 - Envelope review,,DRW-004-S18,planned_pending_page_classification,
+REV:DRW-004-S18,AK-40,Parts,source_review,REV - DRW-004 S18 - K9,,DRW-004-S18,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/5fe67370052416eec4e3ef16
 DWG:DRW-004-S18,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S18 - Envelope review,,DRW-004-S18,planned_pending_page_classification,
-REV:DRW-004-S19,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S19 - Envelope review,,DRW-004-S19,planned_pending_page_classification,
+REV:DRW-004-S19,AK-40,Parts,source_review,REV - DRW-004 S19 - L1,,DRW-004-S19,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/8f65c0d58c40b1723a870785
 DWG:DRW-004-S19,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S19 - Envelope review,,DRW-004-S19,planned_pending_page_classification,
-REV:DRW-004-S20,AK-20,Source Reviews/DRW-004,source_review,REV - DRW-004-S20 - Envelope review,,DRW-004-S20,planned_pending_page_classification,
+REV:DRW-004-S20,AK-40,Parts,source_review,REV - DRW-004 S20 - M1,,DRW-004-S20,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/ca83000f030b6b6ff2a07af7
 DWG:DRW-004-S20,AK-20,Native Drawings/DRW-004,native_drawing,DWG - DRW-004-S20 - Envelope review,,DRW-004-S20,planned_pending_page_classification,
 REV:DRW-005-S01,AK-01,Source Reviews/DRW-005,source_review,REV - DRW-005-S01 - Envelope review,,DRW-005-S01,planned_pending_page_classification,
 DWG:DRW-005-S01,AK-01,Native Drawings/DRW-005,native_drawing,DWG - DRW-005-S01 - Envelope review,,DRW-005-S01,planned_pending_page_classification,
-REV:DRW-005-S02,AK-01,Source Reviews/DRW-005,source_review,REV - DRW-005-S02 - Envelope review,,DRW-005-S02,planned_pending_page_classification,
+REV:DRW-005-S02,AK-01,document root,source_review,REV - DRW-005 S02 - Rivets,,DRW-005-S02,created,https://cad.onshape.com/documents/03ea55f86c49b28793056507/w/125e7b0a3df42e185d133a63/e/3799191a9ec33cabae66ac5b
 DWG:DRW-005-S02,AK-01,Native Drawings/DRW-005,native_drawing,DWG - DRW-005-S02 - Envelope review,,DRW-005-S02,planned_pending_page_classification,
 REV:DRW-005-S03,AK-01,Source Reviews/DRW-005,source_review,REV - DRW-005-S03 - Envelope review,,DRW-005-S03,planned_pending_page_classification,
 DWG:DRW-005-S03,AK-01,Native Drawings/DRW-005,native_drawing,DWG - DRW-005-S03 - Envelope review,,DRW-005-S03,planned_pending_page_classification,
@@ -530,13 +534,13 @@ REV:DRW-006-S02,AK-20,Source Reviews/DRW-006,source_review,REV - DRW-006-S02 - E
 DWG:DRW-006-S02,AK-20,Native Drawings/DRW-006,native_drawing,DWG - DRW-006-S02 - Envelope review,,DRW-006-S02,planned_pending_page_classification,
 REV:DRW-006-S03,AK-20,Source Reviews/DRW-006,source_review,REV - DRW-006-S03 - Envelope review,,DRW-006-S03,planned_pending_page_classification,
 DWG:DRW-006-S03,AK-20,Native Drawings/DRW-006,native_drawing,DWG - DRW-006-S03 - Envelope review,,DRW-006-S03,planned_pending_page_classification,
-REV:DRW-006-S04,AK-20,Source Reviews/DRW-006,source_review,REV - DRW-006-S04 - Envelope review,,DRW-006-S04,planned_pending_page_classification,
+REV:DRW-006-S04,AK-20,Parts,source_review,REV - DRW-006 S04 - BP1 overlay,,DRW-006-S04,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/64f6e68440e4ace3d3a81a38
 DWG:DRW-006-S04,AK-20,Native Drawings/DRW-006,native_drawing,DWG - DRW-006-S04 - Envelope review,,DRW-006-S04,planned_pending_page_classification,
 REV:DRW-006-S05,AK-20,Source Reviews/DRW-006,source_review,REV - DRW-006-S05 - Envelope review,,DRW-006-S05,planned_pending_page_classification,
 DWG:DRW-006-S05,AK-20,Native Drawings/DRW-006,native_drawing,DWG - DRW-006-S05 - Envelope review,,DRW-006-S05,planned_pending_page_classification,
-REV:DRW-006-S06,AK-20,Source Reviews/DRW-006,source_review,REV - DRW-006-S06 - Envelope review,,DRW-006-S06,planned_pending_page_classification,
+REV:DRW-006-S06,AK-20,Parts,source_review,REV - DRW-006 S06 - BP2 overlay,,DRW-006-S06,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/722be555a76ea54fec2338ed
 DWG:DRW-006-S06,AK-20,Native Drawings/DRW-006,native_drawing,DWG - DRW-006-S06 - Envelope review,,DRW-006-S06,planned_pending_page_classification,
-REV:DRW-006-S07,AK-20,Source Reviews/DRW-006,source_review,REV - DRW-006-S07 - Envelope review,,DRW-006-S07,planned_pending_page_classification,
+REV:DRW-006-S07,AK-20,Parts,source_review,REV - DRW-006 S07 - BP3 to BP8 overlay,,DRW-006-S07,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/9ccd72256d082f6bd669c54b
 DWG:DRW-006-S07,AK-20,Native Drawings/DRW-006,native_drawing,DWG - DRW-006-S07 - Envelope review,,DRW-006-S07,planned_pending_page_classification,
 REV:DRW-007-S01,AK-60,Source Reviews/DRW-007,source_review,REV - DRW-007-S01 - Envelope review,,DRW-007-S01,planned_pending_page_classification,
 DWG:DRW-007-S01,AK-60,Native Drawings/DRW-007,native_drawing,DWG - DRW-007-S01 - Envelope review,,DRW-007-S01,planned_pending_page_classification,
@@ -544,9 +548,9 @@ REV:DRW-007-S02,AK-60,Source Reviews/DRW-007,source_review,REV - DRW-007-S02 - E
 DWG:DRW-007-S02,AK-60,Native Drawings/DRW-007,native_drawing,DWG - DRW-007-S02 - Envelope review,,DRW-007-S02,planned_pending_page_classification,
 REV:DRW-007-S03,AK-60,Source Reviews/DRW-007,source_review,REV - DRW-007-S03 - Envelope review,,DRW-007-S03,planned_pending_page_classification,
 DWG:DRW-007-S03,AK-60,Native Drawings/DRW-007,native_drawing,DWG - DRW-007-S03 - Envelope review,,DRW-007-S03,planned_pending_page_classification,
-REV:DRW-007-S04,AK-60,Source Reviews/DRW-007,source_review,REV - DRW-007-S04 - Envelope review,,DRW-007-S04,planned_pending_page_classification,
+REV:DRW-007-S04,AK-60,Parts,source_review,REV - DRW-007 S04 - CAL1 overlay,,DRW-007-S04,created,https://cad.onshape.com/documents/3330ebe9c7cda52ce36e2e08/w/6c8fa23dc0ec316d3a25828b/e/34d7d2f4200c154acb80d334
 DWG:DRW-007-S04,AK-60,Native Drawings/DRW-007,native_drawing,DWG - DRW-007-S04 - Envelope review,,DRW-007-S04,planned_pending_page_classification,
-REV:DRW-007-S05,AK-60,Source Reviews/DRW-007,source_review,REV - DRW-007-S05 - Envelope review,,DRW-007-S05,planned_pending_page_classification,
+REV:DRW-007-S05,AK-60,Parts,source_review,REV - DRW-007 S05 - P1 P2 P3 Q1 Q2 overlay,,DRW-007-S05,created,https://cad.onshape.com/documents/3330ebe9c7cda52ce36e2e08/w/6c8fa23dc0ec316d3a25828b/e/fd8f3d16e5fd8e42568a3c88
 DWG:DRW-007-S05,AK-60,Native Drawings/DRW-007,native_drawing,DWG - DRW-007-S05 - Envelope review,,DRW-007-S05,planned_pending_page_classification,
 REV:DRW-008-S01,AK-30,Source Reviews/DRW-008,source_review,REV - DRW-008-S01 - Envelope review,,DRW-008-S01,planned_pending_page_classification,
 DWG:DRW-008-S01,AK-30,Native Drawings/DRW-008,native_drawing,DWG - DRW-008-S01 - Envelope review,,DRW-008-S01,planned_pending_page_classification,
@@ -554,9 +558,9 @@ REV:DRW-008-S02,AK-30,Source Reviews/DRW-008,source_review,REV - DRW-008-S02 - E
 DWG:DRW-008-S02,AK-30,Native Drawings/DRW-008,native_drawing,DWG - DRW-008-S02 - Envelope review,,DRW-008-S02,planned_pending_page_classification,
 REV:DRW-008-S03,AK-30,Source Reviews/DRW-008,source_review,REV - DRW-008-S03 - Envelope review,,DRW-008-S03,planned_pending_page_classification,
 DWG:DRW-008-S03,AK-30,Native Drawings/DRW-008,native_drawing,DWG - DRW-008-S03 - Envelope review,,DRW-008-S03,planned_pending_page_classification,
-REV:DRW-008-S04,AK-30,Source Reviews/DRW-008,source_review,REV - DRW-008-S04 - Envelope review,,DRW-008-S04,planned_pending_page_classification,
+REV:DRW-008-S04,AK-30,Parts,source_review,REV - DRW-008 S04 - DAT1 to DAT6 overlay,,DRW-008-S04,created,https://cad.onshape.com/documents/4493fa6153af4c4cfcfa797b/w/63073cc4b1939c5a86352c90/e/d113625064fafc3e690b8737
 DWG:DRW-008-S04,AK-30,Native Drawings/DRW-008,native_drawing,DWG - DRW-008-S04 - Envelope review,,DRW-008-S04,planned_pending_page_classification,
-REV:DRW-008-S05,AK-30,Source Reviews/DRW-008,source_review,REV - DRW-008-S05 - Envelope review,,DRW-008-S05,planned_pending_page_classification,
+REV:DRW-008-S05,AK-30,Parts,source_review,REV - DRW-008 S05 - DAT7 DAT8 overlay,,DRW-008-S05,created,https://cad.onshape.com/documents/4493fa6153af4c4cfcfa797b/w/63073cc4b1939c5a86352c90/e/2076c1c4757e3e2df67eab8c
 DWG:DRW-008-S05,AK-30,Native Drawings/DRW-008,native_drawing,DWG - DRW-008-S05 - Envelope review,,DRW-008-S05,planned_pending_page_classification,
 REV:DRW-009-S01,AK-60,Source Reviews/DRW-009,source_review,REV - DRW-009-S01 - Envelope review,,DRW-009-S01,planned_pending_page_classification,
 DWG:DRW-009-S01,AK-60,Native Drawings/DRW-009,native_drawing,DWG - DRW-009-S01 - Envelope review,,DRW-009-S01,planned_pending_page_classification,
@@ -564,11 +568,11 @@ REV:DRW-009-S02,AK-60,Source Reviews/DRW-009,source_review,REV - DRW-009-S02 - E
 DWG:DRW-009-S02,AK-60,Native Drawings/DRW-009,native_drawing,DWG - DRW-009-S02 - Envelope review,,DRW-009-S02,planned_pending_page_classification,
 REV:DRW-009-S03,AK-60,Source Reviews/DRW-009,source_review,REV - DRW-009-S03 - Envelope review,,DRW-009-S03,planned_pending_page_classification,
 DWG:DRW-009-S03,AK-60,Native Drawings/DRW-009,native_drawing,DWG - DRW-009-S03 - Envelope review,,DRW-009-S03,planned_pending_page_classification,
-REV:DRW-009-S04,AK-60,Source Reviews/DRW-009,source_review,REV - DRW-009-S04 - Envelope review,,DRW-009-S04,planned_pending_page_classification,
+REV:DRW-009-S04,AK-60,Parts,source_review,REV - DRW-009 S04 - EXE1 overlay,,DRW-009-S04,created,https://cad.onshape.com/documents/3330ebe9c7cda52ce36e2e08/w/6c8fa23dc0ec316d3a25828b/e/adbcf0b9acf1774b70b0abfb
 DWG:DRW-009-S04,AK-60,Native Drawings/DRW-009,native_drawing,DWG - DRW-009-S04 - Envelope review,,DRW-009-S04,planned_pending_page_classification,
-REV:DRW-009-S05,AK-60,Source Reviews/DRW-009,source_review,REV - DRW-009-S05 - Envelope review,,DRW-009-S05,planned_pending_page_classification,
+REV:DRW-009-S05,AK-60,Parts,source_review,REV - DRW-009 S05 - H1 H2 H3 overlay,,DRW-009-S05,created,https://cad.onshape.com/documents/3330ebe9c7cda52ce36e2e08/w/6c8fa23dc0ec316d3a25828b/e/1f43b4b8d469a8001989f1d8
 DWG:DRW-009-S05,AK-60,Native Drawings/DRW-009,native_drawing,DWG - DRW-009-S05 - Envelope review,,DRW-009-S05,planned_pending_page_classification,
-REV:DRW-009-S06,AK-60,Source Reviews/DRW-009,source_review,REV - DRW-009-S06 - Envelope review,,DRW-009-S06,planned_pending_page_classification,
+REV:DRW-009-S06,AK-60,Parts,source_review,REV - DRW-009 S06 - I1 I2 overlay,,DRW-009-S06,created,https://cad.onshape.com/documents/3330ebe9c7cda52ce36e2e08/w/6c8fa23dc0ec316d3a25828b/e/3ece35bec9e5abe4138e276c
 DWG:DRW-009-S06,AK-60,Native Drawings/DRW-009,native_drawing,DWG - DRW-009-S06 - Envelope review,,DRW-009-S06,planned_pending_page_classification,
 REV:DRW-010-S01,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S01 - Envelope review,,DRW-010-S01,planned_pending_page_classification,
 DWG:DRW-010-S01,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S01 - Envelope review,,DRW-010-S01,planned_pending_page_classification,
@@ -576,23 +580,23 @@ REV:DRW-010-S02,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S02 - E
 DWG:DRW-010-S02,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S02 - Envelope review,,DRW-010-S02,planned_pending_page_classification,
 REV:DRW-010-S03,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S03 - Envelope review,,DRW-010-S03,planned_pending_page_classification,
 DWG:DRW-010-S03,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S03 - Envelope review,,DRW-010-S03,planned_pending_page_classification,
-REV:DRW-010-S04,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S04 - Envelope review,,DRW-010-S04,planned_pending_page_classification,
+REV:DRW-010-S04,AK-20,Parts,source_review,REV - DRW-010 S04 - FP1 overlay,,DRW-010-S04,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/c42f5ca8259d050716ad9a49
 DWG:DRW-010-S04,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S04 - Envelope review,,DRW-010-S04,planned_pending_page_classification,
-REV:DRW-010-S05,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S05 - Envelope review,,DRW-010-S05,planned_pending_page_classification,
+REV:DRW-010-S05,AK-20,Parts,source_review,REV - DRW-010 S05 - FP2 overlay,,DRW-010-S05,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/3a18f865b77b2ef98acbb222
 DWG:DRW-010-S05,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S05 - Envelope review,,DRW-010-S05,planned_pending_page_classification,
-REV:DRW-010-S06,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S06 - Envelope review,,DRW-010-S06,planned_pending_page_classification,
+REV:DRW-010-S06,AK-20,Parts,source_review,REV - DRW-010 S06 - FP3 overlay,,DRW-010-S06,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/934e2d035fa55637a63654ac
 DWG:DRW-010-S06,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S06 - Envelope review,,DRW-010-S06,planned_pending_page_classification,
-REV:DRW-010-S07,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S07 - Envelope review,,DRW-010-S07,planned_pending_page_classification,
+REV:DRW-010-S07,AK-20,Parts,source_review,REV - DRW-010 S07 - FP4 FP5 overlay,,DRW-010-S07,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/83d33120294b12248581fd68
 DWG:DRW-010-S07,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S07 - Envelope review,,DRW-010-S07,planned_pending_page_classification,
-REV:DRW-010-S08,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S08 - Envelope review,,DRW-010-S08,planned_pending_page_classification,
+REV:DRW-010-S08,AK-20,Parts,source_review,REV - DRW-010 S08 - FP6 FP7 FP8 overlay,,DRW-010-S08,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/2d8c126b154a1d784f5e4dc6
 DWG:DRW-010-S08,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S08 - Envelope review,,DRW-010-S08,planned_pending_page_classification,
-REV:DRW-010-S09,AK-20,Source Reviews/DRW-010,source_review,REV - DRW-010-S09 - Envelope review,,DRW-010-S09,planned_pending_page_classification,
+REV:DRW-010-S09,AK-20,Parts,source_review,REV - DRW-010 S09 - FP9 overlay,,DRW-010-S09,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/98ca679d2a7fa6cfa6f28212
 DWG:DRW-010-S09,AK-20,Native Drawings/DRW-010,native_drawing,DWG - DRW-010-S09 - Envelope review,,DRW-010-S09,planned_pending_page_classification,
 REV:DRW-011-S01,AK-20,Source Reviews/DRW-011,source_review,REV - DRW-011-S01 - Envelope review,,DRW-011-S01,planned_pending_page_classification,
 DWG:DRW-011-S01,AK-20,Native Drawings/DRW-011,native_drawing,DWG - DRW-011-S01 - Envelope review,,DRW-011-S01,planned_pending_page_classification,
 REV:DRW-011-S02,AK-20,Source Reviews/DRW-011,source_review,REV - DRW-011-S02 - Envelope review,,DRW-011-S02,planned_pending_page_classification,
 DWG:DRW-011-S02,AK-20,Native Drawings/DRW-011,native_drawing,DWG - DRW-011-S02 - Envelope review,,DRW-011-S02,planned_pending_page_classification,
-REV:DRW-011-S03,AK-20,Source Reviews/DRW-011,source_review,REV - DRW-011-S03 - Envelope review,,DRW-011-S03,planned_pending_page_classification,
+REV:DRW-011-S03,AK-20,Parts,source_review,REV - DRW-011 S03 - HOU1 overlay,,DRW-011-S03,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/d3a9e22afb46e53e5edf30d9
 DWG:DRW-011-S03,AK-20,Native Drawings/DRW-011,native_drawing,DWG - DRW-011-S03 - Envelope review,,DRW-011-S03,planned_pending_page_classification,
 REV:DRW-011-S04,AK-20,Source Reviews/DRW-011,source_review,REV - DRW-011-S04 - Envelope review,,DRW-011-S04,planned_pending_page_classification,
 DWG:DRW-011-S04,AK-20,Native Drawings/DRW-011,native_drawing,DWG - DRW-011-S04 - Envelope review,,DRW-011-S04,planned_pending_page_classification,
@@ -795,3 +799,9 @@ ASM:AK-70,AK-70,Assemblies,static_assembly,ASM - AK-70 - Static envelopes,,,plan
 ASM:AK-80,AK-80,Assemblies,static_assembly,ASM - AK-80 - Static envelopes,,,planned,
 ASM:AK-90,AK-90,Assemblies,static_assembly,ASM - AK-90 - Static envelopes,,,planned,
 REV:DRW-002-S06:small-gears,AK-10,Source Reviews/DRW-002,source_review,REV - DRW-002 S06 - B0 B2 B3 B4 overlay,,DRW-002-S06,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/c69ee18d751ce3f04589fa1e
+PS:DRW-004:l2,AK-40,Parts,part_studio,PS - L2 - Static envelope,DRW-004:l2,,created,https://cad.onshape.com/documents/ca26c335b4baa5aad2c2220c/w/9e1b7c08a6513d826132da76/e/1e753a91b198c082c4dff3ac
+REV:DRW-010-S09:FP10,AK-20,Parts,source_review,REV - DRW-010 S09 - FP10 overlay,,DRW-010-S09,created,https://cad.onshape.com/documents/929f285185cbfb2cdd5483a1/w/76cd4c714a4e07fd46328198/e/7e0c1f8897374198537b1019
+ASM:DRW-001-S05:A1,AK-10,Assemblies,static_assembly,ASM - DRW-001 S05 - A1 subassembly,,DRW-001-S05,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/123749fd104070ba0ec177c1
+REV:DRW-001-S05:A1,AK-10,Source Reviews,source_review,REV - DRW-001 S05 - A1 subassembly,,DRW-001-S05,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/fc718e70fc5546a56a14ca08
+ASM:DRW-001-S06:A8,AK-10,Assemblies,static_assembly,ASM - DRW-001 S06 - A8 subassembly,,DRW-001-S06,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/33e5f010354a295fd291475b
+REV:DRW-001-S06:A8,AK-10,Source Reviews,source_review,REV - DRW-001 S06 - A8 subassembly,,DRW-001-S06,created,https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/d804f85f4b43c9d6dc7a447d

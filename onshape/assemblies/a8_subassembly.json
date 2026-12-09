@@ -1,0 +1,77 @@
+{
+  "assembly_key": "DRW-001-S06:A8",
+  "source_page_key": "DRW-001-S06",
+  "owner_document_key": "AK-10",
+  "assembly_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/33e5f010354a295fd291475b",
+  "review_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/d804f85f4b43c9d6dc7a447d",
+  "feature_studio_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/5c9c0518a6e347ebb6b1b601",
+  "checkpoint_name": "WIP - A8 envelope static review",
+  "status": "provisional_ready_for_review",
+  "occurrences": [
+    {
+      "component_key": "DRW-001:a10",
+      "instance": "A10 <1>",
+      "quantity": 1,
+      "owner_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/769df258780c086c8856adec",
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "basis": "assembly_datum"
+    },
+    {
+      "component_key": "DRW-001:a9",
+      "instance": "A9 <1>",
+      "quantity": 1,
+      "owner_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/0654e402a9e256854cf80873",
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "basis": "provisional coaxial placement"
+    },
+    {
+      "component_key": "DRW-001:a8",
+      "instance": "A8 <1>",
+      "quantity": 1,
+      "owner_url": "https://cad.onshape.com/documents/d26c3ecb69a31116db2b7e98/w/9955a40e0544864fc4e15b3f/e/f3fed23212964e797b6b988b",
+      "translation_mm": [
+        0,
+        -5.5,
+        43.8
+      ],
+      "rotation_deg": [
+        -90,
+        0,
+        0
+      ],
+      "basis": "estimated transverse station"
+    }
+  ],
+  "pin_mate": {
+    "rotation_about_x_deg": 90,
+    "offset_in_rotated_frame_mm": [
+      0,
+      43.8,
+      5.5
+    ],
+    "station_basis": "46.4 overall minus estimated 2.6 from the free end",
+    "pin_centering_basis": "11 mm pin length divided by two"
+  },
+  "unresolved_findings": [
+    "Sheet 2 BOM and exploded view show one A8 through-pin. Sheet 6 lists two and its rivet leaders conflict with the detailed A9 shaft and A10 disc. One pin modeled provisionally. Full shaft envelope conceals the pin.",
+    "A9 step and transverse bore and A10 keying remain deferred. Contact and fit need checking."
+  ]
+}

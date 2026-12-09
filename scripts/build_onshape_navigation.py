@@ -39,6 +39,10 @@ def section(title, path, columns, opened=False):
 
 def render():
     sections = [
+        section('Static assembly register', 'onshape/assemblies/register.csv', [
+            ('assembly_key','Assembly'),('source_page_key','Source page'),('owner_document_key','Owner'),
+            ('source_callout','Callout'),('child_occurrences','Occurrences'),('assembly_url','Assembly'),
+            ('review_url','Hover review'),('status','State'),('notes','Open findings')], True),
         section('Full envelope inventory - source-qualified candidates, not unique counts', 'ref/meta/onshape_components.csv', [
             ('component_key','Source-qualified identity'),('owner_document_key','Owner'),('description','Description'),
             ('identity_status','Identity state'),('canonical_definition_key','Established definition'),

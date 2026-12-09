@@ -1,13 +1,17 @@
-# Active direction - 2026-11-01
+# Start here
 
-The new first milestone is the complete labeled static envelope model, not input motion. Start with [ENVELOPE_WORKFLOW.md](ENVELOPE_WORKFLOW.md). The instructions below are retained sandbox/review workflow examples; they are not the active work order.
+The first milestone is the complete labeled static envelope model. Follow the
+[envelope workflow](ENVELOPE_WORKFLOW.md) and use [source-sheet review assemblies](ENVELOPE_WORKFLOW.md#source-sheet-review-assemblies)
+for all new source comparisons. Use one review Assembly per original sheet with a 1 mm decal board.
+Add owning parts and linked subassemblies to that review as they are ready. Position each linked
+subassembly as a unit. Consolidate older reviews as their sheets are revisited.
 
-# First session: source sheet, hovering A1, and native drawing
+## Historical sandbox exercise
 
 This is a guided Onshape exercise. The A1 hover and native drawing presentation proof has now been completed in the existing sandbox; see `onshape/qa/a1_presentation_review.md` and the page catalog for live links. Do not recreate those tabs.
 Use the existing input experiment before creating more subsystem documents.
 
-## 1. Keep the working A1
+### 1. Keep the working A1
 
 Open the user-supplied document:
 https://cad.onshape.com/documents/6b9d172ac7d9f5210585ad6b/w/e90c938aa502c6db631ec3d6/e/1ce66380c978cbaadfaed171
@@ -16,7 +20,7 @@ If the A1 settings panel is still open, click its green checkmark. Keep the part
 `A1 - experimental blank`. Live GUI inspection confirmed 48 teeth and the user's 4 degree visual alignment phase;
 no fine tooth correction is needed for this exercise.
 
-## 2. Create the source library
+### 2. Create the source library
 
 On the Documents page, create the folder `AntikytheraAI` if it does not exist. In it create
 `AK-00 - Reference Library`. Use the plus menu at the bottom of that document -> Import to add:
@@ -30,7 +34,7 @@ Record the PDF tab URL and the document URL in the catalogs once known.
 For the first exercise, also import a_page05.png directly into the existing sandbox so image
 selection is easy; this is a reference image copy, not duplicated part geometry.
 
-## 3. Make the hovering comparison
+### 3. Original A1 Part Studio comparison
 
 In the existing sandbox use plus -> Create Part Studio. Rename it
 `REV - DRW-001 S05 - Hover comparison`. This tab is presentation only.
@@ -59,7 +63,7 @@ review body only and record it. Leave the original geometry and working assembly
 If image visibility, Derived placement, or transform controls differ, share a screenshot of that stage.
 Do not claim the presentation proof passed until both the source and 3D body are visible together.
 
-## 4. Create the native dimensioned drawing
+### 4. Create the native dimensioned drawing
 
 Return to the ORIGINAL A1 Part Studio, not the transformed review copy.
 Right-click `A1 - experimental blank` in Parts -> Create drawing of ... .
@@ -80,7 +84,7 @@ Choose an Onshape ISO template with millimeter units and Suggested views. Rename
 Record the native drawing tab URL, source page, and screenshot in the catalogs/review record.
 Only document this step as completed after seeing the actual drawing.
 
-## 5. Continue toward the core mechanism
+### 5. Continue toward the core mechanism
 
 LINK-01 is now complete: see `onshape/qa/link01_cross_document_proof.md` for versioned source/consumer links, replay steps, and evidence. CAT-01 and KIN-01 now have a source-linked draft in CORE_MAP.md. Continue with the first plate station layout in PLATE_LAYOUT.md; shaft identities and assembly placement remain under review. Do not recreate the test documents or resume physical meshing work.
 

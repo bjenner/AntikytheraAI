@@ -37,14 +37,15 @@ Each physical part has one owning definition and stable source ID. Geometry is n
 other assemblies insert linked instances rather than rebuilding or copying it.
 Use one owning Part Studio per unique physical part. Reuse shared hardware definitions.
 Use `PS - A1 input components`, `ASM - Input drive`, `REV - DRW-001 S05 - Hover comparison`,
-and `DWG - A1 - Virtual reference` naming. Organize tabs in Parts, Assemblies, and Review folders.
+and `DWG - A1 - Virtual reference` naming. File working assemblies in Assemblies and file
+source boards and review assemblies in Source Reviews.
 Keep native drawings in Native Drawings; they need not match original sheet layouts.
 
 Dependency direction is Layout/shared -> Subsystems -> Integration. AK-01 never depends on AK-02.
 Subsystems own internal mates and motion; AK-02 owns subsystem placement and interconnections.
 Use named mounting, input, output, and carrier mate connectors. Do not insert the same physical
-shaft twice at a subsystem boundary. Insert for working assemblies; Derived for construction/review
-Part Studios with one-way geometry references. Never derive from a derived review copy.
+shaft twice at a subsystem boundary. Insert linked parts and subassemblies in working and review
+assemblies. Use Derived for construction Part Studios with one-way geometry references.
 
 References across documents use named source versions. Record consumer/source versions in
 `onshape/checkpoints.csv`; update dependencies outward from shared definitions and rerun affected checks.
@@ -74,13 +75,16 @@ Use relative source paths for local review; Onshape source PDF links are filled 
 
 ## Three review views
 
-1. Source PDF page with linked 3D parts hovering above it in a review Part Studio. PDF pages become
-   PNG sketch images for the 3D scene; imported PDFs themselves remain readable reference tabs.
+1. One [source-sheet review assembly](ENVELOPE_WORKFLOW.md#source-sheet-review-assemblies) per
+   original page. Apply the page PNG as a Decal to a 1 mm solid board in a separate Part Studio.
+   Insert the board into the review and add individual parts and linked subassemblies as they are
+   ready. The original PDFs remain available as readable reference tabs.
 2. Native Onshape drawing of the SAME owning geometry, with useful model-derived dimensions and sections.
-3. Working assembly for placement and single-input motion.
+3. Working assembly for part placement and later single-input motion. Establish relative placements
+   there once and reuse them by inserting that assembly as a linked subassembly in each review.
 
-Review placement/scale belongs only in the review Part Studio. Never scale the original model to
-match an image. Calibrate each source view against an explicit dimension: one sheet may mix scales.
+Apply hover offsets and alignment in the review assembly. Calibrate the board and decal to the
+relevant view using an explicit source dimension. A sheet can contain views at different scales.
 A native drawing reports modeled dimensions, not proof of source correctness. Add a note listing
 simplifications and provisional dimensions. Use reference geometry for gear diameters as needed.
 Do not add manufacturing tolerances or make print-ready claims.
@@ -114,3 +118,7 @@ See [Core review map](CORE_MAP.md): drawing-qualified component candidates, sour
 ## Input parts now available
 
 [AK-10 input envelopes](INPUT_ENVELOPES.md): native A1/B1/B2/B3/B0 definitions, source parameter table, direct tab links and dimensional evidence. The next stage is remaining labeled envelopes, source comparisons and static assembly placement; no named accepted mechanism version yet.
+
+## Carrier milestone tracker
+
+[Carrier pin slot plan and progress](CARRIER_MILESTONE.md) collects the KIN-CARRIER-01 parts, working assemblies, source sheets, drawing packages and completion gates. Detailed functional geometry precedes this later motion test; the static envelope milestone remains the current project priority.
