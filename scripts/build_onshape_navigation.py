@@ -85,7 +85,8 @@ def render():
             ('component_key','Qualified ID'),('teeth','Claimed teeth'),('source_evidence','Evidence'),
             ('decision','State')]),
         section('Source drawing pages', 'ref/meta/onshape_drawing_pages.csv', [
-            ('page_key','Page key'),('drawing_title','Drawing'),('source_revision','Revision'),
+            ('page_key','Page key'),('drawing_title','Drawing'),('sheet_subtitle','Sheet subtitle'),
+            ('source_revision','Revision'),
             ('pdf_path','Local original PDF'),('pdf_page','PDF page'),('printed_sheet','Printed sheet'),
             ('printed_sheet_status','Sheet numbering evidence'),('png_path','Local page image'),
             ('review_owner_document_key','Review owner'),('depicted_part_ids','Indexed callouts'),

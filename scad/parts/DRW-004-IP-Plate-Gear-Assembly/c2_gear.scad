@@ -16,7 +16,7 @@ function c2_polar(r, a_deg) = [r * cos(a_deg), r * sin(a_deg)];
 module c2_tooth_gap_2d(
     outer_r = 11.25,
     root_r = 10.24,
-    pitch_deg = 360 / 42,
+    pitch_deg = 360 / 48,
     tip_land_deg = 1.25,
     shoulder_r = 10.80,
     shoulder_deg = 1.84,
@@ -41,7 +41,7 @@ module c2_tooth_gap_2d(
 module c2_gear_profile_2d(
     outer_d = 22.50,
     root_d = 20.48,
-    tooth_count = 42,
+    tooth_count = 48,
     tip_land_deg = 1.25,
     shoulder_d = 21.60,
     shoulder_deg = 1.84,
@@ -84,7 +84,7 @@ module c2_center_bore_2d(bore_d = 3.5, relief_r = 0.75) {
 module part_c2(
     outer_d = 22.50,
     thickness = 2.0,
-    tooth_count = 42,
+    tooth_count = 48,
     root_d = 20.48,
     tip_land_deg = 1.25,
     shoulder_d = 21.60,

@@ -64,9 +64,23 @@ the part catalogs did not. All 55 IDs are now present in `ref/meta/parts_list.cs
 with geometry still untranscribed.
 
 Tooth counts now reconcile with the BOM for `c1` (38T) and `c2` (48T). `c1_gear.scad` was
-corrected from 37T to 38T on the measured 19.64 OD. `c2_gear.scad` stays at 42T because the 48T
-claim conflicts with the 22.50 OD measured on sheet 9, which would put `c1` and `c2` on different
-modules; that conflict is recorded as `CORE-15` and blocks `c2` tooth-form acceptance.
+corrected from 37T to 38T on the measured 19.64 OD, and `c2_gear.scad` from 42T to 48T on the
+22.50 OD. Sheet 4 is what settled it: it dimensions both tip radii (`c1` R9.82, `c2` R11.25) and
+gives centre distances from `b2` only (`c1` 24.57, `c2` 16.29, `e2` 39.28), each built as
+radius + 0.2 clearance + radius. Since the source never pairs `c1` with `c2` and states no module,
+the earlier "they must share a module" reading was an inference rather than a source requirement.
+`CORE-15` records the corrected reading; module derivation still waits on a `b2` tooth count.
+
+## DRW-004 sheet map
+
+Every one of the 20 source sheets now carries its title-block subtitle in
+`onshape_drawing_pages.csv` (`sheet_subtitle`), so the sheet you need is identifiable without
+opening the PDF. The set breaks down as two assembly sheets (1 isometric, 2 parts list plus
+exploded view), four gear-clearance studies (3-6), the `ip1`-to-`bp2` axle-hole alignment (7), the
+`ip1` plate (8), and twelve part-group detail sheets (9, 10, 11-20). Sheet 11 carries no
+title-block subtitle but is the `e1`/`e2`/`e5`/`e6` detail at 2:1 with a section C-C. Sheets 11-20
+dimension the groups the SCAD archive has not modeled yet: `e1`-`e13`, `e4`, `e7`, `f1`-`f3`,
+`k1`-`k11`, `l1`-`l6` and `m1`-`m8`.
 
 ## Preview and export
 
@@ -94,10 +108,14 @@ python3 scripts/qa_preview.py drw001_sheet5
 - The DRW-004 sheet scenes place subassemblies for illustration; they do not assert
   mechanical fit, gear timing or cp-f2 / cp16 orientation.
 - E, IP, K, L, M, CP and SAT envelopes have no SCAD part models yet.
+- 19 of the 37 sheet-2 BOM parts now carry transcribed dimensions in `parts_list.csv`; the
+  remaining 18 (`e8`, `e9`, `f1`-`f3`, `k1`-`k11`, `l1`, `cp-f2`, `cp-f3`, `cp-f4`, `bp6`)
+  are identity and quantity only, pending sheets 7, 8, 16, 17, 18 and 19.
 - Rendered PNGs are local evidence only; `exports/` is gitignored.
 
 ## Next
 
-1. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
-2. Generate simple parametric SCAD envelopes for the remaining 41 completed parts.
-3. Reconcile C/D dimensions as their ledger coverage completes.
+1. Transcribe dimensions for the 18 remaining sheet-2 parts from DRW-004 sheets 7, 8 and 16-19.
+2. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
+3. Generate simple parametric SCAD envelopes for the remaining 41 completed parts.
+4. Reconcile C/D dimensions as their ledger coverage completes.

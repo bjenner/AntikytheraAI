@@ -190,3 +190,14 @@ DRW-004:e2:relief_radius_mm,DRW-004:e2,relief_radius,mm,0.8,0.8,0.800,explicit_d
 DRW-004:e2:relief_center_offset_mm,DRW-004:e2,relief_center_offset,mm,,4.5,4.500,estimated,DRW-004-S11,S11 opposed relief topology,,Centers on nominal bore radius reconstructed,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
 DRW-004:e2:recess_diameter_mm,DRW-004:e2,recess_diameter,mm,12,12,12.000,explicit_dimension,DRW-004-S11,S11 diameter12 face feature,,,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
 DRW-004:e2:recess_depth_mm,DRW-004:e2,recess_depth,mm,,0.8,0.800,estimated,DRW-004-S11,S11 face feature; depth unspecified,,User-authorized provisional depth and Z0 side,measured_matches_model,docs/onshape/E3_E4_SOURCE_REVIEW.md
+DIM-S04-CD1,DRW-004:c1,center_distance_from_b2,mm,24.57,,,derived,DRW-004-S04,b2 to c1 gear centers 14.55+0.2+9.82=R24.57=D49.14,sum of two radii and 0.2 gear clearance; not a pitch-radius sum,,unchecked,
+DIM-S04-CD2,DRW-004:c2,center_distance_from_b2,mm,16.29,,,derived,DRW-004-S04,b2 to c2 gear centers 4.84+0.2+11.25=D16.29=D32.58,sum of two radii and 0.2 gear clearance; not a pitch-radius sum,,unchecked,
+DIM-S04-CD3,DRW-004:e2,center_distance_from_b2,mm,39.28,,,derived,DRW-004-S04,b2 to e2 gear centers 7.48+0.2+31.60=R39.28=D78.56,sum of two radii and 0.2 gear clearance; not a pitch-radius sum,,unchecked,
+DIM-S11-E5-OD,DRW-004:e5,diameter,mm,28,,,derived,DRW-004-S11,S11 R14.00,R14.00; diameter=2*R,,unchecked,
+DIM-S11-E5-ROOT,DRW-004:e5,root_diameter,mm,25.62,,,derived,DRW-004-S11,S11 R12.81,R12.81; diameter=2*R,,unchecked,
+DIM-S11-E5-TH,DRW-004:e5,thickness,mm,1.6,,,explicit_dimension,DRW-004-S11,S11 1.6,,,unchecked,
+DIM-S11-E6-OD,DRW-004:e6,diameter,mm,28,,,derived,DRW-004-S11,S11 R14.00,R14.00; diameter=2*R,,unchecked,
+DIM-S11-E6-ROOT,DRW-004:e6,root_diameter,mm,25.62,,,derived,DRW-004-S11,S11 R12.81,R12.81; diameter=2*R,,unchecked,
+DIM-S11-E6-TH,DRW-004:e6,thickness,mm,1.6,,,explicit_dimension,DRW-004-S11,S11 1.6,,,unchecked,
+DIM-S11-E6-BORE,DRW-004:e6,bore_diameter,mm,5,,,derived,DRW-004-S11,S11 R2.5,R2.5; diameter=2*R,,unchecked,
+DIM-S11-E6-RELIEF,DRW-004:e6,relief_radius,mm,0.5,,,explicit_dimension,DRW-004-S11,S11 R.50,,,unchecked,
