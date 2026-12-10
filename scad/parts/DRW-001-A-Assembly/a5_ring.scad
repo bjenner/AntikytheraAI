@@ -1,7 +1,7 @@
 // Part A5: thin ring spacer.
 // SPDX-License-Identifier: MIT
 
-module part_a5(od = 12, id = 8, th = .1) {
+module part_a5(od = 12, id = 8, th = 1) {
     difference() {
         cylinder(d = od, h = th, center = true);
         cylinder(d = id, h = th + 0.2, center = true);

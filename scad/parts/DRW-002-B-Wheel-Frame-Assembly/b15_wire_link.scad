@@ -12,7 +12,9 @@ module wire_segment(a = [0, 0, 0], b = [10, 0, 0], d = 0.4) {
     }
 }
 
-module part_b15(run = 17, hook_len = 0.9, wire_d = 0.4) {
+// Run is the centerline span: 17.0 inside span + 0.4 wire diameter = 17.4.
+// Return hooks use the ledger's estimated 2.0 mm projection.
+module part_b15(run = 17.4, hook_len = 2.0, wire_d = 0.4) {
     // Planar bent wire with short 90-degree return hooks.
     translate([-run / 2, 0, hook_len / 2])
         union() {
