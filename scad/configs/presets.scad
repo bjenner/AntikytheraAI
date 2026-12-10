@@ -8,6 +8,8 @@ mode = "part_a10";
 //
 // Drawing sheet:
 //mode = "drw001_sheet6";
+//mode = "drw004_sheet9";
+//mode = "drw004_sheet10";
 //
 // Drawing-specific subassembly:
 //mode = "drw001_a1_subassembly";

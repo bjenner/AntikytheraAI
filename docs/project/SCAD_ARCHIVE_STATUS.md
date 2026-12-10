@@ -8,7 +8,7 @@ Checked 2026-12-09.
 
 ## Health
 
-- `bash scripts/check_all.sh`: **218 / 218 files pass**.
+- `bash scripts/check_all.sh`: **221 / 221 files pass**.
 - Repaired `scad/assemblies/parts_inventory.scad`: a stray `D33woods!` line before the
   header comment caused a parse error at line 1. No other changes to that scene.
 - All DRW-001 and DRW-002 sheet and subassembly scenes render non-empty at 1600x1200.
@@ -38,15 +38,20 @@ See `docs/project/SCAD_DIMENSION_RECONCILIATION.md` for the full mapping and res
 | E / IP / K / L / M / CP / SAT | 46 | 5 / 46 |
 | **Total** | **88** | **47 / 88** |
 
-## Revived DRW-001 / DRW-002 scenes
+## Revived DRW-001 / DRW-002 / DRW-004 scenes
 
 - DRW-001 sheets 1-7 (`drw001_sheet1.scad` ... `drw001_sheet7.scad`)
 - DRW-001 subassemblies: `drw001_a1_subassembly`, `drw001_a1_gear_assembly`, `drw001_a8_subassembly`
 - DRW-002 sheets 1-10 (`drw002_sheet1.scad` ... `drw002_sheet10.scad`)
 - DRW-002 subassemblies: `drw002_b2_subassembly`, `drw002_b7_subassembly`, `drw002_b9_subassembly`
+- DRW-004 sheet 9 (`drw004_sheet9.scad`, c1 to c6 plus cp-f3) and sheet 10
+  (`drw004_sheet10.scad`, d1 to d6 plus cp16), sharing `drw004_sheet_common.scad`
+- DRW-004 subassemblies: `drw004_c1_c2_subassembly` (now with optional `show_c5`),
+  `drw004_d1_subassembly`, `drw004_d2_subassembly`, `drw004_d1_d2_subassembly`
 
-Every scene above compiles and renders. Sheet scenes include source-style labels and a
-title block for traceability.
+Every scene above compiles and renders. Sheet scenes include source-style labels, callouts,
+leaders and a title block for traceability. The new DRW-004 sheet scenes use the supported
+`Ø` glyph; `⌀` (U+2300) renders as a missing-glyph box in the bundled Liberation Sans font.
 
 ## Preview and export
 
@@ -67,12 +72,15 @@ python3 scripts/qa_preview.py drw001_sheet5
   tooth contact, animation and manufacturing compensation are not verified.
 - C/D and the remaining families are not reconciled yet; their SCAD or ledger coverage
   is incomplete.
-- DRW-004 has C/D part models but no sheet-level SCAD assembly yet.
+- DRW-004 sheets 9 and 10 are recreated; the other 18 source sheets still have no
+  sheet-level SCAD scene.
+- The DRW-004 sheet scenes place subassemblies for illustration; they do not assert
+  mechanical fit, gear timing or cp-f2 / cp16 orientation.
 - E, IP, K, L, M, CP and SAT envelopes have no SCAD part models yet.
 - Rendered PNGs are local evidence only; `exports/` is gitignored.
 
 ## Next
 
-1. Add sheet-level SCAD assemblies for C/D in DRW-004.
+1. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
 2. Generate simple parametric SCAD envelopes for the remaining 41 completed parts.
 3. Reconcile C/D dimensions as their ledger coverage completes.

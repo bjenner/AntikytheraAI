@@ -6,14 +6,17 @@ use <../../parts/DRW-004-IP-Plate-Gear-Assembly/c1_gear.scad>
 use <../../parts/DRW-004-IP-Plate-Gear-Assembly/c2_gear.scad>
 use <../../parts/DRW-004-IP-Plate-Gear-Assembly/c3_pin.scad>
 use <../../parts/DRW-004-IP-Plate-Gear-Assembly/c4_bush.scad>
+use <../../parts/DRW-004-IP-Plate-Gear-Assembly/c5_washer.scad>
 use <../../parts/DRW-004-IP-Plate-Gear-Assembly/c6_washer.scad>
 use <../../parts/DRW-005-Common-Parts/cpf3_fork.scad>
 
 module drw004_c1_c2_subassembly(
     show_c1 = true,
+    show_c5 = false,
     show_cpf3 = true,
     c1_z = -1.05,
     c2_z = 1.05,
+    c5_z = 2.1,
     pin_pcd_r = 6.5,
     pin_z = 0,
     c4_z = 2.3,
@@ -33,6 +36,12 @@ module drw004_c1_c2_subassembly(
         color([0.45, 0.30, 0.18])
             translate([0, 0, c1_z])
                 part_c1();
+    }
+
+    if (show_c5) {
+        color([0.30, 0.26, 0.20])
+            translate([0, 0, c5_z])
+                part_c5();
     }
 
     color([0.30, 0.26, 0.20])
