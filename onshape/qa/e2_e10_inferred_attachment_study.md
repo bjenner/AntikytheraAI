@@ -37,3 +37,16 @@ The inferred target of the manual E2 riveting instruction is E10, not E8 (E1/E6 
 This study represents a qualitative fixed attachment only. Rivet construction and dimensions, E2's source-correct recess depth/side and retained axial seat, E11 attachment, E5 holding capacity, E12's actual location/end play and physical running fit remain unresolved. Lower E10 lobes remain suppressed, so the saved study does not claim their active engagement. No E8 or E1 instance was added, and no E2-to-E8 rigid bond is modeled.
 
 No baseline promotion, new accepted seat, named successor version or Git commit. The existing allocation B checkpoint remains unchanged. Future attachment-detail geometry or retention decisions require separately scoped modeling and affected checks.
+
+## Operating verification pending (2026-12-09)
+
+Reference version: `E3 axial end play - inferred E2-E10 study - PROVISIONAL`. All four checks below are open. The saved allocation B pose has E5 seated and E10's lower lobes suppressed.
+
+| Item | Evidence to collect |
+| --- | --- |
+| E11 attachment | Inspect an identified assembly or obtain an unambiguous source detail showing how E11 is mounted. Record whether it is fixed to E2 or can lift or slide independently. A flush face is consistent with either case. Sheet 2 identifies the E2-side guard as E11, while Sheet 16's press-fit note names E9. |
+| E5 axial retention | Record E5's installed gap to the E10 shoulder. Check for outward movement under a documented representative axial load and remeasure the gap. Record the load, direction and displacement. Sheet 16 specifies a friction fit but supplies no pull-off threshold. |
+| Assembled E3 end play | Reference an axial indicator to the E10 hub and measure E3 at the same angular position while gently taking up play in each axial direction. Record both readings, their difference, repeatability, E11 condition and E5 shoulder gap before and after. The static comparisons are 0.30 mm with E5 seated and 0.40 mm with E5 held 0.10 mm outward. Both E11 assumptions give those same limits. An acceptable operating tolerance remains to be established. |
+| Free-running check | On the assembled gear train, hold E1 and E6 and spin E3. Count complete revolutions before it stops and record any jamming. The manual calls for at least five revolutions. Record this drag check separately from the axial displacement measurement. |
+
+Sources: [DRW-004 Sheets 2 and 16](../../ref/drawings/DRW-004-IP-Plate-Gear-Assembly/ip.pdf), [manual section 8.11.17, printed pp. 189-190 and 195](../../ref/manual/pdfs/manual_sec81117%20Internal%20Mounting%20Plate_p182-195.pdf), and [manual section 6.2, printed p. 54](../../ref/manual/pdfs/manual_sec62_back_internal_plate_subassembly_p54-58.pdf).
