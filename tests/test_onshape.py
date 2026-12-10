@@ -152,6 +152,22 @@ class EnvelopeCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'missing actual link'):
             check.validate_catalogs(self.tables)
 
+    def test_unknown_assembly_child_rejected(self):
+        self.tables['assemblies'][0]['child_occurrences'] += '; DRW-999:zzz x1'
+        with self.assertRaisesRegex(ValueError, 'Unknown assembly child component'):
+            check.validate_catalogs(self.tables)
+
+    def test_assembly_cycle_rejected(self):
+        row = self.tables['assemblies'][0]
+        row['child_occurrences'] += '; ' + row['assembly_key'] + ' x1'
+        with self.assertRaisesRegex(ValueError, 'Cycle in assembly'):
+            check.validate_catalogs(self.tables)
+
+    def test_duplicate_assembly_key_rejected(self):
+        self.tables['assemblies'].append(dict(self.tables['assemblies'][0]))
+        with self.assertRaisesRegex(ValueError, 'Duplicate assembly key'):
+            check.validate_catalogs(self.tables)
+
 
 spec_status = importlib.util.spec_from_file_location(
     'generate_parts_status', ROOT/'scripts/generate_parts_status.py')

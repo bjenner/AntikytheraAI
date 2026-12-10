@@ -3,6 +3,7 @@
 import csv
 import json
 import math
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -64,12 +65,66 @@ def catalog_tables():
         'dimensions': 'onshape/inventory/dimensions.csv',
         'sheet_reviews': 'onshape/inventory/sheet_reviews.csv',
         'tabs': 'onshape/inventory/tabs.csv',
+        'assemblies': 'onshape/assemblies/register.csv',
     }
     tables = {}
     for name, path in paths.items():
         with (ROOT/path).open(newline='') as stream:
             tables[name] = list(csv.DictReader(stream))
     return tables
+
+
+def acyclic(graph, label):
+    visiting, done = set(), set()
+
+    def visit(node):
+        if node in visiting:
+            raise ValueError('Cycle in '+label)
+        if node in done:
+            return
+        visiting.add(node)
+        for dep in graph[node]:
+            if dep not in graph:
+                raise ValueError('Unknown dependency in '+label)
+            visit(dep)
+        visiting.remove(node)
+        done.add(node)
+
+    for node in graph:
+        visit(node)
+
+
+def validate_assembly_register(tables, docs, pages):
+    """Check assembly rows resolve to known parts, pages and CAD links."""
+    def require(ok, message):
+        if not ok:
+            raise ValueError(message)
+
+    rows = tables['assemblies']
+    keys = [r['assembly_key'] for r in rows]
+    require(all(keys) and len(keys) == len(set(keys)), 'Duplicate assembly key')
+    components = {r['component_key'] for r in tables['components']}
+    allowed = {'in_progress', 'provisional_ready_for_review',
+               'waiting_for_subassemblies', 'complete'}
+    part_ref = re.compile(r'(DRW-\d+:[A-Za-z0-9_-]+)')
+    assembly_ref = re.compile(r'(DRW-\d+-S\d+:[A-Za-z0-9_-]+)')
+    dependencies = {}
+    for row in rows:
+        require(row['owner_document_key'] in docs, 'Unknown assembly owner')
+        require(row['source_page_key'] in pages, 'Unknown assembly source page')
+        require(row['assembly_key'].startswith(row['source_page_key']+':'),
+                'Assembly key does not match source page')
+        require(row['status'] in allowed, 'Unknown assembly status')
+        if row['status'] != 'waiting_for_subassemblies':
+            require(bool(row['assembly_url']) and bool(row['review_url']),
+                    'Assembly review lacks CAD link')
+        children = row['child_occurrences']
+        part_refs = set(part_ref.findall(children))
+        asm_refs = set(assembly_ref.findall(children))
+        require(part_refs <= components, 'Unknown assembly child component')
+        require(asm_refs <= set(keys), 'Unknown assembly child subassembly')
+        dependencies[row['assembly_key']] = asm_refs
+    acyclic(dependencies, 'assembly')
 
 
 def validate_catalogs(tables):
@@ -154,25 +209,12 @@ def validate_catalogs(tables):
         require(set(filter(None, r['source_page_keys'].split(';'))) <= page_ids,
                 'Unknown core issue source page')
 
-    def acyclic(graph, label):
-        visiting, done = set(), set()
-        def visit(node):
-            require(node not in visiting, 'Cycle in '+label)
-            if node in done:
-                return
-            visiting.add(node)
-            for dep in graph[node]:
-                require(dep in graph, 'Unknown dependency in '+label)
-                visit(dep)
-            visiting.remove(node)
-            done.add(node)
-        for node in graph:
-            visit(node)
     acyclic({r['document_key']: list(filter(None,r['definition_dependencies'].split(';')))
              for r in tables['documents']}, 'document definitions')
     acyclic({r['task_id']: list(filter(None,r['depends_on'].split(';')))
              for r in tables['queue']}, 'work queue')
     validate_envelope_catalogs(tables, docs, page_ids)
+    validate_assembly_register(tables, docs, page_ids)
     return len(page_ids), len(docs)
 
 def validate_envelope_catalogs(tables, docs, pages):
