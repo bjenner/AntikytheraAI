@@ -327,3 +327,12 @@ Created [CHK - E2 E10 inferred fixed attachment - B - PROVISIONAL](https://cad.o
 Read-only inspection confirmed copied hub2.4, E11+0.1 and E12-1.65. Fresh native all-six interference check explicitly listed E3/E10/E11/E12/E2/E5: No interferences. E10 lower feature Unsuppress menu verified final suppression. No owner geometry/dimension edits, suppression toggles or mate-offset changes. E3 constrainedD9.10 and E2 recess0.8 preserved. Original B study, immutable version d1488879a78dab0a1114b2f1 and baseline seats untouched. No new face-gap measurements claimed.
 
 Evidence: `onshape/qa/e2_e10_inferred_attachment_study.md`; tab register `CHK:DRW-004:E2-E10-INFERRED-FIXED`. Qualitative inferred E2/E10 attachment is represented only in the copy. Rivet/formed geometry, source-correct E2 retained axial seat, E11 attachment and E5 holding remain unresolved. No new seat acceptance, successor version, motion/strength validation or Git commit.
+
+
+## DRW-004 S02 parts-list reconciliation 2026-12-09
+
+DRW-004 Sheet 2 is titled `Internal mounting plate (parts list)` and is the drawing's own BOM: 53 numbered rows totalling 60 manufactured pieces, with `bp6` (4) and `ip1` (1) printed below the total as supplemental references. The earlier text extraction in `onshape/inventory/bom_claims.csv` (`BOM-0037` to `BOM-0091`) matched a re-read of the page PNG at 3x and 10x zoom, including the rows where the part number and filename disagree (`c3` is `c1 Pin.ipt`, `d3` is `d1 Axle.ipt`, `k3` is `k1 Pin.ipt`, `m5` is `m3 Gear e3 Guard.ipt`).
+
+The catalog gap was one-sided: all 55 claims existed, but 37 of the 55 IDs were absent from `ref/meta/parts_list.csv` and `ref/meta/onshape_parts.csv`. Those are now registered as BOM-identified with no transcribed geometry, and `cp-f2`/`cp-f4` carry `cpf2`/`cpf4` as alias candidates only, pending dimensional comparison with DRW-005. The `e3`/`e4` filenames read `223T`/`188T` in both the BOM and the manual p77 table, so those are consistent source values, not extraction errors.
+
+Tooth counts are now corroborated by two independent sources for `c1` (38T: manual p77 table and S02 filename) and `c2` (48T: same pair). `c1_gear.scad` was corrected from 37T to 38T while keeping the measured 19.64 OD and the existing tooth-gap shape. `c2_gear.scad` was not changed: the modeled 42T and the claimed 48T cannot both hold with the 22.50 OD measured on sheet 9 at the same module as `c1`, so the pair does not currently share a module. Recorded as `CORE-15`; c2 tooth form and the c1/c2 module pair remain unresolved.

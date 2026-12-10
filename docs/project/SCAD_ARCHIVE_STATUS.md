@@ -53,6 +53,21 @@ Every scene above compiles and renders. Sheet scenes include source-style labels
 leaders and a title block for traceability. The new DRW-004 sheet scenes use the supported
 `Ø` glyph; `⌀` (U+2300) renders as a missing-glyph box in the bundled Liberation Sans font.
 
+## DRW-004 sheet 2 BOM reconciliation
+
+Sheet 2 (`Internal mounting plate (parts list)`) is the drawing's authoritative BOM: 53 numbered
+rows totalling 60 manufactured pieces, plus `bp6` (4) and `ip1` (1) as supplemental references.
+`onshape/inventory/bom_claims.csv` already carried all 55 claims (`BOM-0037` to `BOM-0091`), but
+the part catalogs did not. All 55 IDs are now present in `ref/meta/parts_list.csv` and
+`ref/meta/onshape_parts.csv`, so the 37 that were missing (`e5`-`e13`, `f1`-`f3`, `k1`-`k11`,
+`l1`-`l6`, `m1`-`m6`, `cp-f2`, `cp-f3`, `cp-f4`, `bp6`, `ip1`) are registered as BOM-identified
+with geometry still untranscribed.
+
+Tooth counts now reconcile with the BOM for `c1` (38T) and `c2` (48T). `c1_gear.scad` was
+corrected from 37T to 38T on the measured 19.64 OD. `c2_gear.scad` stays at 42T because the 48T
+claim conflicts with the 22.50 OD measured on sheet 9, which would put `c1` and `c2` on different
+modules; that conflict is recorded as `CORE-15` and blocks `c2` tooth-form acceptance.
+
 ## Preview and export
 
 ```bash
@@ -74,6 +89,8 @@ python3 scripts/qa_preview.py drw001_sheet5
   is incomplete.
 - DRW-004 sheets 9 and 10 are recreated; the other 18 source sheets still have no
   sheet-level SCAD scene.
+- C, D and E envelope parts are all registered in the catalogs now, but only `c1`-`c6` and
+  `d1`-`d6` have SCAD models; the `e`/`f`/`k`/`l`/`m` groups are metadata only.
 - The DRW-004 sheet scenes place subassemblies for illustration; they do not assert
   mechanical fit, gear timing or cp-f2 / cp16 orientation.
 - E, IP, K, L, M, CP and SAT envelopes have no SCAD part models yet.
