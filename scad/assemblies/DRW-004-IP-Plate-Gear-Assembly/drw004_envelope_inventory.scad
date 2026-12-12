@@ -1,7 +1,8 @@
 // DRW-004 envelope inventory sheet (e5 to e13, f1 to f3, k1 to k11,
-// l1 to l6, m1 to m6, ip1).
+// l1 to l6, m1 to m6, ip1) plus bp6, the one sheet-2 part detailed elsewhere.
 // Synthetic QA sheet: it is not a source drawing page.
-// Source: ref/drawings/DRW-004-IP-Plate-Gear-Assembly/ip.pdf sheets 11-20
+// Source: ref/drawings/DRW-004-IP-Plate-Gear-Assembly/ip.pdf sheets 11-20;
+// bp6 from ref/drawings/DRW-006-Back-Plate/Back_Plate_page07.png
 // SPDX-License-Identifier: MIT
 
 use <./drw004_sheet_common.scad>
@@ -44,6 +45,7 @@ use <../../parts/DRW-004-IP-Plate-Gear-Assembly/m5_disc.scad>
 use <../../parts/DRW-004-IP-Plate-Gear-Assembly/m6_disc.scad>
 
 use <../../parts/DRW-004-IP-Plate-Gear-Assembly/ip1_plate.scad>
+use <../../parts/DRW-006-Back-Plate/bp6_spacer.scad>
 
 BRONZE = [0.62, 0.42, 0.24];
 
@@ -124,6 +126,10 @@ module drw004_envelope_inventory() {
     envelope_part(162, 58, "m4") part_m4();
     envelope_part(196, 58, "m5") part_m5();
     envelope_part(230, 58, "m6") part_m6();
+
+    // ---- bp6: sheet-2 spacer, detailed on DRW-006 S07 ----
+    translate([252, 52, 0.2]) group_heading("bp6 (1:1)");
+    envelope_part(272, 40, "bp6") part_bp6();
 
     // ---- ip1, drawn at 1:10 so the plate fits the sheet ----
     translate([300, 84, 0.2]) group_heading("ip1 (1:10)");

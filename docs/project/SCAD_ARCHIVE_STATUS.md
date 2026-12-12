@@ -126,14 +126,18 @@ python3 scripts/qa_preview.py drw001_sheet5
   Sheet 3 callouts are now transcribed (slot 2.0, prong 6 or 8, body 7, R2.0 or R4, slot end
   R.4, thickness 1.0). The existing fork SCAD does not match those callouts yet: measured
   extents are 10.0 x 11.0 for `cp-f2`, 7.0 x 13.5 for `cp-f3` and 8.0 wide for `cp-f4`, so
-  the shared fork scaffold needs a redraw pass. `bp6` is not detailed on DRW-004.
+  the shared fork scaffold needs a redraw pass.
+- `bp6` is the last sheet-2 part that had no SCAD. It is not detailed on DRW-004, so its
+  envelope comes from DRW-006 S07: a 10 x 8 x 15 block, D5.0 through bore, and a D1.5 x 2.0
+  blind hole 3.5 / 2.5 from the bore axis. R6 at one plan corner and a second concentric
+  circle around the blind hole are recorded as open questions, not modelled.
 - Rendered PNGs are local evidence only; `exports/` is gitignored.
 
 ## Next
 
-1. Close the shared-part gaps: `e8` axial substack, `e9` thickness, `bp6` detail on
-   DRW-006/DRW-007, and the DRW-005 fork scaffold redraw against the transcribed S03 values.
+1. Close the shared-part gaps: `e8` axial substack, `e9` thickness, the `bp6` R6 corner and
+   blind-hole detail, and the DRW-005 fork scaffold redraw against the transcribed S03 values.
 2. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
-3. Envelope the one sheet-2 part that still has no SCAD file: `bp6` (detail on
-   DRW-006/DRW-007).
+3. Start the DRW-006 pass with `bp1`-`bp5`, `bp7` and `bp8`; `bp6` is the first part in that
+   folder and already has an envelope.
 4. Reconcile C/D dimensions as their ledger coverage completes.

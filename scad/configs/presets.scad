@@ -8,6 +8,7 @@ mode = "part_a10";
 //mode = "part_e5";
 //mode = "part_k9";
 //mode = "part_ip1";
+//mode = "part_bp6";
 //
 // Drawing sheet:
 //mode = "drw001_sheet6";

@@ -8,6 +8,7 @@ include <router/parts_drw001.scad>
 include <router/parts_drw002.scad>
 include <router/parts_drw004.scad>
 include <router/parts_drw005.scad>
+include <router/parts_drw006.scad>
 include <router/parts_drw008.scad>
 include <router/parts_drw022.scad>
 include <router/parts_misc.scad>
@@ -34,6 +35,8 @@ if (route_has(PART_MODES_DRW001, mode)) {
     route_parts_drw004(mode);
 } else if (route_has(PART_MODES_DRW005, mode)) {
     route_parts_drw005(mode);
+} else if (route_has(PART_MODES_DRW006, mode)) {
+    route_parts_drw006(mode);
 } else if (route_has(PART_MODES_DRW008, mode)) {
     route_parts_drw008(mode);
 } else if (route_has(PART_MODES_DRW022, mode)) {
