@@ -256,3 +256,6 @@ DIM-S18-K11-OD,DRW-004:k11,diameter,mm,8.0,,,explicit_dimension,DRW-004-S18,S18 
 DIM-S18-K11-BORE,DRW-004:k11,bore_diameter,mm,4.9,,,explicit_dimension,DRW-004-S18,S18 Ø4.9,,,unchecked,
 DIM-S18-K11-OVERALL,DRW-004:k11,overall_height,mm,2.6,,,explicit_dimension,DRW-004-S18,S18 2.6,,,unchecked,
 DIM-S18-K11-SLOT,DRW-004:k11,width,mm,2.0,,,explicit_dimension,DRW-004-S18,S18 2.0 slot width,,,unchecked,
+DIM-S18-K10-OD,DRW-004:k10,diameter,mm,8.0,,,explicit_dimension,DRW-004-S18,S18 Ø8,,,unchecked,
+DIM-S18-K10-BORE,DRW-004:k10,bore_diameter,mm,5.0,,,explicit_dimension,DRW-004-S18,S18 Ø5,,,unchecked,
+DIM-S18-K10-TH,DRW-004:k10,thickness,mm,0.1,,,explicit_dimension,DRW-004-S18,S18 .1 (printed one decimal place),,,unchecked,
