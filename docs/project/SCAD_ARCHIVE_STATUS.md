@@ -127,17 +127,28 @@ python3 scripts/qa_preview.py drw001_sheet5
   R.4, thickness 1.0). The existing fork SCAD does not match those callouts yet: measured
   extents are 10.0 x 11.0 for `cp-f2`, 7.0 x 13.5 for `cp-f3` and 8.0 wide for `cp-f4`, so
   the shared fork scaffold needs a redraw pass.
-- `bp6` is the last sheet-2 part that had no SCAD. It is not detailed on DRW-004, so its
-  envelope comes from DRW-006 S07: a 10 x 8 x 15 block, D5.0 through bore, and a D1.5 x 2.0
-  blind hole 3.5 / 2.5 from the bore axis. R6 at one plan corner and a second concentric
-  circle around the blind hole are recorded as open questions, not modelled.
+- All eight DRW-006 back-plate parts now have SCAD envelopes in
+  `scad/parts/DRW-006-Back-Plate/`, wired through `parts_drw006`. `bp1`/`bp2` are plain
+  318.3 x 184.0 plates (1.60 / 2.0) with the six D5.0 mounting holes; `bp3` is a stepped
+  D10.0 / D4.8 / D4.0 post (29.0); `bp4` a D10.0-head / D3.7-spigot handle (36.3); `bp5` a
+  D12-flattened-to-10-A/F cap with a D5.0 bore; and `bp6` a 10 x 8 x 15 spacer.
+  `bp7`/`bp8` are plain bounding plates (40.18 x 15 x 3.0 and 33.0 x 15 x 3.0) whose comb
+  teeth (4.2 tooth / 3.0 gap / 7.2 pitch, R2) are recorded but deferred.
+- The DRW-006 envelopes deliberately omit dial graphics, spiral grooves, axle/bearing holes,
+  comb teeth, slots, grooves and counterbores. Two values are inferred rather than read: the
+  `bp5` pin hole (D1.5 at +3.5/+2.5) and the `bp8` 3.0 thickness, both flagged in the part
+  headers, `parts_list.csv` and `dimensions.csv`. `bp6`'s R6 corner and second concentric
+  circle, and the `bp5` 2.0 step, remain open questions.
+- A synthetic `drw006_envelope_inventory` QA sheet lays out `bp1`-`bp8` (plates at 1:10, the
+  rest at 1:1); it is not source-sheet coverage.
 - Rendered PNGs are local evidence only; `exports/` is gitignored.
 
 ## Next
 
-1. Close the shared-part gaps: `e8` axial substack, `e9` thickness, the `bp6` R6 corner and
-   blind-hole detail, and the DRW-005 fork scaffold redraw against the transcribed S03 values.
+1. Close the remaining shared-part gaps: `e8` axial substack, `e9` thickness, the `bp6` R6
+   corner and blind-hole detail, and the DRW-005 fork scaffold redraw against the transcribed
+   S03 values.
 2. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
-3. Start the DRW-006 pass with `bp1`-`bp5`, `bp7` and `bp8`; `bp6` is the first part in that
-   folder and already has an envelope.
+3. DRW-006 envelopes are complete for `bp1`-`bp8`; next DRW-006 work is source-sheet scenes
+   and the deferred dial, spiral and comb detail, or move on to the next uncovered drawing.
 4. Reconcile C/D dimensions as their ledger coverage completes.

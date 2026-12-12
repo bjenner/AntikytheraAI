@@ -9,12 +9,20 @@ mode = "part_a10";
 //mode = "part_k9";
 //mode = "part_ip1";
 //mode = "part_bp6";
+//mode = "part_bp1";
+//mode = "part_bp2";
+//mode = "part_bp3";
+//mode = "part_bp4";
+//mode = "part_bp5";
+//mode = "part_bp7";
+//mode = "part_bp8";
 //
 // Drawing sheet:
 //mode = "drw001_sheet6";
 //mode = "drw004_sheet9";
 //mode = "drw004_sheet10";
 //mode = "drw004_envelope_inventory";
+//mode = "drw006_envelope_inventory";
 //
 // Drawing-specific subassembly:
 //mode = "drw001_a1_subassembly";
