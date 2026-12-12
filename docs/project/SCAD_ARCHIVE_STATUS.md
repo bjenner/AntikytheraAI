@@ -108,14 +108,18 @@ python3 scripts/qa_preview.py drw001_sheet5
 - The DRW-004 sheet scenes place subassemblies for illustration; they do not assert
   mechanical fit, gear timing or cp-f2 / cp16 orientation.
 - E, IP, K, L, M, CP and SAT envelopes have no SCAD part models yet.
-- 19 of the 37 sheet-2 BOM parts now carry transcribed dimensions in `parts_list.csv`; the
-  remaining 18 (`e8`, `e9`, `f1`-`f3`, `k1`-`k11`, `l1`, `cp-f2`, `cp-f3`, `cp-f4`, `bp6`)
-  are identity and quantity only, pending sheets 7, 8, 16, 17, 18 and 19.
+- Every sheet-2 part with a DRW-004 detail sheet now carries transcribed dimensions in
+  `parts_list.csv`: `e5`-`e13`, `f1`-`f3`, `k1`-`k11`, `l1`-`l6`, `m1`-`m6` and `ip1`.
+  Two gaps are recorded rather than guessed: `e8` has no resolved axial substack and `e9`
+  has no read thickness. The three `cp-f2`/`cp-f3`/`cp-f4` forks carry only their filename
+  size code (2W 4D 6L 7T and variants); their detail callout is on DRW-005 S03. `bp6` is
+  not detailed on DRW-004.
 - Rendered PNGs are local evidence only; `exports/` is gitignored.
 
 ## Next
 
-1. Transcribe dimensions for the 18 remaining sheet-2 parts from DRW-004 sheets 7, 8 and 16-19.
+1. Close the shared-part gaps: `e8` axial substack, `e9` thickness, `bp6` detail on
+   DRW-006/DRW-007, and the DRW-005 S03 fork detail.
 2. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
 3. Generate simple parametric SCAD envelopes for the remaining 41 completed parts.
 4. Reconcile C/D dimensions as their ledger coverage completes.
