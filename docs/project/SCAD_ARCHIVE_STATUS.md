@@ -79,8 +79,8 @@ opening the PDF. The set breaks down as two assembly sheets (1 isometric, 2 part
 exploded view), four gear-clearance studies (3-6), the `ip1`-to-`bp2` axle-hole alignment (7), the
 `ip1` plate (8), and twelve part-group detail sheets (9, 10, 11-20). Sheet 11 carries no
 title-block subtitle but is the `e1`/`e2`/`e5`/`e6` detail at 2:1 with a section C-C. Sheets 11-20
-dimension the groups the SCAD archive has not modeled yet: `e1`-`e13`, `e4`, `e7`, `f1`-`f3`,
-`k1`-`k11`, `l1`-`l6` and `m1`-`m8`.
+dimension `e1`-`e13`, `f1`-`f3`, `k1`-`k11`, `l1`-`l6` and `m1`-`m6`, which all have SCAD part
+files now (detail for `e1`-`e4`, envelopes for the rest).
 
 ## Preview and export
 
@@ -103,11 +103,20 @@ python3 scripts/qa_preview.py drw001_sheet5
   is incomplete.
 - DRW-004 sheets 9 and 10 are recreated; the other 18 source sheets still have no
   sheet-level SCAD scene.
-- C, D and E envelope parts are all registered in the catalogs now, but only `c1`-`c6` and
-  `d1`-`d6` have SCAD models; the `e`/`f`/`k`/`l`/`m` groups are metadata only.
+- C, D, E, F, K, L, M and IP parts are registered in the catalogs and now all have SCAD part
+  files. `c1`-`c6` and `d1`-`d6` carry modeled detail; `e5`-`e13`, `f1`-`f3`, `k1`-`k11`,
+  `l1`-`l6`, `m1`-`m6` and `ip1` are envelope-only: plain discs, cylinders, washers, stepped
+  axles and a plain plate. Tooth form, slots, keyways, guard lobes, pin holes and unread bores
+  are deliberately not modeled.
 - The DRW-004 sheet scenes place subassemblies for illustration; they do not assert
   mechanical fit, gear timing or cp-f2 / cp16 orientation.
-- E, IP, K, L, M, CP and SAT envelopes have no SCAD part models yet.
+- The `e5`-`e13`, `f1`-`f3`, `k1`-`k11`, `l1`-`l6`, `m1`-`m6` and `ip1` envelopes are
+  dimension-driven where the source gives a value and explicitly estimated where it does not.
+  The estimated splits are named in each file header. `e8` (1.0 / 16.0 / 1.4), `f3`
+  (2.0 / 14.8 / 1.5), `e9` (1.5 thickness), `k7` (2.0 flange) and `k11` (1.0 / 1.6) are the
+  five envelopes that carry an estimated value.
+- E, IP, K, L, M, CP and SAT *assemblies* have no SCAD scenes; the new part files are
+  envelopes, not assembled mechanisms.
 - Every sheet-2 part with a DRW-004 detail sheet now carries transcribed dimensions in
   `parts_list.csv`: `e5`-`e13`, `f1`-`f3`, `k1`-`k11`, `l1`-`l6`, `m1`-`m6` and `ip1`.
   Two gaps are recorded rather than guessed: `e8` has no resolved axial substack and `e9`
@@ -121,5 +130,6 @@ python3 scripts/qa_preview.py drw001_sheet5
 1. Close the shared-part gaps: `e8` axial substack, `e9` thickness, `bp6` detail on
    DRW-006/DRW-007, and the DRW-005 S03 fork detail.
 2. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
-3. Generate simple parametric SCAD envelopes for the remaining 41 completed parts.
+3. Envelope the sheet-2 parts that still have no SCAD file: the `cp-f2`/`cp-f3`/`cp-f4` forks
+   (needs the DRW-005 S03 detail) and `bp6` (needs DRW-006/DRW-007).
 4. Reconcile C/D dimensions as their ledger coverage completes.
