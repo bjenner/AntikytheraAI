@@ -4,6 +4,8 @@
 // units: mm
 // revision: 0.2
 // SPDX-License-Identifier: MIT
+// Open: the model measures 7.0 x 13.5 mm; the body width matches S03 but the
+// tail runs past the 8 mm prong callout, so the tail geometry needs review.
 
 function cpf3_body_r() = 3.5;
 function cpf3_body_center_y() = -2.0;

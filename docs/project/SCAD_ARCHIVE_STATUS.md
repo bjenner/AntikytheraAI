@@ -122,16 +122,18 @@ python3 scripts/qa_preview.py drw001_sheet5
 - Every sheet-2 part with a DRW-004 detail sheet now carries transcribed dimensions in
   `parts_list.csv`: `e5`-`e13`, `f1`-`f3`, `k1`-`k11`, `l1`-`l6`, `m1`-`m6` and `ip1`.
   Two gaps are recorded rather than guessed: `e8` has no resolved axial substack and `e9`
-  has no read thickness. The three `cp-f2`/`cp-f3`/`cp-f4` forks carry only their filename
-  size code (2W 4D 6L 7T and variants); their detail callout is on DRW-005 S03. `bp6` is
-  not detailed on DRW-004.
+  has no read thickness. The `cp-f2`/`cp-f3`/`cp-f4` forks are modeled in DRW-005 and their
+  Sheet 3 callouts are now transcribed (slot 2.0, prong 6 or 8, body 7, R2.0 or R4, slot end
+  R.4, thickness 1.0). The existing fork SCAD does not match those callouts yet: measured
+  extents are 10.0 x 11.0 for `cp-f2`, 7.0 x 13.5 for `cp-f3` and 8.0 wide for `cp-f4`, so
+  the shared fork scaffold needs a redraw pass. `bp6` is not detailed on DRW-004.
 - Rendered PNGs are local evidence only; `exports/` is gitignored.
 
 ## Next
 
 1. Close the shared-part gaps: `e8` axial substack, `e9` thickness, `bp6` detail on
-   DRW-006/DRW-007, and the DRW-005 S03 fork detail.
+   DRW-006/DRW-007, and the DRW-005 fork scaffold redraw against the transcribed S03 values.
 2. Add sheet-level SCAD assemblies for the remaining DRW-004 sheets.
-3. Envelope the sheet-2 parts that still have no SCAD file: the `cp-f2`/`cp-f3`/`cp-f4` forks
-   (needs the DRW-005 S03 detail) and `bp6` (needs DRW-006/DRW-007).
+3. Envelope the one sheet-2 part that still has no SCAD file: `bp6` (detail on
+   DRW-006/DRW-007).
 4. Reconcile C/D dimensions as their ledger coverage completes.

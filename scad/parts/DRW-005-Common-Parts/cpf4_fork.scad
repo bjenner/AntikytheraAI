@@ -4,6 +4,8 @@
 // units: mm
 // revision: 0.2
 // SPDX-License-Identifier: MIT
+// Open: the model measures 8.0 mm across the body against the S03 body 7 callout,
+// and the two R4 callouts are not yet assigned to their arcs.
 
 function cpf4_body_r() = 4.0;
 function cpf4_shoulder_r() = 4.0;

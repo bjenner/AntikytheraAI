@@ -4,6 +4,8 @@
 // units: mm
 // revision: 0.1
 // SPDX-License-Identifier: MIT
+// Open: the model measures 10.0 x 11.0 mm against the DRW-005 S03 body 7 /
+// prong 6 callouts, so the fork scaffold mapping needs a redraw pass.
 
 use <cpf_fork_common.scad>
 
