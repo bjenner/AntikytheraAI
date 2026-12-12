@@ -102,7 +102,9 @@ python3 scripts/qa_preview.py drw001_sheet5
 - C/D and the remaining families are not reconciled yet; their SCAD or ledger coverage
   is incomplete.
 - DRW-004 sheets 9 and 10 are recreated; the other 18 source sheets still have no
-  sheet-level SCAD scene.
+  sheet-level SCAD scene. A synthetic `drw004_envelope_inventory` mode lays out the 33
+  envelope parts at 1:1 for visual QA (the `ip1` plate at 1:10); it is not source-sheet
+  coverage.
 - C, D, E, F, K, L, M and IP parts are registered in the catalogs and now all have SCAD part
   files. `c1`-`c6` and `d1`-`d6` carry modeled detail; `e5`-`e13`, `f1`-`f3`, `k1`-`k11`,
   `l1`-`l6`, `m1`-`m6` and `ip1` are envelope-only: plain discs, cylinders, washers, stepped

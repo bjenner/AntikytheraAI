@@ -13,6 +13,7 @@ mode = "part_a10";
 //mode = "drw001_sheet6";
 //mode = "drw004_sheet9";
 //mode = "drw004_sheet10";
+//mode = "drw004_envelope_inventory";
 //
 // Drawing-specific subassembly:
 //mode = "drw001_a1_subassembly";
